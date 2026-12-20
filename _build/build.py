@@ -169,7 +169,8 @@ def _facts(path, html):
 _nf = 0
 for _p in list(pages):
     _h = pages[_p]
-    if "Sources" in _h or "sources" in _h.lower() or _CTA not in _h or _p in ("404.html", "privacy.html", "sitemap.html"):
+    _hx = _h.replace("free-learner-driver-resources.html", "")   # the footer link to the DriveSQ Learning Centre must not count as a "sources" section
+    if "Sources" in _hx or "sources" in _hx.lower() or _CTA not in _h or _p in ("404.html", "privacy.html", "sitemap.html"):
         continue
     pages[_p] = _h.replace(_CTA, _facts(_p, _h) + _CTA, 1)
     _nf += 1
