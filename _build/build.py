@@ -110,6 +110,41 @@ _inject("guides.html", _CTA, _sec("Questions people search", "Niche questions, s
 for _p in list(pages):
     if "/chorlton.html\"" in pages[_p]:
         pages[_p] = pages[_p].replace("/chorlton.html\"", "/chorlton-cum-hardy.html\"")
+# measured local numbers for each neighbourhood page, shared with DriveSQ (our parent school) so both sites quote the same figures:
+# DVSA results for the two nearest test centres and what is on the road within a mile (OS Open Roads). The full tables live on drivesq.co.uk.
+import json as _json
+_DSQ = _json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "data", "drivesq_places.json"), encoding="utf-8"))
+def _measured(n):
+    d = _DSQ["places"].get(n["slug"])
+    if not d or (d["boro"] != n["borough"] and n["slug"] not in ("old-trafford", "brooklands")):
+        return ""
+    nm = n["name"]; mi = lambda x: f"{x:g} mile" + ("" if x == 1 else "s")
+    rows = "".join(f'<tr><td>{"Nearest" if i == 0 else "Next nearest"} test centre</td><td><a href="{c[5]}">{c[0]}</a> · {mi(c[1])} · {c[2]}% pass rate</td></tr>' for i, c in enumerate(d["centres"]))
+    rows += f'<tr><td>Roundabouts within a mile</td><td>{d["rb"]} full-size · {d["mini"]} small</td></tr><tr><td>Dual carriageway within a mile</td><td>{d["dual"]:g} mi</td></tr>'
+    rows += f'<tr><td>A roads within a mile</td><td>{d["a"]:g} mi{(" · " + ", ".join(d["aroads"])) if d["aroads"] else ""}</td></tr><tr><td>Dead-end roads for quiet practice</td><td>{d["ends"]}</td></tr>'
+    if d["mj"]:
+        rows += f'<tr><td>Nearest motorway junction</td><td>{d["mj"][0][1]} · {mi(d["mj"][0][0])}</td></tr>'
+    if d["rb"] == 0:
+        tip = f"With no full-size roundabout within a mile of {nm}, we plan a trip out for roundabout practice early on."
+    elif d["dual"] < 0.3:
+        tip = f"There is almost no dual carriageway around {nm}, so we drive out to one before your test."
+    elif d["rb"] >= 5:
+        tip = f"{nm} has plenty of roundabouts close by, so lane choice gets practised from early lessons."
+    else:
+        tip = f"We use these numbers to plan which lessons stay in {nm} and which need a drive out."
+    return f"""<section class="section"><div class="container" style="max-width:900px"><div class="section__head"><div class="eyebrow">Measured</div><h2 data-split>{nm} by the numbers.</h2></div>
+<table class="summary">{rows}</table>
+<p>{tip}</p>
+<p class="note mb-0">Pass rates are DVSA figures for {_DSQ["year"]}; road counts are from Ordnance Survey open data, measured from the centre of {nm}. The full road table, every street name and current test waiting times are on DriveSQ, the school that runs SQ Driving School: <a href="{d["url"]}">{nm} driving lesson data on DriveSQ</a>.</p></div></section>
+"""
+_nm = 0
+for _n in HOODS:
+    _p = f"driving-lessons/{_n['slug']}.html"
+    _blk = _measured(_n)
+    if _blk and _p in pages and _CTA in pages[_p]:
+        pages[_p] = pages[_p].replace(_CTA, _blk + _CTA, 1); _nm += 1
+print("measured blocks", _nm)
+_measured_has = lambda p: "by the numbers.</h2>" in pages.get(p, "")
 # every page gets checkable facts: GOV.UK fees, DVSA pass-rate data and its local test centre, with sources
 import re as _re
 _CENTRES = {"west didsbury": "west-didsbury", "cheetham hill": "cheetham-hill", "sale": "sale", "bredbury": "bredbury", "chadderton": "chadderton",
@@ -122,10 +157,10 @@ def _facts(path, html):
     return f"""<section class="section--tight"><div class="container"><div class="rx-method" data-reveal="up"><h3>Key facts, checked</h3><ul>
 <li><b>Provisional licence:</b> £34 online — apply from 15 years 9 months.</li>
 <li><b>Theory test:</b> £23. <b>Practical test:</b> £62 on weekdays, £75 evenings, weekends and bank holidays.</li>
-<li><b>National car test pass rate:</b> 48.7% in 2024-25 (DVSA data).</li>{cen}
+<li><b>Great Britain car test pass rate:</b> {_DSQ["national"]}% in {_DSQ["year"]} (DVSA data).</li>{cen}
 <li><b>Instructors:</b> ADIs (green badge) and PDIs (trainee, pink badge) — always disclosed before you book.</li>
 <li><b>Our prices:</b> see <a href="{root}prices.html">lesson prices</a> — manual and automatic are the same.</li></ul>
-<p class="rx-cite">Sources: <a href="https://www.gov.uk/apply-first-provisional-driving-licence" target="_blank" rel="noopener">GOV.UK provisional licence</a> · <a href="https://www.gov.uk/driving-test-cost" target="_blank" rel="noopener">GOV.UK test fees</a> · <a href="https://www.gov.uk/government/statistical-data-sets/car-driving-test-data-by-test-centre" target="_blank" rel="noopener">DVSA test data by centre</a> · <a href="https://passrates.uk/guide/driving-test-pass-rate-2024-2025" target="_blank" rel="noopener">passrates.uk national figure</a></p></div></div></section>
+<p class="rx-cite">Sources: <a href="https://www.gov.uk/apply-first-provisional-driving-licence" target="_blank" rel="noopener">GOV.UK provisional licence</a> · <a href="https://www.gov.uk/driving-test-cost" target="_blank" rel="noopener">GOV.UK test fees</a> · <a href="https://www.gov.uk/government/statistical-data-sets/car-driving-test-data-by-test-centre" target="_blank" rel="noopener">DVSA test data by centre</a></p></div></div></section>
 """
 _nf = 0
 for _p in list(pages):
@@ -150,7 +185,7 @@ for p in pages:
 index = ""
 for sec, plist in sorted(groups.items()):
     NEW = ("solihull", "driving-lessons-solihull", "research", "driving/", "test-routes", "test-faults", "learner-toolkit", "sitemap.html", "knowledge", "test-centres.html")
-    lm = lambda p: "2026-10-24" if p in MAN.all_pages() or p == "areas/manchester.html" else "2026-10-16" if p.startswith(NEW) or p in ("book.html", "contact.html", "privacy.html") else LASTMOD
+    lm = lambda p: "2026-12-20" if p.startswith("driving-lessons/") and _measured_has(p) else "2026-10-24" if p in MAN.all_pages() or p == "areas/manchester.html" else "2026-10-16" if p.startswith(NEW) or p in ("book.html", "contact.html", "privacy.html") else LASTMOD
     _prev = {}
     try:
         import re as _re
