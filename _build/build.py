@@ -65,6 +65,10 @@ import pages_sol_gaps as SOLG
 _g = SOLG.gap_pages()
 assert not (set(_g) & set(pages)), set(_g) & set(pages)
 pages.update(_g)
+import pages_birmingham as BRUM
+_b = BRUM.all_pages()
+assert not (set(_b) & set(pages)), set(_b) & set(pages)
+pages.update(_b)
 import pages_sol_local as SOLL
 _l = SOLL.all_pages()
 assert not (set(_l) & set(pages)), set(_l) & set(pages)
@@ -185,7 +189,7 @@ for p in pages:
 index = ""
 for sec, plist in sorted(groups.items()):
     NEW = ("solihull", "driving-lessons-solihull", "research", "driving/", "test-routes", "test-faults", "learner-toolkit", "sitemap.html", "knowledge", "test-centres.html")
-    lm = lambda p: "2026-12-20" if p.startswith("driving-lessons/") and _measured_has(p) else "2026-10-24" if p in MAN.all_pages() or p == "areas/manchester.html" else "2026-10-16" if p.startswith(NEW) or p in ("book.html", "contact.html", "privacy.html") else LASTMOD
+    lm = lambda p: "2026-12-20" if (p.startswith("driving-lessons/") and _measured_has(p)) or p.startswith("birmingham/") or p == BRUM.HUB else "2026-10-24" if p in MAN.all_pages() or p == "areas/manchester.html" else "2026-10-16" if p.startswith(NEW) or p in ("book.html", "contact.html", "privacy.html") else LASTMOD
     _prev = {}
     try:
         import re as _re

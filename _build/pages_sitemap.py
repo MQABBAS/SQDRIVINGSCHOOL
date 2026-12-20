@@ -7,6 +7,7 @@ SECTIONS = [
     ("learner-toolkit", "Learner toolkit", "Free interactive calculators and planners."),
     ("driving", "Toolkit pages", "Stopping distances, test-day planning, eyesight, hazard perception and more."),
     ("solihull", "Solihull (new)", "Driving lessons, test centres and guides across Solihull."),
+    ("birmingham", "Birmingham (new)", "A 10-hour lesson plan for every Birmingham area."),
     ("test-routes", "Driving test routes", "Road-by-road guides to every Greater Manchester test centre."),
     ("test-faults", "Driving test faults", "The most common reasons for failing, explained and fixed."),
     ("research", "Driving Data Lab", "Original research and statistics."),
