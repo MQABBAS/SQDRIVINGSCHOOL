@@ -14,7 +14,7 @@ def wizard_html():
         ("Manual or automatic?", "Same price either way.", _choices("wtrans", [("Manual", "⚙️", "Manual", "Drive any car once you pass"), ("Automatic", "🅰️", "Automatic", "No clutch, easier to learn"), ("Not sure", "🤔", "Not sure yet", "We'll help you decide")])),
         ("Where should we pick you up?", "Enter your postcode — we'll check it instantly.", '<div class="field mt-2"><label for="wpc">Postcode</label><input class="input input--big" id="wpc" name="wpostcode" type="text" autocomplete="postal-code" placeholder="e.g. M19 2AB"></div><p class="js-wpc" aria-live="polite" style="min-height:1.6em"></p>'),
         ("How much have you driven?", "No wrong answers.", _choices("wexp", [("Never driven", "🌱", "Never", "Complete beginner"), ("A few lessons", "🚗", "A few lessons", "Some experience"), ("Lots of lessons", "🛣️", "Lots", "Nearly test ready"), ("Failed a test before", "🔁", "Failed a test", "Let's fix those faults")])),
-        ("What would you like?", "You can always change later.", _choices("wpkg", [("2-hour lessons", "⏱️", "2-hour lessons", f"£70 each"), ("10-hour block", "📦", "10-hour block", "£350 · £320 discounted"), ("Intensive course", "⚡", "Intensive", "Pass in weeks"), ("Single 1-hour session", "1️⃣", "Single hour", "£40"), ("Not sure yet", "💬", "Not sure", "Let's chat")])),
+        ("What would you like?", "You can always change later.", _choices("wpkg", [("2-hour lessons", "⏱️", "2-hour lessons", f"£70 each"), ("10-hour block", "📦", "10-hour block", "£350 · £320 discounted"), ("Intensive course", "⚡", "Intensive", "Pass in weeks"), ("Not sure yet", "💬", "Not sure", "Let's chat")])),
         ("Do you qualify for a discount?", "Students and NHS staff: we'll check your uni/college student ID or NHS ID to confirm — then your 10 hours are £320. M16, M18 &amp; M19 postcodes get it automatically.", _choices("wdisc", [("NHS", "🏥", "NHS staff", "10 hrs £320 · NHS ID checked"), ("Student", "🎓", "Student", "10 hrs £320 · student ID checked"), ("None", "➖", "No discount", "That's fine!")])),
         ("When would you like to start?", "Pick up to 3 days that suit you — we'll confirm the exact time with you.", '<div class="wdates js-wdates" role="group" aria-label="Preferred start days"></div>' +
          _choices("wtime", [("Mornings", "🌅", "Mornings", "8am – 12pm"), ("Afternoons", "☀️", "Afternoons", "12pm – 5pm"), ("Evenings", "🌙", "Evenings", "5pm – 8pm")], "checkbox") +
@@ -89,7 +89,7 @@ def book_page():
 
 def voucher_page():
     root = ""
-    vals = [("40", "Single 1-hour session"), ("70", "One 2-hour lesson"), ("140", "Two 2-hour lessons"), ("350", "10-hour block")]
+    vals = [("70", "One 2-hour lesson"), ("140", "Two 2-hour lessons"), ("350", "10-hour block")]
     v = "".join(f'<input type="radio" name="vval" id="vv{i}" value="{a}" data-label="{l}" {"checked" if i == 1 else ""}><label for="vv{i}">£{a} · {l}</label>' for i, (a, l) in enumerate(vals))
     body = page_hero("Gift vouchers", "Give the gift of driving.", "Birthdays, 17th birthdays, Christmas, passing exams — a driving lesson voucher is a gift they'll actually use.", ["Gift vouchers"], root)
     body += f"""<section class="section--tight"><div class="container"><div class="tool neon-border" data-tool="voucher" data-reveal="up">

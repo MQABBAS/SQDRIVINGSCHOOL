@@ -33,7 +33,7 @@ SRC = {
     "theory": ("GOV.UK — Theory test: cars", "https://www.gov.uk/theory-test"),
     "pr_gm": ("passrates.uk — Greater Manchester test centres, 2024-25 (from DVSA data)", "https://passrates.uk/counties/greater-manchester"),
 }
-SIDE = (f'<p>£35/hr manual or automatic · single hour £40 · 10 hours £350 (£320 for NHS staff, students and M16, M18 &amp; M19) · free DriveSQ Student Portal · door-to-door pick-up.</p>'
+SIDE = (f'<p>£35/hr manual or automatic · 10 hours £350 (£320 for NHS staff, students and M16, M18 &amp; M19) · free DriveSQ Student Portal · door-to-door pick-up.</p>'
         f'<a class="btn btn--red btn--block" href="#book">{icon("calendar")} Book in 60 seconds</a>')
 HOODS = SEO.neighbourhoods()
 MAN_HOODS = sorted([h for h in HOODS if h["borough"] == "Manchester" and h["slug"] != "chorlton"], key=lambda h: h["name"])  # chorlton redirects to chorlton-cum-hardy
@@ -47,7 +47,6 @@ def _biz(path, name):
              "telephone": "+44 7352 932003", "priceRange": "£35–£350", "parentOrganization": {"@type": "Organization", "name": "DriveSQ", "url": "https://www.drivesq.co.uk"},
              "areaServed": [{"@type": "City", "name": "Manchester"}] + [{"@type": "Place", "name": h["name"] + ", Manchester"} for h in MAN_HOODS[:40]],
              "hasOfferCatalog": {"@type": "OfferCatalog", "name": "Driving lessons in Manchester", "itemListElement": [
-                 {"@type": "Offer", "name": "Single 1-hour driving lesson", "price": "40", "priceCurrency": "GBP"},
                  {"@type": "Offer", "name": "Driving lesson (2 hours or more), per hour", "price": "35", "priceCurrency": "GBP"},
                  {"@type": "Offer", "name": "10-hour block", "price": "350", "priceCurrency": "GBP"},
                  {"@type": "Offer", "name": "10-hour block for NHS staff, students and M16/M18/M19", "price": "320", "priceCurrency": "GBP"}]}}]
@@ -161,10 +160,10 @@ def pillar():
     other = "".join(f'<a class="chip" href="areas/{b}.html">{n}</a>' for b, n in [("salford", "Salford"), ("trafford", "Trafford"), ("stockport", "Stockport"), ("tameside", "Tameside"), ("oldham", "Oldham"), ("rochdale", "Rochdale"), ("bury", "Bury"), ("bolton", "Bolton"), ("wigan", "Wigan")])
     wd, ch = CENTRES["west-didsbury"], CENTRES["cheetham-hill"]
     body = f"""
-<p class="lead">SQ Driving School teaches manual and automatic driving lessons across the whole of Manchester — from the city centre and Ancoats to Didsbury, Chorlton, Levenshulme, Gorton, Wythenshawe, Cheetham Hill and Blackley. Lessons are <b>£35 an hour</b> (a single hour is £40), with door-to-door pick-up, and every learner gets the free <b>DriveSQ Student Portal</b> to see their progress, lessons and theory practice in one place.</p>
+<p class="lead">SQ Driving School teaches manual and automatic driving lessons across the whole of Manchester — from the city centre and Ancoats to Didsbury, Chorlton, Levenshulme, Gorton, Wythenshawe, Cheetham Hill and Blackley. Lessons are <b>£35 an hour</b> (2-hour minimum), with door-to-door pick-up, and every learner gets the free <b>DriveSQ Student Portal</b> to see their progress, lessons and theory practice in one place.</p>
 <h2>Driving lesson prices in Manchester</h2>
 <div class="rx-table-wrap" data-reveal="up"><table class="rx-table"><thead><tr><th>Option</th><th>Price</th><th>Best for</th></tr></thead><tbody>
-<tr><td>Single 1-hour lesson</td><td class="mono">£40</td><td>A refresher, a mock test or trying us out</td></tr>
+
 <tr><td>Standard lesson (2 hours or more)</td><td class="mono">£35/hr · £70 for 2 hours</td><td>Most learners — two hours means real progress each time</td></tr>
 <tr><td>10-hour block</td><td class="mono">£350</td><td>Steady weekly lessons</td></tr>
 <tr><td>10-hour block — NHS staff, students, M16/M18/M19</td><td class="mono">£320</td><td><a href="nhs-driving-lessons.html">NHS</a> · <a href="student-driving-lessons-manchester.html">students</a> · <a href="offer-m16-m18-m19.html">postcode offer</a></td></tr>
@@ -205,7 +204,7 @@ def pillar():
 <p>Want a guide you can come back to? <a href="guides/cost-of-learning-to-drive-manchester.html">The real cost of learning to drive in Manchester</a> · <a href="knowledge/driving-test-waiting-times-greater-manchester.html">test waiting times</a> · <a href="learner-toolkit.html">free learner toolkit</a>.</p>
 """
     faqs = [
-        ("How much are driving lessons in Manchester?", "With SQ Driving School it's £35 an hour for lessons of two hours or more, £40 for a single hour, £350 for 10 hours, or £320 for 10 hours for NHS staff, students and learners in M16, M18 and M19. Manual and automatic cost the same."),
+        ("How much are driving lessons in Manchester?", "With SQ Driving School it's £35 an hour for lessons of two hours or more, £350 for 10 hours, or £320 for 10 hours for NHS staff, students and learners in M16, M18 and M19. Manual and automatic cost the same."),
         ("How many driving lessons will I need?", "DVSA says learners need about 45 hours of professional lessons on average, plus private practice. Some people need fewer, some more — use the planner on this page for an estimate, and your instructor will give you an honest view after your first lesson."),
         ("Which driving test centre is best in Manchester?", f"Most Manchester learners use West Didsbury ({wd['rate']}% in 2024-25) or Cheetham Hill ({ch['rate']}%). Pick the one you can practise around and get a date at — preparation on that centre's roads matters more than its pass rate."),
         ("Do you pick up from home, work or college?", "Yes — door-to-door pick-up anywhere we cover in Manchester, including the city centre, universities and hospitals."),
@@ -224,7 +223,7 @@ def pillar():
              "Driving lessons in Manchester.",
              "Manual and automatic lessons across every Manchester postcode — £35/hr, door-to-door pick-up, the free DriveSQ Student Portal, and test-centre-route practice.",
              [("£35", "per hour, manual or automatic"), (str(len(CODES)), "Manchester postcodes covered"), (str(len(MAN_HOODS)), "neighbourhoods"), (f"{wd['rate']}%", "West Didsbury pass rate")],
-             ["£35/hr, single hour £40, 10 hours £350 — or £320 for NHS, students and M16/M18/M19.", "Same price for manual and automatic.",
+             ["£35/hr, 10 hours £350 — or £320 for NHS, students and M16/M18/M19.", "Same price for manual and automatic.",
               "Plan your lessons, cost and nearest test centre with your postcode.", "Practise on West Didsbury and Cheetham Hill test roads before your test."],
              body, faqs, ["lessons", "cost", "book", wd["rate_src"], ch["rate_src"], "pr_gm"], related, extra_schema=_biz(path, "SQ Driving School — Manchester"))
 
@@ -259,7 +258,7 @@ def instructors():
     faqs = [("How do I find a good driving instructor in Manchester?", "Check the windscreen badge (green for a fully qualified ADI, pink for a trainee), make sure the car has dual controls, get a clear price and ask how they'll track your progress. Or let us match you by postcode, gearbox and times."),
             ("Can I change instructor?", "Yes. If it isn't working, tell us and we'll match you with someone else."),
             ("Are your instructors DVSA approved?", "Instructors display their DVSA badge in the car — green for a qualified ADI, pink for a trainee under a trainee licence. Ask us which you'll have when we match you."),
-            ("How much does a driving instructor cost in Manchester?", "With SQ it's £35 an hour for lessons of two hours or more, £40 for a single hour, and £350 for 10 hours (£320 for NHS staff, students and M16/M18/M19).")]
+            ("How much does a driving instructor cost in Manchester?", "With SQ it's £35 an hour for lessons of two hours or more, and £350 for 10 hours (£320 for NHS staff, students and M16/M18/M19).")]
     return M(path, "Driving Instructors Manchester | Matched by Postcode | SQ Driving", "Instructors", ("Driving instructors", path),
              "Driving instructors in Manchester.", "We match you with an instructor who covers your postcode, teaches your gearbox and fits your times — and you can see every lesson in the DriveSQ Student Portal.",
              [("£35", "per hour"), ("ADI", "green badge = qualified"), ("1", "message to get matched"), ("Free", "Student Portal")],
@@ -282,7 +281,7 @@ def female():
 <li><b>Everything is written down</b> in your DriveSQ Student Portal — lessons, progress and notes.</li>
 <li><b>Change instructor any time.</b> If anything doesn't feel right, message us and we'll sort it.</li></ul>
 <h2>Same prices, every option</h2>
-<p>£35/hr manual or automatic, £40 for a single hour, £350 for 10 hours — or £320 for NHS staff, students and learners in M16, M18 and M19.</p>
+<p>£35/hr manual or automatic, £350 for 10 hours — or £320 for NHS staff, students and learners in M16, M18 and M19.</p>
 """
     faqs = [("Can I request a female driving instructor in Manchester?", "Yes. Ask when you book. We match you with a female instructor where one covers your postcode and fits your times, and tell you straight away if not."),
             ("Does it cost more?", "No — the same £35/hr as every lesson."),
@@ -371,13 +370,13 @@ def overseas():
 <h2>Prices</h2><p>£35/hr (2 hours or more), £40 for a single assessment hour. Manual or automatic.</p>
 """
     faqs = [("I have a foreign licence — do I need lessons?", "If you need to pass the UK test, a few lessons focused on UK test standards are strongly recommended — experienced drivers often fail on habits, not skill."),
-            ("How many lessons will an experienced driver need?", "Usually far fewer than a beginner. Book a 1-hour assessment (£40) and your instructor will tell you honestly."),
+            ("How many lessons will an experienced driver need?", "Usually far fewer than a beginner. Book a 2-hour assessment lesson (£70) and your instructor will tell you honestly."),
             ("Can I drive in the UK on my foreign licence?", "It depends on the country and how long you've lived here. Check GOV.UK's guidance on driving in Great Britain on a non-GB licence."),
             ("Can you help with the theory test?", "Yes — practise with our free theory quiz and see our theory test guide.")]
     return M(path, "Driving Lessons for Overseas Drivers Manchester | UK Test Ready", "Overseas drivers", ("Overseas drivers", path),
              "Driving lessons for overseas drivers in Manchester.", "Drove abroad? Find out whether you can exchange your licence, then get UK-test-ready with a few focused lessons on Manchester roads.",
-             [("12", "months on many foreign licences"), ("£40", "1-hour assessment"), ("£35", "per hour after"), ("Free", "Student Portal")],
-             ["Some licences can be exchanged — check GOV.UK for your country.", "Others: up to 12 months, then pass the UK tests.", "Experienced drivers fail on habits, not skill.", "Start with a 1-hour assessment."],
+             [("12", "months on many foreign licences"), ("£70", "2-hour assessment"), ("£35", "per hour after"), ("Free", "Student Portal")],
+             ["Some licences can be exchanged — check GOV.UK for your country.", "Others: up to 12 months, then pass the UK tests.", "Experienced drivers fail on habits, not skill.", "Start with a 2-hour assessment lesson."],
              body, faqs, ["nongb", "exchange", "theory"], REL + [("knowledge/foreign-licence-exchange-uk.html", "Licences", "Exchange a foreign licence", "What's allowed and how.")])
 
 
@@ -394,7 +393,7 @@ def older():
 <ul><li>A <b>provisional licence</b> (apply on GOV.UK).</li>
 <li>Your <b>eyesight</b>: you must be able to read a number plate from 20 metres, with glasses or contact lenses if you need them. <a href="driving/eyesight-test-20-metres.html">Check how far 20 metres is →</a></li>
 <li>Tell us about anything that affects your driving — we'll plan around it.</li></ul>
-<h2>Prices</h2><p>£35/hr (2 hours or more), £40 for a single hour, £350 for 10 hours — or £320 for NHS staff and learners in M16, M18 and M19.</p>
+<h2>Prices</h2><p>£35/hr (2 hours or more), £350 for 10 hours — or £320 for NHS staff and learners in M16, M18 and M19.</p>
 """
     faqs = [("Am I too old to learn to drive?", "No. There's no upper age limit in the UK — you need a provisional licence and to meet the eyesight standard."),
             ("Is automatic easier for older learners?", "Many find it easier because there's no clutch or gears, but an automatic licence only covers automatic cars."),

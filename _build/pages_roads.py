@@ -8,7 +8,7 @@ import pages_routes as RT
 import pages_seo as SEO
 
 HOODS = {h["slug"]: h for h in SEO.neighbourhoods()}
-SIDE = (f'<p>£35/hr manual or automatic · single hour £40 · 10 hours £350 (£320 for NHS staff, students and M16, M18 &amp; M19) · door-to-door pick-up.</p>'
+SIDE = (f'<p>£35/hr manual or automatic · 10 hours £350 (£320 for NHS staff, students and M16, M18 &amp; M19) · door-to-door pick-up.</p>'
         f'<a class="btn btn--red btn--block" href="#book">{icon("calendar")} Book in 60 seconds</a>')
 SRC = [("GOV.UK — The Highway Code", "https://www.gov.uk/guidance/the-highway-code"),
        ("GOV.UK — Learner drivers on motorways (from 4 June 2018)", "https://www.gov.uk/government/news/learner-drivers-will-be-allowed-on-motorways-from-2018"),
@@ -221,7 +221,7 @@ def road_page(r):
 <p class="mt-2"><a href="../roads.html">All Greater Manchester road guides →</a></p>"""
     faqs = [(f"Will I drive on {name} in my lessons?", "If it's near where you live or on your test centre's routes, yes — once you're ready. We always build up from quieter roads first."),
             (f"Is {name} on the driving test?", ("It appears on reported routes for " + ", ".join(c["name"] for c in tests) + ". Routes vary, so we practise the whole area.") if tests else "It isn't one of the roads we've seen on reported test routes, but it's useful everyday practice."),
-            ("How much are lessons?", "£35/hr for lessons of 2 hours or more, £40 for a single hour, £350 for 10 hours (£320 for NHS staff, students and M16/M18/M19).")]
+            ("How much are lessons?", "£35/hr for lessons of 2 hours or more, £350 for 10 hours (£320 for NHS staff, students and M16/M18/M19).")]
     stats = [(no or "Local road", "road"), (str(len(hard)), "things to master"), (str(len(tests)) if tests else "—", "test centres using it"), ("£35", "per hour")]
     keys = [h[0] for h in hard] + ["Practised with dual controls"]
     return shell(path, f"{name} — Learner Driver Guide | SQ Driving", "Road guide", [("Road guides", "roads.html"), (name, path)], f"{name}: a learner's guide.",

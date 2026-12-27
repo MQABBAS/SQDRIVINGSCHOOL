@@ -85,7 +85,7 @@ def first_lesson_page():
 <section class="section section--alt"><div class="container" style="max-width:900px"><div class="faq">
 <details data-reveal="up"><summary>Do I need to have passed my theory test first?</summary><div>No. You can start lessons as soon as you have your provisional licence. You'll need your theory test before you book your practical test.</div></details>
 <details data-reveal="up"><summary>Manual or automatic for my first lesson?</summary><div>Either — and the price is the same. Read our <a class="red" href="guides/manual-vs-automatic.html">manual vs automatic guide</a> if you're not sure.</div></details>
-<details data-reveal="up"><summary>Can I have just one hour for my first lesson?</summary><div>Yes — a single 1-hour session is £40. Most learners prefer 2 hours (£70) because it gives time to settle in.</div></details>
+<details data-reveal="up"><summary>Can I have just one hour for my first lesson?</summary><div>No — every lesson is 2 hours minimum (£70, £35 an hour). Two hours gives you time to settle in and make real progress.</div></details>
 <details data-reveal="up"><summary>I'm really nervous. What should I do?</summary><div>Tell us when you book, and visit our <a class="red" href="comfort.html">Comfort Zone</a> for a personal comfort plan and a calm-breathing coach.</div></details>
 </div></div></section>
 {cta(root, "Your first drive is closer than you think.", "Message us on WhatsApp to book your first lesson.")}"""

@@ -127,7 +127,7 @@ def _biz(path, area, pcs):
     return [{"@context": "https://schema.org", "@type": "DrivingSchool", "name": f"SQ Driving School — {area}", "url": f"{SITE}/{path}", "telephone": "+44 7352 932003",
              "priceRange": "£35–£350", "parentOrganization": {"@type": "Organization", "name": "DriveSQ", "url": DSQ},
              "areaServed": [{"@type": "Place", "name": f"{area}, Solihull"}] + [{"@type": "Place", "name": p} for p in pcs],
-             "makesOffer": [{"@type": "Offer", "name": "Single 1-hour driving lesson", "price": "40", "priceCurrency": "GBP"}, {"@type": "Offer", "name": "Driving lesson (2 hours or more), per hour", "price": "35", "priceCurrency": "GBP"}, {"@type": "Offer", "name": "New learner offer: first 10 hours", "price": "330", "priceCurrency": "GBP"}, {"@type": "Offer", "name": "10-hour block", "price": "350", "priceCurrency": "GBP"}]}]
+             "makesOffer": [{"@type": "Offer", "name": "Driving lesson (2 hours or more), per hour", "price": "35", "priceCurrency": "GBP"}, {"@type": "Offer", "name": "New learner offer: first 10 hours", "price": "330", "priceCurrency": "GBP"}, {"@type": "Offer", "name": "10-hour block", "price": "350", "priceCurrency": "GBP"}]}]
 
 
 # ============================================================ TEST CENTRES

@@ -41,7 +41,7 @@ def area_page(slug):
               f'<tr><td>Dual carriageway within a mile</td><td>{a["dual"]:g} mi</td></tr>' + (f'<tr><td>Nearest motorway junction</td><td>{a["mj"][0][1]} · {mi(a["mj"][0][0])}</td></tr>' if a["mj"] else "")
               + (f'<tr><td>Stations</td><td>{", ".join(a["stations"])}</td></tr>' if a["stations"] else ""))
     near = "".join(f'<a class="chip" href="{s}.html">{A[s]["name"]}</a>' for s in a["near"] if s in A)
-    faqs = [(f"How much are driving lessons in {n}?", "£70 for a 2-hour lesson (£35 an hour), £40 for a single hour, or £350 for 10 hours. NHS staff and students pay £320 for 10 hours. Manual and automatic are the same price."),
+    faqs = [(f"How much are driving lessons in {n}?", "£70 for a 2-hour lesson (£35 an hour), or £350 for 10 hours. NHS staff and students pay £320 for 10 hours. Manual and automatic are the same price."),
             (f"Do you cover {n} ({codes})?", "Send your postcode when you book. We confirm an instructor for your street before you pay, or tell you straight away if we can't."),
             (f"Which test centre do {n} learners use?", f"{c0[0]} is the nearest, about {mi(c0[1])} away, with a {c0[2]}% pass rate in {D['year']} (DVSA). {c1[0]} is next at {mi(c1[1])}."),
             (f"Will I really be test-ready after 10 hours in {n}?", "Most learners need more than 10 hours. This plan covers your first 10; after that your instructor sets the next steps in the Student Portal, based on how you drive."),
@@ -84,7 +84,7 @@ def hub():
         for c in A[s]["centres"]: cen[c[0]] = c
     crows = "".join(f'<tr><td><a href="{c[5]}">{c[0]}</a></td><td>{c[2]}%</td><td>{c[3]}%</td><td>{c[4]:g} weeks</td><td>{sum(1 for s in A if A[s]["centres"][0][0] == c[0])}</td></tr>' for c in sorted(cen.values(), key=lambda c: -c[2]))
     norb = sum(1 for s in A if A[s]["rb"] == 0); nod = sum(1 for s in A if A[s]["dual"] < 0.3)
-    faqs = [("How much are driving lessons in Birmingham?", "£70 for a 2-hour lesson (£35 an hour), £40 for a single hour, or £350 for 10 hours. NHS staff and students pay £320 for 10 hours. Manual and automatic are the same price."),
+    faqs = [("How much are driving lessons in Birmingham?", "£70 for a 2-hour lesson (£35 an hour), or £350 for 10 hours. NHS staff and students pay £320 for 10 hours. Manual and automatic are the same price."),
             ("Which parts of Birmingham do you cover?", f"The {len(A)} areas listed on this page. Send your postcode when you book and we confirm an instructor for your street before you pay."),
             ("Which Birmingham driving test centre should I choose?", "Usually the nearest, because you can practise on the roads around it. The table on this page shows each centre's DVSA pass rate and waiting time."),
             ("What is different about SQ Driving School?", "Each area gets a 10-hour plan built on the roads that are really there, and every lesson is tracked in the free DriveSQ Student Portal app."),

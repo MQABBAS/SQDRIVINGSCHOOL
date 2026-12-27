@@ -72,7 +72,7 @@ SERVICES = [
      [("What happens in my first lesson?", "Licence and eyesight check, a drive to a quiet area, the controls explained, then your first drive. See our first-lesson guide."), ("What do I need to start?", "Your provisional driving licence.")]),
     ("refresher-driving-lessons", "Refresher Driving Lessons", "users",
      "Passed years ago but lost your confidence? Moved to Manchester from somewhere quieter? Refresher lessons get you back on the road comfortably.",
-     ["Tailored to the roads you're worried about", "Motorways, city centre or parking — your choice", "£70 per 2-hour lesson", "Single 1-hour session from £40"],
+     ["Tailored to the roads you're worried about", "Motorways, city centre or parking — your choice", "£70 per 2-hour lesson", "2-hour minimum"],
      [("How many refresher lessons will I need?", "Many drivers feel confident again after just a few lessons. We'll agree a plan after your first one."), ("Can you help with motorway driving?", "Yes — motorway refreshers are one of our most popular requests.")]),
     ("motorway-driving-lessons", "Motorway Driving Lessons", "road",
      "Learner drivers can drive on motorways with an approved instructor in a dual-controlled car. Learn joining, lane discipline and leaving safely around the M60, M62, M56 and M61.",
@@ -92,7 +92,7 @@ SERVICES = [
      [("What proof do I need?", "An NHS ID badge, NHS email address or a recent payslip."), ("Can lessons fit around night shifts?", "Message us your shift pattern and we'll work around it.")]),
     ("affordable-driving-lessons", "Affordable Driving Lessons", "pound",
      "Clear, honest prices with no hidden fees: £35 an hour in 2-hour lessons, 10-hour blocks for £350, and £320 for NHS staff, students and M16, M18 & M19.",
-     ["£70 per 2-hour lesson", "10 hours £350 — or £320 with a discount", "Single 1-hour session £40", "Free Student Portal included"],
+     ["£70 per 2-hour lesson", "10 hours £350 — or £320 with a discount", "2-hour minimum", "Free Student Portal included"],
      [("Are there any hidden costs?", "No. Lesson prices are on our website. DVSA test fees are paid separately to the DVSA."), ("How can I save money?", "Book 10-hour blocks with a discount, and use the free portal for theory revision.")]),
     ("pass-plus-courses", "Pass Plus Courses", "shield",
      "Just passed? Pass Plus is extra training after your test covering town, all-weather, rural, night, dual carriageway and motorway driving.",
@@ -164,7 +164,7 @@ def crumbs_schema(items):
 
 def prices_block():
     return f"""<div class="grid grid--3" data-stagger=".08">
-  <article class="card" data-reveal="up"><div class="card__icon">{icon('clock')}</div><h3>£70 · 2-hour lesson</h3><p class="mb-0">£35 per hour. Our standard lesson. Single 1-hour session £40.</p></article>
+  <article class="card" data-reveal="up"><div class="card__icon">{icon('clock')}</div><h3>£70 · 2-hour lesson</h3><p class="mb-0">£35 per hour. Our standard lesson. 2-hour minimum.</p></article>
   <article class="card" data-reveal="up"><div class="card__icon">{icon('layers')}</div><h3>£350 · 10 hours</h3><p class="mb-0">Block booking for manual or automatic lessons.</p></article>
   <article class="card" data-reveal="up"><div class="card__icon">{icon('heart')}</div><h3>£320 · 10 hours</h3><p class="mb-0">For NHS staff, students, and learners in M16, M18 &amp; M19.</p></article>
 </div>"""
@@ -193,7 +193,7 @@ def neighbourhood_page(n, all_n):
     if offer:
         offer_html = f'<section class="section--tight"><div class="container"><div class="offer zone-dark" data-reveal="zoom"><div class="eyebrow">Special offer in {n["name"]}</div><h2>10 hours for <span class="glow-text">£320</span></h2><div class="offer__codes">{"".join(f"<span class={chr(39)}offer__code{chr(39)}>{c}</span>" for c in offer)}</div><p>Learners picked up in {", ".join(offer)} save £30 on a 10-hour block — no NHS or student ID needed.</p><a class="btn btn--red" href="{root}book.html">Book the offer</a></div></div></section>'
     faqs = [(fq(0), f"Yes. SQ Driving School covers all of {codes} in {bname}, with pick-up from your home, college or work."),
-            (fq(1), "£70 for a 2-hour lesson (£35/hr), £40 for a single hour, or £350 for 10 hours. NHS staff and students pay £320 for 10 hours." + (f" Learners in {', '.join(offer)} also get 10 hours for £320." if offer else "")),
+            (fq(1), "£70 for a 2-hour lesson (£35/hr), or £350 for 10 hours. NHS staff and students pay £320 for 10 hours." + (f" Learners in {', '.join(offer)} also get 10 hours for £320." if offer else "")),
             (fq(2), f"Learners in {n['name']} usually test at {' or '.join(centres)}. Book your test on GOV.UK and we'll help you choose."),
             (fq(3), f"Yes — manual and automatic lessons in {n['name']} are the same price.")]
     faq_html = "".join(f'<details data-reveal="up"><summary>{q}</summary><div>{a}</div></details>' for q, a in faqs)

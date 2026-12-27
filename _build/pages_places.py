@@ -12,7 +12,7 @@ import local_districts as LD
 
 HOODS = {h["slug"]: h for h in SEO.neighbourhoods()}
 CBY = {c["slug"]: c for c in RT.C}
-SIDE = (f'<p>£35/hr manual or automatic · single hour £40 · 10 hours £350 (£320 for NHS staff, students and M16, M18 &amp; M19) · door-to-door pick-up.</p>'
+SIDE = (f'<p>£35/hr manual or automatic · 10 hours £350 (£320 for NHS staff, students and M16, M18 &amp; M19) · door-to-door pick-up.</p>'
         f'<a class="btn btn--red btn--block" href="#book">{icon("calendar")} Book in 60 seconds</a>')
 GOV = {"prov": ("GOV.UK — Apply for your first provisional driving licence", "https://www.gov.uk/apply-first-provisional-driving-licence"),
        "theory": ("GOV.UK — Theory test: cars", "https://www.gov.uk/theory-test"),
@@ -160,19 +160,19 @@ def work_page(w):
     path = f"work/{slug}.html"
     body = f"""<p class="lead">Driving lessons for people who work at {name} ({where}). {note}</p>
 <h2>Lessons that fit your work</h2>
-<ul>{"<li><b>Shift-friendly:</b> early mornings, late afternoons and days off — tell us your rota.</li>" if shifts else "<li><b>Before or after work, or at lunchtime</b> — a single hour is £40, two hours £70.</li>"}
+<ul>{"<li><b>Shift-friendly:</b> early mornings, late afternoons and days off — tell us your rota.</li>" if shifts else "<li><b>Before or after work, or at lunchtime</b> — a 2-hour lesson is £70.</li>"}
 <li><b>Pick-up from work or home</b> — wherever it's safe and legal to stop.</li>
 </ul>
 {_pick("w:" + slug, area, cs)}
-<p>Local area: {area_link(area)} · usual test centre{"s" if len(cs) > 1 else ""}: {centre_html(cs)}. Lessons £35/hr, £40 for a single hour, 10 hours £350. <a href="../prices.html">Prices →</a></p>
+<p>Local area: {area_link(area)} · usual test centre{"s" if len(cs) > 1 else ""}: {centre_html(cs)}. Lessons £35/hr, 10 hours £350. <a href="../prices.html">Prices →</a></p>
 <p class="note">SQ Driving School isn't connected to {name}; we teach lots of people who work there.</p>"""
     faqs = [(f"Can you pick me up from {name}?", "Yes, from anywhere safe and legal to stop, or from home."),
             ("Can lessons fit around shifts?", "Yes — tell us your rota and we'll match an instructor whose hours fit."),
-            ("How much are lessons?", "£35/hr for 2 hours or more, £40 for a single hour, £350 for 10 hours.")]
+            ("How much are lessons?", "£35/hr for 2 hours or more, £350 for 10 hours.")]
     first = CBY[cs[0]]["name"] if cs and cs[0] in CBY else "your local"
     return shell(path, f"Driving Lessons for {name} Workers | SQ Driving", "Workplaces", [("Workplaces", "work.html"), (name, path)],
                  f"Driving lessons for people who work at {name}.", f"Lessons around your {'shifts' if shifts else 'working day'} at {name}, {where} — pick-up from work or home, £35/hr.",
-                 [("£35", "per hour"), ("£40", "single hour"), (first, "test centre"), ("Free", "Student Portal")],
+                 [("£35", "per hour"), ("£70", "2-hour lesson"), (first, "test centre"), ("Free", "Student Portal")],
                  ["Lessons around your working hours.", "Pick-up from work or home.", "Learn your own commute.", f"Practise on {first} test routes."],
                  body, faqs, [GOV["lessons"], GOV["mway"]],
                  [("driving-lessons-manchester.html", "Manchester", "Driving lessons in Manchester", "Prices, areas and the planner."), ("evening-weekend-driving-lessons-manchester.html", "Timing", "Evening & weekend lessons", "Around work and family."), ("nhs-driving-lessons.html", "NHS", "NHS staff discount", "10 hours £320.")],

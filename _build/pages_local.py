@@ -92,7 +92,7 @@ def _faqs_html(faqs):
 
 def _std_faqs(place, code):
     offer = code in OFFER
-    return [(f"How much are driving lessons in {place}?", "£70 for a 2-hour lesson (£35/hr) or £40 for a single hour. 10 hours is " + ("£320 for everyone picked up in " + code + "." if offer else "£350, or £320 for students and NHS staff once we've checked your ID.")),
+    return [(f"How much are driving lessons in {place}?", "£70 for a 2-hour lesson (£35/hr). Lessons are 2 hours minimum. 10 hours is " + ("£320 for everyone picked up in " + code + "." if offer else "£350, or £320 for students and NHS staff once we've checked your ID.")),
             (f"Do you teach automatic in {place}?", "Yes — manual and automatic lessons are the same price, in dual-control cars.")]
 
 
@@ -202,7 +202,7 @@ def hood_page(slug):
   <div data-reveal="right" class="prose"><h2 class="mt-0">Your 10-hour plan in {nm}</h2>{plan_html(slug, code)}<p>See the full <a href="{root}postcodes/{code.lower()}.html">{code} guide</a> for the step-by-step road ladder we use in this part of {d['borough']}.</p></div>
 </div></section>
 <section class="section--tight"><div class="container"><div class="callout callout--ok" data-reveal="up"><b>Ways to save in {nm}:</b> {('everyone picked up in ' + code + ' gets 10 hours for £320; ') if offer else ''}students and NHS staff get 10 hours for £320 after an ID check; and you can <a href="{root}free-prize-draw.html">enter our free £35 voucher draw</a> when you book.</div></div></section>
-<section class="section section--alt"><div class="container" style="max-width:900px"><div class="section__head"><div class="eyebrow">Prices</div><h2 data-split>Prices in {nm}.</h2></div><table class="summary"><tr><td>2-hour lesson</td><td><b>£70</b> (£35/hr)</td></tr><tr><td>Single 1-hour session</td><td><b>£40</b></td></tr><tr><td>10-hour block</td><td><b>{'£320 (' + code + ' offer)' if offer else '£350'}</b></td></tr><tr><td>Students &amp; NHS staff</td><td><b>£320</b> for 10 hours after an ID check</td></tr></table><p class="note mt-1 mb-0">Same price for manual and automatic. <a href="{root}prices.html">See every price and build a package</a>.</p></div></section>
+<section class="section section--alt"><div class="container" style="max-width:900px"><div class="section__head"><div class="eyebrow">Prices</div><h2 data-split>Prices in {nm}.</h2></div><table class="summary"><tr><td>2-hour lesson</td><td><b>£70</b> (£35/hr)</td></tr><tr><td>10-hour block</td><td><b>{'£320 (' + code + ' offer)' if offer else '£350'}</b></td></tr><tr><td>Students &amp; NHS staff</td><td><b>£320</b> for 10 hours after an ID check</td></tr></table><p class="note mt-1 mb-0">Same price for manual and automatic. <a href="{root}prices.html">See every price and build a package</a>.</p></div></section>
 <section class="section"><div class="container" style="max-width:900px"><div class="section__head"><div class="eyebrow">{nm} FAQ</div><h2 data-split>Questions from {nm} learners.</h2></div><div class="faq">{_faqs_html(faqs)}</div></div></section>
 {('<section class="section section--alt"><div class="container"><div class="section__head"><div class="eyebrow">Also in ' + code + '</div><h2 data-split>Nearby neighbourhoods.</h2></div><div class="grid grid--3" data-stagger=".05">' + sib_cards + '</div></div></section>') if sib_cards else ''}
 <section class="section"><div class="container"><div class="tool neon-border" data-reveal="up" style="max-width:820px;margin:0 auto">{postcode_form(True, "Check your exact postcode")}</div>

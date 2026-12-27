@@ -330,7 +330,7 @@ def lesson_pages():
           ["£35 an hour, manual or automatic — same price.", "No booking fees, no fuel surcharges.", "New learners: first 10 hours £330. Then 10 hours £350, or £320 for NHS staff and students.", "Typical advertised Solihull rates: roughly £32–£42 an hour."],
           """<p class="lead">One clear price list — no booking fees, no "from" prices, no surcharge for automatic.</p>
 <div class="rx-table-wrap"><table class="rx-table"><thead><tr><th>What</th><th>Price</th><th>Per hour</th></tr></thead><tbody>
-<tr><td>Single 1-hour lesson (manual or automatic)</td><td><b>£40</b></td><td>£40</td></tr><tr><td>2-hour lesson</td><td><b>£70</b></td><td>£35</td></tr>
+<tr><td>2-hour lesson</td><td><b>£70</b></td><td>£35</td></tr>
 <tr><td>🎉 New learner offer — your first 10-hour block</td><td><b>£330</b></td><td>£33</td></tr><tr><td>10-hour block</td><td><b>£350</b></td><td>£35</td></tr><tr><td>10-hour block — NHS staff and students</td><td><b>£320</b></td><td>£32</td></tr>
 <tr><td>DriveSQ Student Portal</td><td><b>Free</b></td><td>—</td></tr><tr><td>Booking fee</td><td><b>£0</b></td><td>—</td></tr></tbody></table></div>
 <h2>What does learning to drive cost in Solihull?</h2><p>Using the DVSA's average of about 45 hours of lessons, that's around £1,575 at £35/hr — less with blocks — plus the £23 theory test and £62 weekday practical test (£75 evenings, weekends and bank holidays). Use our <a href="../driving/learning-to-drive-timeline-planner.html">timeline planner</a> for your own numbers.</p>

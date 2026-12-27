@@ -261,7 +261,7 @@ def borough_page(b):
   <div data-reveal="right"><div class="card"><div class="card__icon">{icon('road')}</div><h3>Local roads we'll master</h3><p>{roads}</p><h3 class="mt-2">Nearby test centres</h3><p class="mb-0">{' and '.join(centres)} — see our <a class="red" href="{root}test-centres.html">test centre guide</a>.</p></div></div>
 </div></section>
 <section class="section section--alt"><div class="container"><div class="grid grid--3" data-stagger=".08">
-  <article class="card" data-reveal="up"><div class="card__icon">{icon('pound')}</div><h3>£70 per 2 hours</h3><p class="mb-0">£35/hr standard. Single 1-hour session £40.</p></article>
+  <article class="card" data-reveal="up"><div class="card__icon">{icon('pound')}</div><h3>£70 per 2 hours</h3><p class="mb-0">£35/hr standard. 2-hour minimum.</p></article>
   <article class="card" data-reveal="up"><div class="card__icon">{icon('heart')}</div><h3>£320 for 10 hours</h3><p class="mb-0">For NHS staff and students in {name}{" — and everyone in " + ", ".join(c for c in codes if c in ("M16","M18","M19")) if has_offer else ""}.</p></article>
   <article class="card" data-reveal="up"><div class="card__icon">{icon('phone-app')}</div><h3>Free Student Portal</h3><p class="mb-0">Track progress, revise theory and message your instructor.</p></article>
 </div></div></section>
@@ -276,7 +276,7 @@ def borough_page(b):
 
 FAQS = [
     ("Prices", [
-        ("How much are your driving lessons?", "Our standard lesson is 2 hours for £70 (£35/hr). A single 1-hour session is £40. A 10-hour block is £350."),
+        ("How much are your driving lessons?", "Our standard lesson is 2 hours for £70 (£35/hr). Lessons are 2 hours minimum. A 10-hour block is £350."),
         ("Why is the minimum lesson 2 hours?", "Two hours gives time to warm up, learn a new skill and practise it properly. If you only want one hour, a single session is £40."),
         ("Do automatic lessons cost more?", "No — our prices are the same for manual and automatic."),
         ("How do I pay?", "Message us on WhatsApp and we'll explain payment options. Block bookings are paid in advance."),
@@ -344,7 +344,7 @@ def contact_page():
       <div class="field"><label for="ce">Email <span class="note">(optional)</span></label><input class="input" id="ce" name="Email" type="email" inputmode="email" autocomplete="email"></div>
       <div class="field"><label for="cp">Postcode</label><input class="input" id="cp" name="Postcode" autocomplete="postal-code" placeholder="e.g. M19 2AB"></div>
       <div class="field"><label for="cg">Gearbox</label><select class="select" id="cg" name="Gearbox"><option>Manual</option><option>Automatic</option><option>Not sure</option></select></div>
-      <div class="field"><label for="ci">I'm interested in</label><select class="select" id="ci" name="Interested in"><option>2-hour lessons (£70)</option><option>10-hour block (£350)</option><option>NHS discount (£320)</option><option>Student discount (£320)</option><option>M16/M18/M19 offer (£320)</option><option>Intensive course</option><option>Single 1-hour session (£40)</option><option>Something else</option></select></div>
+      <div class="field"><label for="ci">I'm interested in</label><select class="select" id="ci" name="Interested in"><option>2-hour lessons (£70)</option><option>10-hour block (£350)</option><option>NHS discount (£320)</option><option>Student discount (£320)</option><option>M16/M18/M19 offer (£320)</option><option>Intensive course</option><option>Something else</option></select></div>
       <div class="field"><label for="cm">Message</label><textarea class="textarea" id="cm" name="Message" placeholder="Experience, availability, test date…"></textarea></div>
       <button class="btn btn--red btn--block" type="submit">Send my enquiry</button>
       <p class="js-cstatus form-status" aria-live="polite"></p>

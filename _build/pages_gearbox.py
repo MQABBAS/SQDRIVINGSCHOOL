@@ -78,7 +78,7 @@ def gearbox_area_page(kind, n, all_n):
     sibs = [x for x in all_n if x["borough"] == bname and x["slug"] != n["slug"]][:14]
     sib_html = "".join(f'<a class="chip" href="{x["slug"]}.html">{K} lessons {x["name"]}</a>' for x in sibs)
     offer_line = f" Learners in {', '.join(offer)} pay just £320 for 10 hours." if offer else ""
-    faqs = [(f"How much are {kind} driving lessons in {n['name']}?", f"£70 for a 2-hour lesson (£35/hr), £40 for a single hour, or £350 for 10 hours — £320 for NHS staff and students.{offer_line}"),
+    faqs = [(f"How much are {kind} driving lessons in {n['name']}?", f"£70 for a 2-hour lesson (£35/hr), or £350 for 10 hours — £320 for NHS staff and students.{offer_line}"),
             (f"Do {kind} lessons cost more than {other}?", "No. SQ Driving School charges the same for manual and automatic lessons."),
             ((f"Can I drive a manual car if I pass in an automatic?", "No — an automatic licence only covers automatic cars. You'd need to pass a manual test to drive manual cars.") if auto else
              (f"Can I drive an automatic if I pass in a manual?", "Yes — a manual licence covers both manual and automatic cars.")),
@@ -169,7 +169,7 @@ def pillar(kind, hoods):
 <p>Finding the biting point, moving off without stalling, choosing gears, hill starts, clutch control in queues and manoeuvres, and independent driving. Stalling is normal — we practise somewhere quiet until it clicks.</p>
 <h2>Taking your test in a manual</h2>
 <p>You take your test in an SQ manual car at a Greater Manchester centre, with a warm-up lesson first. Pass, and you're licensed for manual and automatic cars.</p>"""
-    faqs = [(f"How much are {kind} driving lessons in Manchester?", "£70 for a 2-hour lesson (£35/hr), £40 for a single hour, or £350 for 10 hours — £320 for NHS staff, students and learners in M16, M18 and M19."),
+    faqs = [(f"How much are {kind} driving lessons in Manchester?", "£70 for a 2-hour lesson (£35/hr), or £350 for 10 hours — £320 for NHS staff, students and learners in M16, M18 and M19."),
             (f"Do you offer {kind} lessons across Greater Manchester?", f"Yes — all 10 boroughs and {len(hoods)} neighbourhoods. Find yours below."),
             ("Is automatic or manual cheaper?", "Neither with SQ — they're the same price."),
             ("Should I learn manual or automatic?", "It depends on the cars you'll drive and how you feel about learning. Take the quiz on this page for a personal recommendation.")]
@@ -181,7 +181,7 @@ def pillar(kind, hoods):
                      f'<div class="btn-row mt-2" data-reveal="up"><a class="btn btn--red" href="book.html">{icon("calendar")} Book {kind} lessons</a><a class="btn btn--ghost" href="#quiz">Manual or automatic? Take the quiz</a></div>')
     body += reassure()
     body += f"""<section class="section"><div class="container article-grid"><article class="prose">{body_html}</article>
-<aside><div class="card"><div class="card__icon">{icon('auto' if auto else 'gear')}</div><h3>{K} lessons</h3><table class="summary"><tr><td>2-hour lesson</td><td>£70</td></tr><tr><td>Single hour</td><td>£40</td></tr><tr><td>10 hours</td><td>£350</td></tr><tr><td>NHS / students / M16·M18·M19</td><td>£320</td></tr></table><a class="btn btn--red btn--block" href="book.html">Book now</a><a class="btn btn--ghost btn--block mt-1" href="{other}-driving-lessons-manchester.html">{other.capitalize()} lessons instead</a></div></aside></div></section>
+<aside><div class="card"><div class="card__icon">{icon('auto' if auto else 'gear')}</div><h3>{K} lessons</h3><table class="summary"><tr><td>2-hour lesson</td><td>£70</td></tr><tr><td>10 hours</td><td>£350</td></tr><tr><td>NHS / students / M16·M18·M19</td><td>£320</td></tr></table><a class="btn btn--red btn--block" href="book.html">Book now</a><a class="btn btn--ghost btn--block mt-1" href="{other}-driving-lessons-manchester.html">{other.capitalize()} lessons instead</a></div></aside></div></section>
 <section class="section section--alt" id="quiz"><div class="container" style="max-width:900px"><div class="tool neon-border" data-tool="gearbox" data-reveal="up">
 <div class="tool__head"><div class="card__icon">{icon('gear')}</div><div><h3>Manual or automatic? 5-question quiz</h3><p class="mb-0 note">Get a personal recommendation in 30 seconds.</p></div></div>
 <form>{qz}<button class="btn btn--red btn--block" type="submit">Show my recommendation</button><div class="result" role="status" aria-live="polite"></div></form></div></div></section>

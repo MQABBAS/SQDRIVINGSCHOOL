@@ -85,7 +85,7 @@ def postcode_page(entry, all_codes, hoods):
     if offer:
         offer_html = f'<section class="section--tight"><div class="container"><div class="offer zone-dark" data-reveal="zoom"><div class="eyebrow">{code} special offer</div><h2>10 hours for <span class="glow-text">£320</span></h2><div class="offer__codes"><span class="offer__code">{code}</span></div><p>Every learner picked up in {code} saves £30 on a 10-hour block — no ID needed.</p><a class="btn btn--red" href="{root}book.html">Book the offer</a></div></div></section>'
     faqs = [(f"Do you give driving lessons in {code}?", f"Yes. SQ Driving School covers all of {code} ({', '.join(names)}) in {bname}, with door-to-door pick-up."),
-            (f"How much are driving lessons in {code}?", "£70 per 2-hour lesson (£35/hr), £40 for a single hour, or 10 hours for " + ("£320 with the " + code + " offer." if offer else "£350 — £320 for NHS staff and students.")),
+            (f"How much are driving lessons in {code}?", "£70 per 2-hour lesson (£35/hr), or 10 hours for " + ("£320 with the " + code + " offer." if offer else "£350 — £320 for NHS staff and students.")),
             (f"Which test centre is closest to {code}?", f"Learners in {code} usually test at {' or '.join(centres)}."),
             (f"Do you teach automatic in {code}?", "Yes — manual and automatic, same price.")]
     faq_html = "".join(f'<details data-reveal="up"><summary>{q}</summary><div>{a}</div></details>' for q, a in faqs)
@@ -162,7 +162,7 @@ def near_me_page(all_codes, hoods):
     by = {h["slug"]: h for h in hoods}
     pop = "".join(f'<a class="chip" href="driving-lessons/{s}.html">{by[s]["name"]}</a>' for s in popular if s in by)
     faqs = [("Do you offer driving lessons near me?", "If you're anywhere in Greater Manchester, yes. Enter your postcode above to check instantly."),
-            ("How much are driving lessons near me?", "£70 per 2-hour lesson, £40 for a single hour, £350 for 10 hours — or £320 for NHS staff, students and M16, M18 & M19."),
+            ("How much are driving lessons near me?", "£70 per 2-hour lesson, £350 for 10 hours — or £320 for NHS staff, students and M16, M18 & M19."),
             ("Do you pick up from home?", "Yes — door-to-door pick-up from home, school, college, university or work.")]
     fq = "".join(f'<details data-reveal="up"><summary>{q}</summary><div>{a}</div></details>' for q, a in faqs)
     body = page_hero("Near me", "Driving lessons near you.", f"We cover all 10 Greater Manchester boroughs, {len(all_codes)} postcode districts and over {len(hoods)} neighbourhoods. Enter your postcode to see local prices and offers.", ["Near me"], root)

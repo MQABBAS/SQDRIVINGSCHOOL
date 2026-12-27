@@ -30,14 +30,6 @@ def postcode_form(big=False, label="Enter your postcode"):
 
 def price_cards(root):
     return f"""<div class="grid grid--3" data-stagger=".12">
-  <article class="card price-card" data-reveal="up" data-tilt="6">
-    <div class="eyebrow">Taster</div>
-    <h3>Single 1-hour session</h3>
-    <div class="price">£40<small> / 1 hr</small></div>
-    <p>A one-off hour — perfect for an assessment or a quick refresher.</p>
-    <ul><li>Manual or automatic</li><li>Door-to-door pick-up</li><li>Free DriveSQ Student Portal</li></ul>
-    <a class="btn btn--ghost btn--block" data-wa="Hi! I'd like to book a single 1-hour session (£40)." href="https://wa.me/{WA}">Book 1 hour</a>
-  </article>
   <article class="card price-card price-card--featured neon-border" data-reveal="up" data-tilt="6">
     <span class="price-card__tag">Most popular</span>
     <div class="eyebrow">Standard lesson</div>
@@ -69,8 +61,7 @@ def builder(root):
         <input type="radio" name="trans" id="bt1" value="Manual" checked><label for="bt1">Manual</label>
         <input type="radio" name="trans" id="bt2" value="Automatic"><label for="bt2">Automatic</label></div></div>
       <div class="field"><span class="label">Booking type</span><div class="seg">
-        <input type="radio" name="type" id="ty1" value="hours" checked><label for="ty1">Lessons / blocks</label>
-        <input type="radio" name="type" id="ty2" value="single"><label for="ty2">Single 1-hour (£40)</label></div></div>
+        <input type="radio" name="type" id="ty1" value="hours" checked><label for="ty1">Lessons / blocks</label></div></div>
       <div class="field"><label for="hrs">How many hours? <b class="js-hours red">10 hours</b></label>
         <input class="range" type="range" id="hrs" name="hours" min="2" max="60" step="2" value="10"></div>
       <div class="field"><span class="label">Discount</span><div class="seg">
@@ -103,7 +94,6 @@ def index():
         "parentOrganization": {"@type": "Organization", "name": "DriveSQ", "url": "https://www.drivesq.co.uk"},
         "makesOffer": [
             {"@type": "Offer", "name": "2-hour driving lesson", "price": "70", "priceCurrency": "GBP"},
-            {"@type": "Offer", "name": "Single 1-hour session", "price": "40", "priceCurrency": "GBP"},
             {"@type": "Offer", "name": "10-hour block", "price": "350", "priceCurrency": "GBP"},
             {"@type": "Offer", "name": "10-hour block — NHS, student or M16/M18/M19", "price": "320", "priceCurrency": "GBP"}]
     }]
@@ -137,7 +127,7 @@ def index():
              ("Pass. Drive. Celebrate.", "Then keep going with motorway lessons or Pass Plus if you want extra confidence.")]
     step_html = "".join(f'<div class="step" data-reveal="left"><div class="step__dot">{i+1}</div><div class="step__body"><h3>{t}</h3><p class="mb-0">{d}</p></div></div>' for i, (t, d) in enumerate(steps))
     faqs = [("I'm really nervous about driving. Can you help?", "Yes — lots of our learners start nervous. We go at your pace, start on quiet roads, explain everything first and never judge. Try our Comfort Zone for a personal comfort plan."),
-            ("How much are driving lessons?", "A 2-hour lesson is £70 (£35/hr). A single 1-hour session is £40. A 10-hour block is £350, or £320 for NHS staff, students and learners in M16, M18 and M19."),
+            ("How much are driving lessons?", "A 2-hour lesson is £70 (£35/hr). Lessons are 2 hours minimum. A 10-hour block is £350, or £320 for NHS staff, students and learners in M16, M18 and M19."),
             ("Why are lessons 2 hours?", "Two hours gives you time to settle in, learn a new skill and practise it properly. Learners progress faster with longer lessons. If you only need one hour, it's £40."),
             ("Do you teach manual and automatic?", "Yes — both, across all of Greater Manchester."),
             ("What is the DriveSQ Student Portal?", "A free online app every SQ learner gets. It tracks your progress, has a theory library and mock tests, and lets you message your instructor."),
@@ -370,7 +360,7 @@ def lessons():
     body += f"""<section class="section"><div class="container"><div class="grid grid--3" data-stagger=".05">{cards}</div></div></section>
 <section class="section section--alt"><div class="container split">
   <div data-reveal="left"><div class="eyebrow">Why 2 hours?</div><h2 data-split>Inside a 2-hour SQ lesson.</h2>
-  <p class="lead">One hour goes fast — by the time you've warmed up, it's nearly over. Two hours gives you time to actually learn. That's why 2 hours is our standard lesson (£70), with single 1-hour sessions available for £40.</p>
+  <p class="lead">One hour goes fast — by the time you've warmed up, it's nearly over. Two hours gives you time to actually learn. That's why 2 hours is our standard lesson (£70).</p>
   <div class="gauge mt-3" data-gauge="100"><svg viewBox="0 0 320 320" aria-hidden="true"><path d="M50 250 A140 140 0 1 1 270 250" fill="none" stroke="var(--line-2)" stroke-width="14" stroke-linecap="round"/><path class="gauge__arc" d="M50 250 A140 140 0 1 1 270 250" fill="none" stroke="#ff1f1f" stroke-width="14" stroke-linecap="round" style="filter:drop-shadow(0 0 8px #ff1f1f)"/><line class="gauge__needle" x1="160" y1="160" x2="160" y2="50" stroke="#fff" stroke-width="4" stroke-linecap="round" transform="rotate(-120 160 160)"/><circle cx="160" cy="160" r="12" fill="#ff1f1f"/></svg><div class="gauge__val"><b><span class="gauge__num">0</span>%</b><span>more practice time</span></div></div>
   </div>
   <div class="timeline"><div class="timeline__fill"></div>{flow_html}</div>
@@ -382,7 +372,7 @@ def lessons():
 
 def prices():
     root = ""
-    rows = [("Single 1-hour session", "£40", "One-off hour"), ("2-hour lesson", "£70", "£35/hr · our standard lesson"),
+    rows = [("2-hour lesson", "£70", "£35/hr · our standard lesson"),
             ("Extra hours", "£35/hr", "Booked in 2-hour lessons"), ("10-hour block", "£350", "£35/hr"),
             ("10-hour block — NHS", "£320", "£32/hr · save £30"), ("10-hour block — Students", "£320", "£32/hr · save £30"),
             ("10-hour block — M16, M18, M19", "£320", "£32/hr · save £30"), ("Intensive courses", "From £35/hr", "Discounted blocks apply")]
@@ -411,7 +401,7 @@ def prices():
 </div></div></section>
 {cta(root)}"""
     return page("prices.html", "Driving Lesson Prices Manchester | £35/hr | SQ Driving School",
-                "SQ Driving School prices: 2-hour lesson £70, single hour £40, 10 hours £350 or £320 for NHS, students and M16/M18/M19. Build your package online.", body, root)
+                "SQ Driving School prices: 2-hour lesson £70, 10 hours £350 or £320 for NHS, students and M16/M18/M19. Build your package online.", body, root)
 
 
 def discounts():
