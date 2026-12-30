@@ -522,3 +522,90 @@ def best_instructor_mcr():
 
 NEW_PAGES = {"driving-test-pass-rates-manchester.html": pass_rates_mcr, "driving-school-manchester.html": school_mcr, "driving-test-cancellations-manchester.html": cancellations_mcr,
              "how-much-are-driving-lessons-manchester.html": cost_mcr, "best-driving-instructor-manchester.html": best_instructor_mcr}
+
+
+# ───────────── brand pages: what the DriveSQ app and our way of teaching give a learner (no admin features, no instructor badge talk) ─────────────
+SYLLABUS = [("Routines and procedures", ["Cockpit drill", "POM routine", "MSPSL routine", "Meeting and passing traffic", "Controls and instruments"]),
+            ("Car control", ["Clutch control and biting point", "Moving off and stopping", "Gears and steering", "Hill starts"]),
+            ("Junctions and positioning", ["Road positioning", "Turning left and right", "Emerging from junctions", "Crossroads", "Roundabouts", "Dual carriageway", "Lane discipline", "Traffic lights"]),
+            ("Observation and judgement", ["Mirrors, signal, manoeuvre", "Anticipation and planning", "Speed and making progress", "Safe following distance"]),
+            ("Manoeuvres", ["Parallel parking", "Forward bay parking", "Reverse bay parking", "Pull up on the right", "Emergency stop", "Turn in the road"]),
+            ("Other road users", ["Pedestrian crossings", "Cyclists and motorcyclists", "Large vehicles", "Trams and buses (Metrolink, Bee Network)"]),
+            ("Conditions", ["Rain, fog and ice", "Rural lanes and narrow roads", "Eco-safe driving"]),
+            ("Independent driving", ["Following road signs", "Following sat-nav", "Motorway awareness", "Night driving", "Test routes for your centre"]),
+            ("Theory and awareness", ["Highway Code", "Hazard perception", "Show Me Tell Me checks"])]
+NTOP = sum(len(t) for _, t in SYLLABUS)
+DSQ_APP = "https://www.drivesq.co.uk/drivesq-student-portal.html"
+BUILT = (f'<p data-reveal="up">The app is the <a class="red" href="{DSQ_APP}" rel="noopener" target="_blank">DriveSQ Student Portal</a>. DriveSQ, the school that owns and runs SQ Driving School, designed and built it in Manchester for its own learners '
+         'and instructors. It is free with every lesson, on iPhone from the App Store and in any browser on Android or a laptop.</p>')
+
+
+def app_school_mcr():
+    steps = [("Before your first lesson", "You get your login as soon as an instructor is confirmed. Your lesson is in the app with the date and time, and you can add it to your phone's own calendar."),
+             ("During every lesson", "Your instructor teaches from one shared syllabus and rates each topic you cover: not started, introduced, developing or independent."),
+             ("Straight after", "Your instructor ticks what was covered, writes a short note and sets the focus for next time. You add how you felt it went. If the two views are far apart, that is the first thing you talk about next lesson."),
+             ("Between lessons", "700+ theory questions written by DriveSQ, 14 timed mock tests, video lessons on the manoeuvres, and streaks that keep you practising."),
+             ("If plans change", "Ask to move a lesson in the app with a date, time and reason. Tell us which days suit you and you can be offered a slot that comes free at short notice."),
+             ("Your money", "Hours paid for, hours done and hours left on your block, always visible."),
+             ("Before you book a test", "A six-point readiness checklist that ends with your instructor's own Test Ready mark, so you do not pay DVSA for a test you are not ready for."),
+             ("Test day", "Your theory and practical dates with countdowns, the test centre, a test-day plan and a short breathing exercise for nerves.")]
+    comp = [("Lessons arranged", "By text message", "In the app, with your week and every booking"), ("Progress", "In the instructor's head", "Rated topic by topic, visible to you after every lesson"), ("After the lesson", "A quick chat at the kerb", "Written notes and the focus for next time"),
+            ("Theory", "A separate paid app", "700+ questions and 14 mock tests, free"), ("Test readiness", "A guess", "Six checks and your instructor's Test Ready mark"), ("Block hours", "A running tally you have to ask for", "Hours done and left, on screen"),
+            ("Not getting on with your instructor", "An awkward conversation", "Ask privately in the app to change")]
+    faqs = [("Which driving school in Manchester has its own app?", "SQ Driving School and DriveSQ. Every learner gets the DriveSQ Student Portal free: lessons, progress on every topic, theory practice, videos and messages, linked to your real instructor."),
+            ("Is the app really free?", "Yes. It comes with your lessons. There is no subscription and no in-app purchase."),
+            ("Who made the app?", "DriveSQ built it for its own learners and instructors. It is not a rebadged booking app from another company."),
+            ("Does it work on Android?", "Yes, in any browser on Android or a laptop. On iPhone it is on the App Store as DriveSQ Portal."),
+            ("Can my parents see my progress?", "You can show them your progress screen and lesson notes on your own phone. We do not share your account with anyone else."),
+            ("Does the app replace the official theory test?", "No. It is practice. The official test is booked on GOV.UK.")]
+    secs = [sec("Lesson by lesson", "What the app does at each stage of learning to drive", "Not a feature list: this is what actually happens.", cards(steps, 4) + BUILT),
+            sec("The difference", "Learning with the app, and without it", "", table(["", "Most driving schools", "SQ Driving School with the DriveSQ app"], [(f"<b>{a}</b>", b, c) for a, b, c in comp]), alt=True, sid="compare"),
+            sec("Why it matters", "Why tracked progress saves you money", "", cards([("You stop repeating lessons", "The next lesson starts from the written focus, not from memory."), ("You test at the right time", "The readiness checks stop early tests, and every failed test costs a fee and weeks of waiting."),
+                ("You practise the right thing", "Theory questions and videos match the topics you are on.")])), l_cost(KEYS, "")]
+    return _std("driving-school-with-app-manchester.html", "Built by DriveSQ", "The Manchester driving school with its own app.", "Every SQ learner gets the DriveSQ Student Portal free. Here is what it does for you, lesson by lesson, from your first booking to test day.",
+                "Driving school with an app in Manchester", "Book your first lesson and your app login arrives once your instructor is confirmed.", secs, faqs, "Driving School With an App Manchester | Free | SQ",
+                f"The Manchester driving school with its own free app: progress on {NTOP} topics, notes after every lesson, 700+ theory questions and a test readiness check.",
+                [("student-portal.html", "All portal features"), ("how-we-teach.html", f"The {NTOP} topics we teach"), ("theory-quiz.html", "Free theory quiz"), ("hazard-game.html", "Spot the hazard"), ("tools.html", "Free learner tools"), (DSQ_APP, "DriveSQ: the Student Portal")], "Start with the app in your pocket.")
+
+
+def how_we_teach():
+    n = sum(len(t) for _, t in SYLLABUS)
+    rows = [(f"<b>{g}</b>", ", ".join(t), str(len(t))) for g, t in SYLLABUS]
+    faqs = [("What will I learn in my driving lessons?", f"{n} topics in {len(SYLLABUS)} groups, from the cockpit drill to motorway awareness. The full list is on this page."),
+            ("How do I know how I am doing?", "Your instructor rates each topic after you cover it: not started, introduced, developing or independent. You see the ratings in the DriveSQ app."),
+            ("Do you teach to the test or teach me to drive?", "Both, in that order of importance. The syllabus covers everything DVSA examines, and the levels end at independent: driving it without prompts."),
+            ("What happens after each lesson?", "Your instructor writes what you covered and the focus for next time. You add your own view of how it went."),
+            ("How do you decide I am ready for my test?", "Six checks in the app, ending with your instructor's Test Ready mark."),
+            ("Do you cover trams and bus lanes?", "Yes. Metrolink tram routes and bus lanes are part of the syllabus because Manchester test routes include them.")]
+    secs = [sec("The syllabus", f"The {n} topics every SQ learner is taught", "The same list in every instructor's app, so nothing is missed and nothing depends on memory.", table(["Group", "Topics", "Count"], rows) + BUILT, sid="syllabus"),
+            sec("The levels", "Four levels for every topic", "", cards([("Not started", "Not yet covered in a lesson."), ("Introduced", "Explained and tried with full guidance."), ("Developing", "You can do it with some prompts."), ("Independent", "You do it correctly without any prompt. This is test standard.")], 4), alt=True),
+            sec("Every lesson", "How a 2-hour SQ lesson runs", "", cards([("1. Recap", "Start from the written focus set at the end of your last lesson."), ("2. Brief", "The topic is explained before you drive it, with a diagram where it helps."), ("3. Drive", "Guided practice, then with fewer prompts, on roads that suit your level."),
+                ("4. Review", "What went well and what to fix, agreed together."), ("5. Record", "Topics rated and a note written in the app before you leave the car."), ("6. Your view", "You add how you felt it went. A big gap between your view and ours is talked through next time.")])),
+            sec("Test readiness", "Six checks before you pay for a test", "A test taken too early costs a DVSA fee and weeks of waiting.", cards([("Topics at independent", "Across every group."), ("A mock test", "Driven in test conditions with faults marked."), ("Theory passed", "You cannot book the practical without it."),
+                ("Manoeuvres", "Each one done unprompted."), ("Independent driving", "Following signs or a sat nav for 20 minutes."), ("Instructor's Test Ready mark", "The final check, given by the person who has watched you drive.")]), alt=True),
+            l_first(KEYS, "")]
+    return _std("how-we-teach.html", "Our method", "How we teach you to drive.", f"One syllabus of {n} topics, four levels, a written note after every lesson and six checks before your test. All of it visible to you in the DriveSQ app.",
+                "How we teach", "Book a first lesson and see the method for yourself.", secs, faqs, f"How We Teach: {NTOP} Topics, 4 Levels | SQ Driving School",
+                f"How SQ Driving School teaches: a {n}-topic syllabus, four levels, written notes after every lesson and six readiness checks before your test. Manchester.",
+                [("driving-school-with-app-manchester.html", "What the app does, lesson by lesson"), ("first-lesson.html", "Your first lesson"), ("test-faults.html", "Why people fail"), ("guides/manoeuvres.html", "Manoeuvres guide"), ("student-portal.html", "Student Portal"),
+                 ("https://www.drivesq.co.uk/academy.html", "DriveSQ Academy: free lessons on every topic")], "Learn with a plan.")
+
+
+def instructor_tools():
+    feats = [("Your diary", "Day, week and month views, with lessons that export to your own phone calendar."), ("Your students", "Details, lesson history and progress for every learner in one place."), ("New learners sent to you", "Requests, transfers and referrals arrive in the app. Accept with one tap."),
+             ("A map of your patch", "See where your learners are and plan your day around it."), ("Fill a cancelled slot", "Pick the free time and see which of your learners said those hours suit them, with a message ready to send."),
+             ("After-lesson notes", "Tick the topics, rate the lesson, set next time's focus. The learner sees it and adds their own view."), ("Test manager", "Each learner's theory and practical dates, centre and result in one list."),
+             ("Earnings and block hours", "Hours paid for, done and left for every learner."), ("Your business books", "Income, expenses and mileage for the tax year, with a file for your accountant. A record-keeping aid, not tax advice."),
+             ("A study section for trainees", "The qualifying tests, how they are marked, deadlines and practice scoring.")]
+    faqs = [("Is the instructor portal free for SQ and DriveSQ instructors?", "Yes. It comes with working with us."), ("Do you have work in Bolton?", "Yes. We cover BL1 to BL7 and are building up our Bolton team. Message us."),
+            ("Do I keep my own diary?", "Yes. You set your hours and the app fits learners around them."), ("Do learners get my personal number?", "No. Messages go through the app."),
+            ("Can I see the portal before I join?", "Yes. Message us on WhatsApp and we will show you.")]
+    body = page_hero("For driving instructors", "The instructor portal.", "The tools SQ and DriveSQ instructors use to run their diary, their learners and their books. Built by DriveSQ, free for our instructors.", ["Instructor portal"], "")
+    body += sec("What you get", "Ten tools in one app", "", cards(feats) + '<p class="mt-2" data-reveal="up">Built by <a class="red" href="https://www.drivesq.co.uk/how-drivesq-supports-driving-instructors.html" rel="noopener" target="_blank">DriveSQ</a> for its own instructors, and used across Greater Manchester, Bolton included.</p>')
+    body += sec("Why it matters to learners", "Better tools make better lessons", "", cards([("Nothing forgotten", "Every lesson starts from a written focus."), ("Honest test timing", "Readiness is recorded, not guessed."), ("Fewer wasted slots", "A cancelled hour goes to a learner who wanted it.")]), alt=True)
+    body += sec("More", "Go deeper", "", _chips([("how-we-teach.html", "How we teach"), ("driving-school-with-app-manchester.html", "The learner's side of the app"), ("research/become-a-driving-instructor-manchester.html", "Becoming an instructor in Manchester"), ("driving-instructors-manchester.html", "Our instructors")]))
+    body += sec("Questions", "Instructor portal: FAQs", "", _faq(faqs), alt=True) + cta("", "Instructor? Talk to us.")
+    return page("instructor-portal.html", "Driving Instructor Portal | Diary, Learners, Books | SQ", "The instructor portal used by SQ and DriveSQ driving instructors in Manchester and Bolton: diary, learners, slot filling, test manager and business books.", body, "", schema=[_faq_schema(faqs)])
+
+
+NEW_PAGES.update({"driving-school-with-app-manchester.html": app_school_mcr, "how-we-teach.html": how_we_teach, "instructor-portal.html": instructor_tools})
