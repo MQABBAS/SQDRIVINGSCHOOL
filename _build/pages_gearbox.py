@@ -144,6 +144,7 @@ def pillar(kind, hoods):
     if auto:
         body_html = """<h2>Why automatic is booming in Greater Manchester</h2>
 <p>More learners than ever are choosing automatic. With no clutch and no gear changes, you can put all your attention on the road — which matters in a region of busy junctions, trams, bus lanes and steep hills. Electric and hybrid cars are automatic too, and they're becoming more common every year.</p>
+<p><b>The numbers back it up.</b> DriveSQ, which owns and runs this school, counted its own Greater Manchester enquiries: 30% asked for automatic in September 2026, 38% in October and 50% in November, and 44% across the whole period. DVSA figures show 29.5% of all car tests in Great Britain were taken in an automatic in 2025-26, up from 7.5% ten years earlier. See the month-by-month figures and the automatic pass rate at every local test centre on DriveSQ: <a href="https://www.drivesq.co.uk/automatic-driving-lessons-manchester.html">automatic driving lessons in Manchester</a>.</p>
 <h2>Automatic vs manual: the honest comparison</h2>
 <table><tr><th></th><th>Automatic</th><th>Manual</th></tr>
 <tr><td>Price with SQ</td><td>£70 / 2 hours</td><td>£70 / 2 hours</td></tr>
