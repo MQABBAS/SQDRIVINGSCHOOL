@@ -6,7 +6,7 @@ import pages_main as M, pages_more as R, pages_extra as X, pages_comfort as C, p
 OUT = sys.argv[1] if len(sys.argv) > 1 else os.path.join(os.path.dirname(os.path.abspath(__file__)), "..")
 pages = {
     "index.html": M.index(), "lessons.html": M.lessons(), "prices.html": M.prices(), "discounts.html": M.discounts(),
-    "offer-m16-m18-m19.html": M.offer(), "intensive.html": M.intensive(),
+    "offer-m16-m18-m19.html": M.offer(), "intensive.html": __import__("pages_flagship").intensive_mcr(),
     "tools.html": R.tools(), "postcode-checker.html": R.postcode_page(), "theory-quiz.html": R.quiz_page(),
     "hazard-game.html": R.hazard_page(), "test-centres.html": R.centres_page(), "student-portal.html": R.portal_page(),
     "areas.html": R.areas_page(), "faq.html": R.faq_page(), "contact.html": R.contact_page(), "about.html": R.about_page(),
