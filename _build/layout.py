@@ -384,7 +384,8 @@ def page(path, title, desc, body, root="", active=None, schema=None, noindex=Fal
         title = title.replace(" | SQ Driving", "")
     if not re.search(r"""data-tool=['"](wizard|contact)['"]""", body):
         body = _with_booking(body, root)
-    return head(title, desc, path, root, schema, noindex) + header(active or path, root) + body + footer(root)
+    import pages_flagship as _F
+    return _F.upgrade(path, head(title, desc, path, root, schema, noindex) + header(active or path, root) + body + footer(root))
 
 
 def _with_booking(body, root):
