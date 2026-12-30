@@ -2048,6 +2048,39 @@
     var lang = store.get("sq-lang");
     if (lang && lang !== "en") applyLang(lang);
   }
+
+  /* WhatsApp source code: every WhatsApp button adds "\uD83D\uDFE0 Ref: Q-7K2Q" so DriveSQ admin knows the enquiry came from this site
+     (counted as SEO) and which page they landed on. The code is random; nothing about the visitor is stored. */
+  (function () {
+    var LET = "Q", NUM = SQ.wa, U = SQ.booking.sbUrl, K = SQ.booking.sbKey, KEYN = "wa_sref_v1", saved = {};
+    function ref() {
+      try {
+        var k = JSON.parse(localStorage.getItem(KEYN) || "null");
+        if (k && k.r && k.r.charAt(0) === LET && /^[A-Z]-[A-HJ-NP-Z2-9]{4}$/.test(k.r) && Date.now() - k.t < 30 * 864e5) return k;
+        var A = "ABCDEFGHJKLMNPQRSTUVWXYZ23456789", r = LET + "-", b = new Uint8Array(4);
+        (window.crypto || window.msCrypto).getRandomValues(b);
+        for (var i = 0; i < 4; i++) r += A.charAt(b[i] % 32);
+        k = { r: r, t: Date.now(), p: location.pathname }; localStorage.setItem(KEYN, JSON.stringify(k)); return k;
+      } catch (e) { return null; }
+    }
+    function save(k) {
+      if (!k || saved[k.r] || !U || !K) return; saved[k.r] = 1;
+      try {
+        var pg = /^\/[A-Za-z0-9\/_.\-]{0,100}$/.test(k.p || "") ? k.p : "/";
+        fetch(U + "/rest/v1/rpc/save_wa_src_ref", { method: "POST", keepalive: true, headers: { "Content-Type": "application/json", apikey: K, Authorization: "Bearer " + K },
+          body: JSON.stringify({ p_ref: k.r, p_page: "/" + location.hostname.replace(/^www\./, "") + pg }) }).catch(function () { saved[k.r] = 0; });
+      } catch (e) { saved[k.r] = 0; }
+    }
+    document.addEventListener("click", function (e) {
+      try {
+        var a = e.target && e.target.closest && e.target.closest('a[href*="wa.me/"],a[href*="api.whatsapp.com/send"]'); if (!a) return;
+        var h = a.getAttribute("href") || ""; if (h.indexOf(NUM) < 0) return;
+        var u = new URL(h), t = u.searchParams.get("text") || ""; if (/Ref: [A-Z]-[A-Z0-9]{4,6}(?![A-Z0-9])/.test(t)) return;
+        var k = ref(); if (!k) return; save(k);
+        u.searchParams.set("text", (t || "Hi. I want to book a driving lesson.") + "\n\uD83D\uDFE0 Ref: " + k.r); a.setAttribute("href", u.toString());
+      } catch (err) {}
+    }, true);
+  })();
   if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", init);
   else init();
 })();
