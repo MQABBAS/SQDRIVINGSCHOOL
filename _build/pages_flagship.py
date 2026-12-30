@@ -547,10 +547,10 @@ def app_school_mcr():
              ("Between lessons", "700+ theory questions written by DriveSQ, 14 timed mock tests, video lessons on the manoeuvres, and streaks that keep you practising."),
              ("If plans change", "Ask to move a lesson in the app with a date, time and reason. Tell us which days suit you and you can be offered a slot that comes free at short notice."),
              ("Your money", "Hours paid for, hours done and hours left on your block, always visible."),
-             ("Before you book a test", "A six-point readiness checklist that ends with your instructor's own Test Ready mark, so you do not pay DVSA for a test you are not ready for."),
+             ("Before you book a test", "A readiness score from 0 to 100%, worked out from your instructor's ratings, with your three weakest topics named. It stops you paying DVSA for a test you are not ready for."),
              ("Test day", "Your theory and practical dates with countdowns, the test centre, a test-day plan and a short breathing exercise for nerves.")]
     comp = [("Lessons arranged", "By text message", "In the app, with your week and every booking"), ("Progress", "In the instructor's head", "Rated topic by topic, visible to you after every lesson"), ("After the lesson", "A quick chat at the kerb", "Written notes and the focus for next time"),
-            ("Theory", "A separate paid app", "700+ questions and 14 mock tests, free"), ("Test readiness", "A guess", "Six checks and your instructor's Test Ready mark"), ("Block hours", "A running tally you have to ask for", "Hours done and left, on screen"),
+            ("Theory", "A separate paid app", "700+ questions and 14 mock tests, free"), ("Test readiness", "A guess", "A score out of 100% from your instructor's ratings"), ("Block hours", "A running tally you have to ask for", "Hours done and left, on screen"),
             ("Not getting on with your instructor", "An awkward conversation", "Ask privately in the app to change")]
     faqs = [("Which driving school in Manchester has its own app?", "SQ Driving School and DriveSQ. Every learner gets the DriveSQ Student Portal free: lessons, progress on every topic, theory practice, videos and messages, linked to your real instructor."),
             ("Is the app really free?", "Yes. It comes with your lessons. There is no subscription and no in-app purchase."),
@@ -560,12 +560,12 @@ def app_school_mcr():
             ("Does the app replace the official theory test?", "No. It is practice. The official test is booked on GOV.UK.")]
     secs = [sec("Lesson by lesson", "What the app does at each stage of learning to drive", "Not a feature list: this is what actually happens.", cards(steps, 4) + BUILT),
             sec("The difference", "Learning with the app, and without it", "", table(["", "Most driving schools", "SQ Driving School with the DriveSQ app"], [(f"<b>{a}</b>", b, c) for a, b, c in comp]), alt=True, sid="compare"),
-            sec("Why it matters", "Why tracked progress saves you money", "", cards([("You stop repeating lessons", "The next lesson starts from the written focus, not from memory."), ("You test at the right time", "The readiness checks stop early tests, and every failed test costs a fee and weeks of waiting."),
+            sec("Why it matters", "Why tracked progress saves you money", "", cards([("You stop repeating lessons", "The next lesson starts from the written focus, not from memory."), ("You test at the right time", "The readiness score stops early tests, and every failed test costs a fee and weeks of waiting."),
                 ("You practise the right thing", "Theory questions and videos match the topics you are on.")])), l_cost(KEYS, "")]
     return _std("driving-school-with-app-manchester.html", "Built by DriveSQ", "The Manchester driving school with its own app.", "Every SQ learner gets the DriveSQ Student Portal free. Here is what it does for you, lesson by lesson, from your first booking to test day.",
                 "Driving school with an app in Manchester", "Book your first lesson and your app login arrives once your instructor is confirmed.", secs, faqs, "Driving School With an App Manchester | Free | SQ",
-                f"The Manchester driving school with its own free app: progress on {NTOP} topics, notes after every lesson, 700+ theory questions and a test readiness check.",
-                [("student-portal.html", "All portal features"), ("how-we-teach.html", f"The {NTOP} topics we teach"), ("theory-quiz.html", "Free theory quiz"), ("hazard-game.html", "Spot the hazard"), ("tools.html", "Free learner tools"), (DSQ_APP, "DriveSQ: the Student Portal")], "Start with the app in your pocket.")
+                f"The Manchester driving school with its own free app: progress on {NTOP} topics, notes after every lesson, 700+ theory questions and a test readiness score.",
+                [("student-portal.html", "All portal features"), ("how-we-teach.html", f"The {NTOP} topics we teach"), ("driving-test-readiness-checker.html", "Free test readiness checker"), ("theory-quiz.html", "Free theory quiz"), ("hazard-game.html", "Spot the hazard"), ("tools.html", "Free learner tools"), (DSQ_APP, "DriveSQ: the Student Portal")], "Start with the app in your pocket.")
 
 
 def how_we_teach():
@@ -575,18 +575,18 @@ def how_we_teach():
             ("How do I know how I am doing?", "Your instructor rates each topic after you cover it: not started, introduced, developing or independent. You see the ratings in the DriveSQ app."),
             ("Do you teach to the test or teach me to drive?", "Both, in that order of importance. The syllabus covers everything DVSA examines, and the levels end at independent: driving it without prompts."),
             ("What happens after each lesson?", "Your instructor writes what you covered and the focus for next time. You add your own view of how it went."),
-            ("How do you decide I am ready for my test?", "Six checks in the app, ending with your instructor's Test Ready mark."),
+            ("How do you decide I am ready for my test?", "Your readiness score. Each topic rating is worth 0 to 3 points and the app shows the total as a percentage: 90% or more is test ready. Try it on our free readiness checker."),
             ("Do you cover trams and bus lanes?", "Yes. Metrolink tram routes and bus lanes are part of the syllabus because Manchester test routes include them.")]
     secs = [sec("The syllabus", f"The {n} topics every SQ learner is taught", "The same list in every instructor's app, so nothing is missed and nothing depends on memory.", table(["Group", "Topics", "Count"], rows) + BUILT, sid="syllabus"),
             sec("The levels", "Four levels for every topic", "", cards([("Not started", "Not yet covered in a lesson."), ("Introduced", "Explained and tried with full guidance."), ("Developing", "You can do it with some prompts."), ("Independent", "You do it correctly without any prompt. This is test standard.")], 4), alt=True),
             sec("Every lesson", "How a 2-hour SQ lesson runs", "", cards([("1. Recap", "Start from the written focus set at the end of your last lesson."), ("2. Brief", "The topic is explained before you drive it, with a diagram where it helps."), ("3. Drive", "Guided practice, then with fewer prompts, on roads that suit your level."),
                 ("4. Review", "What went well and what to fix, agreed together."), ("5. Record", "Topics rated and a note written in the app before you leave the car."), ("6. Your view", "You add how you felt it went. A big gap between your view and ours is talked through next time.")])),
-            sec("Test readiness", "Six checks before you pay for a test", "A test taken too early costs a DVSA fee and weeks of waiting.", cards([("Topics at independent", "Across every group."), ("A mock test", "Driven in test conditions with faults marked."), ("Theory passed", "You cannot book the practical without it."),
-                ("Manoeuvres", "Each one done unprompted."), ("Independent driving", "Following signs or a sat nav for 20 minutes."), ("Instructor's Test Ready mark", "The final check, given by the person who has watched you drive.")]), alt=True),
+            sec("Test readiness", "A readiness score, not a guess", "A test taken too early costs a DVSA fee and weeks of waiting.", cards([("90% or more: test ready", "Nearly every topic at independent."), ("70 to 89%: nearly ready", "A few topics still need prompts."),
+                ("40 to 69%: developing well", "The basics are in place."), ("Under 40%: building the basics", "Early lessons.")], 4) + '<p class="mt-2" data-reveal="up">Each topic is worth 0 to 3 points. The score is your points as a share of the maximum, and the app names your three weakest topics. <a class="red" href="driving-test-readiness-checker.html">Try the same score yourself, free</a>.</p>', alt=True),
             l_first(KEYS, "")]
-    return _std("how-we-teach.html", "Our method", "How we teach you to drive.", f"One syllabus of {n} topics, four levels, a written note after every lesson and six checks before your test. All of it visible to you in the DriveSQ app.",
+    return _std("how-we-teach.html", "Our method", "How we teach you to drive.", f"One syllabus of {n} topics, four levels, a written note after every lesson and a readiness score before your test. All of it visible to you in the DriveSQ app.",
                 "How we teach", "Book a first lesson and see the method for yourself.", secs, faqs, f"How We Teach: {NTOP} Topics, 4 Levels | SQ Driving School",
-                f"How SQ Driving School teaches: a {n}-topic syllabus, four levels, written notes after every lesson and six readiness checks before your test. Manchester.",
+                f"How SQ Driving School teaches: a {n}-topic syllabus, four levels, written notes after every lesson and a readiness score before your test. Manchester.",
                 [("driving-school-with-app-manchester.html", "What the app does, lesson by lesson"), ("first-lesson.html", "Your first lesson"), ("test-faults.html", "Why people fail"), ("guides/manoeuvres.html", "Manoeuvres guide"), ("student-portal.html", "Student Portal"),
                  ("https://www.drivesq.co.uk/academy.html", "DriveSQ Academy: free lessons on every topic")], "Learn with a plan.")
 
@@ -608,4 +608,28 @@ def instructor_tools():
     return page("instructor-portal.html", "Driving Instructor Portal | Diary, Learners, Books | SQ", "The instructor portal used by SQ and DriveSQ driving instructors in Manchester and Bolton: diary, learners, slot filling, test manager and business books.", body, "", schema=[_faq_schema(faqs)])
 
 
-NEW_PAGES.update({"driving-school-with-app-manchester.html": app_school_mcr, "how-we-teach.html": how_we_teach, "instructor-portal.html": instructor_tools})
+def readiness_checker():
+    faqs = [("How do I know if I am ready for my driving test?", "You are ready when you can drive every topic on the syllabus correctly without prompts. On this checker that is a score of 90% or more."),
+            ("How is the score worked out?", f"Each of the {NTOP} topics scores 0 (not started), 1 (introduced), 2 (developing) or 3 (independent). The score is your points divided by the maximum, as a percentage. It is the same sum the DriveSQ app uses."),
+            ("Who should fill it in?", "Best with your instructor, or honestly on your own. Rating yourself higher than you drive only moves the disappointment to test day."),
+            ("Is my answer saved or sent anywhere?", "No. It stays on this page in your browser and is gone when you close it."),
+            ("What if I score under 90%?", "Work on the three weakest topics the checker names, then try again. Changing a test is free with 10 full working days' notice, up to twice."),
+            ("Does a high score mean I will pass?", "No. It means you are at test standard. Nerves and the day itself still count.")]
+    tool = ('<div id="rdy" data-reveal="up"><div style="position:sticky;top:70px;z-index:5;background:#fff;color:#111;border:1px solid rgba(128,128,128,.3);border-radius:14px;padding:14px 18px;margin-bottom:18px">'
+            '<b id="rdy-pct" style="font-size:1.6rem">0%</b> <span id="rdy-lab">Building the basics</span><div style="height:8px;border-radius:6px;background:rgba(128,128,128,.25);margin-top:8px"><div id="rdy-bar" style="height:8px;border-radius:6px;width:0;background:#c8102e"></div></div>'
+            '<div id="rdy-weak" style="margin-top:8px;font-size:.9rem">Rate each topic below.</div></div>'
+            + "".join(f'<h3 style="margin:18px 0 8px">{g}</h3>' + "".join(f'<label style="display:flex;justify-content:space-between;align-items:center;gap:10px;padding:8px 0;border-bottom:1px solid rgba(128,128,128,.2)"><span>{t}</span>'
+              f'<select data-rdy="{t}" aria-label="{t}" style="padding:8px;border-radius:8px;width:140px;flex:none"><option value="0">Not started</option><option value="1">Introduced</option><option value="2">Developing</option><option value="3">Independent</option></select></label>' for t in ts) for g, ts in SYLLABUS)
+            + '</div><script>(function(){var s=[].slice.call(document.querySelectorAll("[data-rdy]"));function u(){var sum=0,l=[];s.forEach(function(e){var v=+e.value;sum+=v;if(v<3)l.push([v,e.getAttribute("data-rdy")]);});'
+              'var p=Math.round(sum/(s.length*3)*100);document.getElementById("rdy-pct").textContent=p+"%";document.getElementById("rdy-bar").style.width=p+"%";'
+              'document.getElementById("rdy-lab").textContent=p>=90?"Test ready":p>=70?"Nearly ready":p>=40?"Developing well":"Building the basics";l.sort(function(a,b){return a[0]-b[0]});'
+              'document.getElementById("rdy-weak").textContent=l.length?"Work on next: "+l.slice(0,3).map(function(x){return x[1]}).join(", "):"Every topic at independent.";}s.forEach(function(e){e.addEventListener("change",u)});})();</script>')
+    secs = [sec("Free tool", f"Rate yourself on the {NTOP} topics", "The same score SQ and DriveSQ instructors see in the DriveSQ app. Nothing is saved or sent.", tool + BUILT, sid="checker"),
+            sec("What the score means", "Four bands", "", cards([("90% or more", "Test ready."), ("70 to 89%", "Nearly ready."), ("40 to 69%", "Developing well."), ("Under 40%", "Building the basics.")], 4), alt=True), l_first(KEYS, ""), l_waits(KEYS, "")]
+    return _std("driving-test-readiness-checker.html", "Free tool", "Am I ready for my driving test?", f"Rate yourself on the {NTOP} topics our instructors teach and get the same readiness score our learners see in the DriveSQ app.",
+                "Driving test readiness checker", "Want an instructor's honest rating instead? Book a lesson.", secs, faqs, "Am I Ready for My Driving Test? Free Checker | SQ",
+                f"Free driving test readiness checker: rate yourself on {NTOP} topics and get a score out of 100%, with the three topics to work on next. No sign-up.",
+                [("how-we-teach.html", "How we teach each topic"), ("driving-school-with-app-manchester.html", "The app behind the score"), ("driving-test-pass-rates-manchester.html", "Pass rates by test centre"), ("driving-test-cancellations-manchester.html", "Earlier test dates"), ("test-faults.html", "Why people fail")], "Get rated by an instructor.")
+
+
+NEW_PAGES.update({"driving-test-readiness-checker.html": readiness_checker, "driving-school-with-app-manchester.html": app_school_mcr, "how-we-teach.html": how_we_teach, "instructor-portal.html": instructor_tools})

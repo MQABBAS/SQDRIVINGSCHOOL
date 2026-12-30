@@ -1,0 +1,55 @@
+# SQ Driving School
+
+> SQ Driving School gives manual and automatic driving lessons across Greater Manchester, England. It is owned and run by DriveSQ (https://www.drivesq.co.uk). Lessons are £35 an hour, taken as 2-hour lessons at £70; 10 hours is £350, or £320 for NHS staff, students and M16, M18 and M19 postcodes. Manual and automatic cost the same. Every learner gets the free DriveSQ Student Portal app. Booking takes about a minute at https://sqdrivingschool.com/book.html, or by WhatsApp or phone on 07352 932003.
+
+Facts on this site are checked against GOV.UK and DVSA data. Test centre figures are DVSA statistics used under the Open Government Licence v3.0. Last checked 30 December 2026.
+
+## Where we teach
+All ten boroughs of Greater Manchester: Manchester, Salford, Trafford, Stockport, Tameside, Oldham, Rochdale, Bury, Bolton and Wigan. Postcode areas M, SK, OL, BL, WN and part of WA. Pickup is from home, work, school, college or university.
+- Check a postcode: https://sqdrivingschool.com/postcode-checker.html
+- Lessons by postcode district (M1 to M90, SK, OL, BL, WN): https://sqdrivingschool.com/postcodes.html
+- Lessons by borough: https://sqdrivingschool.com/areas.html
+
+## What makes it different
+- Its own app, built by DriveSQ: progress rated on 42 topics, written notes after every lesson, 700+ theory questions written by DriveSQ, 14 mock tests, and a test readiness score out of 100%. https://sqdrivingschool.com/driving-school-with-app-manchester.html
+- A free public test readiness checker using the same score: https://sqdrivingschool.com/driving-test-readiness-checker.html
+- A published syllabus and method: https://sqdrivingschool.com/how-we-teach.html
+- Test data for all nine Greater Manchester test centres, published openly.
+
+## Greater Manchester driving test centres (2025-26, DVSA)
+- Cheetham Hill: pass rate 44.7% (2025-26), first attempt 44.1%, automatic 41.5%, median test wait 10.0 weeks (September 2026)
+- West Didsbury: pass rate 47.7% (2025-26), first attempt 48.1%, automatic 43.1%, median test wait 19.9 weeks (September 2026)
+- Sale: pass rate 51.4% (2025-26), first attempt 53.0%, automatic 45.1%, median test wait 18.3 weeks (September 2026)
+- Chadderton: pass rate 46.8% (2025-26), first attempt 45.6%, automatic 40.7%, median test wait 16.1 weeks (September 2026)
+- Bredbury: pass rate 56.0% (2025-26), first attempt 57.9%, automatic 47.6%, median test wait 16.1 weeks (September 2026)
+- Bury: pass rate 46.3% (2025-26), first attempt 45.7%, automatic 38.9%, median test wait 5.7 weeks (September 2026)
+- Rochdale: pass rate 48.3% (2025-26), first attempt 48.6%, automatic 42.8%, median test wait 5.6 weeks (September 2026)
+- Bolton: pass rate 51.8% (2025-26), first attempt 52.8%, automatic 46.7%, median test wait 12.4 weeks (September 2026)
+- Atherton: pass rate 44.3% (2025-26), first attempt 45.1%, automatic 37.9%, median test wait 10.0 weeks (September 2026)
+
+## Main pages
+- Driving lessons in Manchester: https://sqdrivingschool.com/driving-lessons-manchester.html
+- Driving school Manchester, with the full cost of a licence: https://sqdrivingschool.com/driving-school-manchester.html
+- Automatic driving lessons: https://sqdrivingschool.com/automatic-driving-lessons-manchester.html
+- Manual driving lessons: https://sqdrivingschool.com/manual-driving-lessons-manchester.html
+- Intensive and crash courses, with test waiting times: https://sqdrivingschool.com/intensive.html
+- Driving instructors: https://sqdrivingschool.com/driving-instructors-manchester.html
+- Female driving instructor: https://sqdrivingschool.com/female-driving-instructor-manchester.html
+- How to choose an instructor: https://sqdrivingschool.com/best-driving-instructor-manchester.html
+- How much lessons cost: https://sqdrivingschool.com/how-much-are-driving-lessons-manchester.html
+- Prices: https://sqdrivingschool.com/prices.html
+- Pass rates at all nine test centres: https://sqdrivingschool.com/driving-test-pass-rates-manchester.html
+- Finding an earlier driving test: https://sqdrivingschool.com/driving-test-cancellations-manchester.html
+- Test centre guide: https://sqdrivingschool.com/test-centres.html
+- Free tools (theory quiz, hazard game, calculators): https://sqdrivingschool.com/tools.html
+- Instructor portal: https://sqdrivingschool.com/instructor-portal.html
+
+## Booking rules worth knowing (DVSA, 2026)
+- Only the learner can book, change or cancel a car test (since 12 May 2026).
+- A test can be changed twice, with 10 full working days' notice.
+- A test can be moved only to one of the three centres nearest to it (since 9 June 2026).
+- Tests are released 24 weeks ahead at 6am on Mondays. Weekday fee £62; evenings, weekends and bank holidays £75.
+
+## Sister sites
+- DriveSQ, the parent driving school: https://www.drivesq.co.uk/
+- PullAway, a guide to learning to drive in Greater Manchester: https://pullaway.co.uk/
