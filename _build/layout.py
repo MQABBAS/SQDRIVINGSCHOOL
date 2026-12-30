@@ -353,7 +353,28 @@ def phone_mock():
 </div>"""
 
 
+# One link from an SQ page to the DriveSQ page on the same subject. DriveSQ owns and runs SQ Driving School, so its page is the fuller source.
+_DSQ = "https://www.drivesq.co.uk/"
+DSQ_MORE = {"driving-instructors-manchester.html": ("driving-instructor-manchester.html", "driving instructors in Manchester", "Read about the instructors who teach for DriveSQ and SQ on DriveSQ's"),
+            "female-driving-instructor-manchester.html": ("female-driving-instructor-manchester.html", "female driving instructors in Manchester", "How to ask for a female instructor, and the areas covered, are on DriveSQ's"),
+            "intensive.html": ("intensive-driving-course-manchester.html", "intensive driving courses in Manchester", "Course lengths, prices and how a course is planned around a test date are on DriveSQ's"),
+            "pass-driving-test-fast-manchester.html": ("intensive-driving-course-manchester.html", "intensive driving courses in Manchester", "If you need to pass quickly, course lengths and prices are on DriveSQ's"),
+            "manual-driving-lessons-manchester.html": ("manual-driving-lessons-manchester.html", "manual driving lessons in Manchester", "Manual pass rates at every Greater Manchester test centre are on DriveSQ's"),
+            "driving-lessons-manchester.html": ("driving-lessons-manchester.html", "driving lessons in Manchester", "Prices, the full cost to pass, a postcode test centre tool and real pass rates for all 9 test centres are on DriveSQ's")}
+DSQ_MORE.update({f"areas/{b}.html": (f"driving-lessons-{b}.html", f"driving lessons in {b.capitalize()}", f"Prices and pass rates for the test centres near {b.capitalize()} are on DriveSQ's")
+                 for b in ("salford", "trafford", "stockport", "tameside", "oldham", "rochdale", "bury", "bolton")})
+DSQ_MORE["areas/manchester.html"] = DSQ_MORE["driving-lessons-manchester.html"]
+
+
+def dsq_more(path):
+    if path not in DSQ_MORE:
+        return ""
+    u, label, lead = DSQ_MORE[path]
+    return f'<section class="section--tight" data-dsq-more><div class="container" style="max-width:900px"><p><b>More from DriveSQ:</b> {lead} <a href="{_DSQ}{u}"><b>{label}</b></a> page.</p></div></section>\n'
+
+
 def page(path, title, desc, body, root="", active=None, schema=None, noindex=False):
+    body = body + dsq_more(path)
     for cut in (" | Manual & Automatic", " | Manual &amp; Automatic"):
         if len(title) > 62:
             title = title.replace(cut, "")
