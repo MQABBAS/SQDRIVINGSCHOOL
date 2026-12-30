@@ -17,6 +17,7 @@ CHECKED = "30 December 2026"
 pct = lambda v: f"{v:g}%"
 
 
+TIGHT = '<style data-flagtight>.page-hero{padding:clamp(34px,5vw,70px) 0 clamp(14px,2.5vw,30px)}.page-hero h1{margin-bottom:.35em}section[data-flagship]{padding-top:18px}section[data-flagship] .section__head{margin-bottom:18px}</style>'
 def C(k): return D["centres"][k]
 def table(head, rows, note=""):
     return ('<div style="overflow-x:auto" data-reveal="up"><table class="table"><thead><tr>' + "".join(f"<th>{h}</th>" for h in head) + "</tr></thead><tbody>" +
@@ -27,7 +28,7 @@ def sec(eye, title, lead, inner, alt=False, sid=""):
 def cards(items, n=3):
     return f'<div class="grid grid--{n}" data-stagger=".08">' + "".join(f'<article class="card" data-reveal="up"><h3>{a}</h3><p class="mb-0">{b}</p></article>' for a, b in items) + "</div>"
 def booking_top(lead):
-    return ('<section class="section--tight" id="book"><div class="container" style="max-width:900px"><div class="section__head center"><div class="eyebrow">Book with SQ · part of DriveSQ</div>'
+    return (TIGHT + '<section data-flagship class="section--tight" id="book"><div class="container" style="max-width:900px"><div class="section__head center"><div class="eyebrow">Book with SQ · part of DriveSQ</div>'
             f'<h2>Book in 60 seconds</h2><p class="lead">{lead}</p></div>' + K.wizard_html() + "</div></section>\n")
 
 
@@ -309,7 +310,24 @@ def local_sections(path):
         if hb:
             n, cs = hb; fns = {"driving-lessons": (l_history, l_waits), "automatic-driving-lessons": (l_auto, l_waits), "manual-driving-lessons": (l_manual, l_waits)}[d]
             return "".join(fn(cs, n) for fn in fns)
+    if d == "postcodes":
+        import pages_seo, pages_postcodes
+        for c, b, a in pages_postcodes.postcode_list(pages_seo.load_postcodes):
+            if c.lower() == f and b.lower() in BORO: return l_history(BORO[b.lower()][1], c) + l_waits(BORO[b.lower()][1], c)
+    for pre, suf in (("knowledge", "test-centre-"), ("test-routes", "-driving-test-routes")):
+        k = f[len(suf):] if pre == "knowledge" and f.startswith(suf) else f[:-len(suf)] if pre == "test-routes" and f.endswith(suf) else None
+        if d == pre and k in SHORT:
+            n = SHORT[k] + " test centre"; return l_history([k], n) + l_first([k], n) + l_months([k], n) + l_age([k], n) + l_waits([k], n) + l_cancel([k], n)
+    if d in GROUPS or path in ROOTS:
+        fns = GROUPS.get(d) or ROOTS[path]
+        return "".join(fn(KEYS, "") for fn in fns)
     return ""
+
+
+GROUPS = {"nhs": (l_waits, l_first), "students": (l_age, l_waits), "work": (l_waits, l_cost)}
+ROOTS = {"student-driving-lessons-manchester.html": (l_age, l_waits), "evening-weekend-driving-lessons-manchester.html": (l_waits, l_months), "driving-lessons-for-older-learners-manchester.html": (l_age, l_first),
+         "driving-lessons-for-overseas-drivers-manchester.html": (l_first, l_waits), "nhs-driving-lessons.html": (l_waits, l_cost), "pass-driving-test-fast-manchester.html": (l_waits, l_first),
+         "comfort.html": (l_first, l_age), "prices.html": (l_cost,), "lessons.html": (l_history, l_waits), "test-centres.html": (l_history, l_waits, l_cancel)}
 
 
 def _section_around(html, pos):
@@ -339,11 +357,11 @@ def upgrade(path, html):
     if not span or span[0] < j:
         return html
     a, b = span
-    blk = html[a:b].replace("<section ", "<section data-flagship ", 1).replace('class="section section--alt"', 'class="section--tight"', 1)
+    blk = TIGHT + html[a:b].replace("<section ", "<section data-flagship ", 1).replace('class="section section--alt"', 'class="section--tight"', 1)
     html = html[:a] + html[b:]
     r = "../" if "/" in path else ""
     more = (f'<section class="section--tight"><div class="container" style="max-width:1000px"><p class="note mb-0"><b>More Greater Manchester data:</b> <a class="red" href="{r}driving-test-pass-rates-manchester.html">pass rates at all 9 test centres</a> · '
-            f'<a class="red" href="{r}intensive.html">test waiting times and intensive courses</a> · <a class="red" href="{r}driving-school-manchester.html">the full cost of a licence in Manchester</a></p></div></section>')
+            f'<a class="red" href="{r}intensive.html">test waiting times and intensive courses</a> · <a class="red" href="{r}driving-school-manchester.html">the full cost of a licence in Manchester</a> · <a class="red" href="{r}driving-test-cancellations-manchester.html">finding an earlier test</a> · <a class="red" href="{r}how-much-are-driving-lessons-manchester.html">how much lessons cost</a> · <a class="red" href="{r}best-driving-instructor-manchester.html">choosing an instructor</a></p></div></section>')
     return html[:j] + "\n" + blk + "\n" + extra + more + html[j:]
 
 
@@ -416,4 +434,91 @@ def school_mcr():
                 schema=[_faq_schema(faqs), {"@context": "https://schema.org", "@type": "Service", "name": "Driving school in Manchester", "serviceType": "Driving lessons", "url": u, "provider": {"@id": SITE + "/#org"}, "areaServed": {"@type": "AdministrativeArea", "name": "Greater Manchester"}}])
 
 
-NEW_PAGES = {"driving-test-pass-rates-manchester.html": pass_rates_mcr, "driving-school-manchester.html": school_mcr}
+def _std(path, eye, h1, lead, crumb, book_lead, secs, faqs, title, desc, more, cta_t, extra_schema=()):
+    body = page_hero(eye, h1, lead, [crumb], "") + booking_top(book_lead) + "".join(secs)
+    body += sec("More", "Go deeper", "", _chips(more)) + sec("Questions", f"{crumb}: FAQs", "", _faq(faqs), alt=True) + cta("", cta_t)
+    return page(path, title, desc, body, "", schema=[_faq_schema(faqs)] + list(extra_schema))
+
+
+def cancellations_mcr():
+    mos = [w["mo"] for w in C(KEYS[0])["waits"] if w.get("med") is not None][-12:]
+    rows = []
+    for k in KEYS:
+        m = {w["mo"]: w for w in C(k)["waits"]}; v = [m[x]["med"] for x in mos if x in m and m[x].get("med") is not None]
+        rows.append((f"<b>{SHORT[k]}</b>", f"{v[-1]:g} weeks", f"{min(v):g} weeks", f"{max(v):g} weeks", f"{v[-1] - v[0]:+.1f} weeks"))
+    rows.sort(key=lambda r: float(r[1].split()[0]))
+    quick = rows[0][0].replace("<b>", "").replace("</b>", ""); slow = rows[-1][0].replace("<b>", "").replace("</b>", "")
+    lab = lambda x: x.replace("-", " ")
+    faqs = [("How do I find a driving test cancellation in Manchester?", "Sign in to the GOV.UK 'change your driving test' service and look for earlier dates at your centre. It is free and you can check as often as you like. New slots are released at 6am on Mondays, 24 weeks ahead, and cancelled slots reappear at any time."),
+            ("Can I move my test to a different Manchester centre to get an earlier date?", "Only to one of the three centres nearest to where it is booked, under the rule that started on 9 June 2026. A test can be changed twice in total."),
+            ("Are driving test cancellation apps allowed?", "Since 12 May 2026 only the learner can book, change or cancel a car test. DVSA's terms do not allow bots or reselling of tests. The safe way is the free GOV.UK service."),
+            ("Which Manchester test centre has the shortest wait?", f"In {lab(mos[-1])} the shortest median wait was at {quick} and the longest at {slow}. The table on this page shows all nine."),
+            ("How much notice do I need to change my test?", "10 full working days, not counting Sundays and bank holidays, or you lose the fee."),
+            ("What if DVSA cancels my test?", "You get a new date at no charge. If you had less than 3 clear working days' notice you can claim out-of-pocket expenses from DVSA."),
+            ("Can SQ Driving School book a cancellation for me?", "No. Nobody but you can book your test now. We plan your lessons around whatever date you get, and add hours quickly if you find an earlier one.")]
+    secs = [sec("The free way", "How to get an earlier driving test, step by step", "No apps, no fees, nothing that risks your booking.",
+                cards([("1. Book any date first", "You need a booking before you can look for an earlier one. Book on GOV.UK."), ("2. Check GOV.UK early and often", "Use 'change your driving test'. New slots appear at 6am on Mondays. Cancelled ones come back at any time."),
+                       ("3. Look at your 3 nearest centres", "You can move to one of the three centres nearest your booking. Waits differ a lot between them."), ("4. Keep your 2 changes for a real gain", "A test can be changed twice. Do not spend a change to gain a few days."),
+                       ("5. Be test-ready before you move", "An earlier date only helps if you can pass on it. Ask your instructor first."), ("6. Tell us the same day", "We fit extra hours in before the new date.")])),
+            sec("DVSA data", "Driving test waits at Manchester centres over the last 12 months", f"Median weeks from booking to test, {lab(mos[0])} to {lab(mos[-1])}. Shortest now first.",
+                table(["Test centre", f"Now ({lab(mos[-1])})", "Shortest in 12 months", "Longest in 12 months", "Change over 12 months"], rows, SRC), alt=True, sid="waits"),
+            l_waits(KEYS, "").replace('id="local-waits"', 'id="six-months"'), l_cancel(KEYS, ""), l_months(KEYS[:2], "").replace("Pass rate month by month", "An earlier date is not always a better date"),
+            sec("DVSA rules", "The booking rules in 2026", "", cards([("Only you can book", "Since 12 May 2026 only the learner can book, change or cancel a car test."), ("2 changes", "A booking can be changed twice. After that you cancel and rebook."),
+                ("3 nearest centres", "Since 9 June 2026 a test can only be moved to one of the three centres nearest to it."), ("10 working days", "Notice needed to change or cancel without losing the fee."), ("24 weeks ahead", "How far ahead tests are released, at 6am on Mondays."),
+                ("£62 or £75", "Weekday fee, and evenings, weekends and bank holidays.")]) +
+                '<p class="note mt-1">Sources: <a class="red" href="https://www.gov.uk/change-driving-test" rel="noopener" target="_blank">GOV.UK — change your driving test</a>; <a class="red" href="https://www.gov.uk/guidance/changes-to-driving-test-booking-rules-in-2026" rel="noopener" target="_blank">changes to booking rules in 2026</a>. '
+                f"Checked {CHECKED}.</p>")]
+    u = SITE + "/driving-test-cancellations-manchester.html"
+    return _std("driving-test-cancellations-manchester.html", "Earlier test dates", "Driving test cancellations Manchester.", "How to find an earlier test the free, allowed way, with the real waiting time at all nine Greater Manchester centres.",
+                "Driving test cancellations Manchester", "Found an earlier date? Tell us and we fit your lessons in before it.", secs, faqs, "Driving Test Cancellations Manchester | Earlier Tests | SQ",
+                "Find an earlier driving test in Manchester the free GOV.UK way. 12 months of waiting times at all 9 centres, the 2026 booking rules and what to avoid.",
+                [("intensive.html", "Intensive courses around a test date"), ("driving-test-pass-rates-manchester.html", "Pass rates at all 9 centres"), ("test-centres.html", "Test centre guide"), ("guides/driving-test-cancelled-what-now.html", "DVSA cancelled my test"),
+                 (DSQ + "driving-lessons-manchester.html", "DriveSQ: nearest test centre by postcode")], "Got an earlier date?", [_dataset(u, "Driving test waiting times at Greater Manchester test centres, last 12 months", "Median driving test wait by month for nine Greater Manchester test centres. Source: DVSA.")])
+
+
+def cost_mcr():
+    rows = [("<b>2-hour lesson</b>", "£70", "£35"), ("<b>10 hours</b>", "£350", "£35"), ("<b>10 hours: NHS staff, students, M16, M18, M19</b>", "£320", "£32")]
+    costs = [(f"<b>{h} hours</b>", f"£{h * 35:,}", f"£{h * 32:,}", f"£{h * 35 + 34 + 23 + FEE:,}") for h in (10, 20, 30, 40, 45)]
+    faqs = [("How much are driving lessons in Manchester?", "At SQ Driving School, £35 an hour for manual or automatic, taken as 2-hour lessons at £70. Ten hours is £350, or £320 for NHS staff, students and M16, M18 and M19 postcodes."),
+            ("Are automatic lessons more expensive?", "Not with us. Manual and automatic are the same price."),
+            ("What is the cheapest way to learn to drive?", "Pass first time. Every failed test adds a DVSA fee, the car for the day and more lessons while you wait. Block bookings, private practice between lessons and learning on the roads around your test centre all cut the total."),
+            ("How many lessons will I need?", "DVSA's Ready to Pass? campaign gives an average of 45 hours of lessons plus 22 hours of private practice."),
+            ("What else do I have to pay for?", "A provisional licence (£34 online), the theory test (£23) and the practical test (£62 on a weekday, £75 at evenings and weekends)."),
+            ("Is a very cheap first lesson offer worth it?", "Check the price of every lesson after it, the lesson length and whether you must block book to get it. Compare the cost of 10 hours, not the first hour."),
+            ("Do you take payment up front for a block?", "Ask us in the form and we will explain how payment works before you commit.")]
+    secs = [sec("Our prices", "What driving lessons cost at SQ Driving School", "The same price for manual and automatic, across Greater Manchester.", table(["What you book", "Price", "Per hour"], rows, f"Prices checked {CHECKED}. See the <a class=\"red\" href=\"prices.html\">price builder</a>."), sid="prices"),
+            sec("The full cost", "The cost of a licence at different numbers of hours", "Lessons plus the provisional licence (£34), theory test (£23) and one weekday practical test (£62).",
+                table(["Lessons", "At £35/hr", "At the £32/hr discount rate", "Total with fees, standard rate"], costs,
+                      'Fees from <a class="red" href="https://www.gov.uk/driving-test/cost" rel="noopener" target="_blank">GOV.UK</a>. DVSA gives 45 hours as the average.'), alt=True, sid="total"),
+            l_cost(KEYS, ""), l_first(KEYS, "").replace('id="local-first"', 'id="first-time"'),
+            sec("Spend less", "Six honest ways to cut the cost", "", cards([("Block book", "Ten hours at £350 instead of paying lesson by lesson."), ("Check your discount", "NHS staff, students and M16, M18 and M19 postcodes get 10 hours for £320."),
+                ("Take 2-hour lessons", "Less time lost travelling and warming up, more learned per pound."), ("Practise between lessons", "With a family member who meets the supervising rules, and learner insurance."),
+                ("Pass theory early", "You cannot book the practical until you have, and waits are long."), ("Do not test too soon", "A failed test costs far more than two extra lessons.")]))]
+    return _std("how-much-are-driving-lessons-manchester.html", "Prices and the real total", "How much are driving lessons in Manchester?", "£35 an hour with SQ. Here is what that adds up to for a whole licence, and what a failed test really costs at each Manchester centre.",
+                "How much are driving lessons in Manchester", "Get an exact price for your postcode and any discount you qualify for.", secs, faqs, "How Much Are Driving Lessons in Manchester? £35/hr | SQ",
+                "Driving lessons in Manchester cost £35 an hour with SQ. See the full cost of a licence, what a failed test costs at each centre, and six ways to pay less.",
+                [("prices.html", "Price builder"), ("discounts.html", "Discounts"), ("services/affordable-driving-lessons-manchester.html", "Affordable lessons"), ("driving-school-manchester.html", "Driving school Manchester"), ("guides/cost-of-learning-to-drive-manchester.html", "Cost of learning to drive"),
+                 (DSQ + "driving-lessons-manchester.html", "DriveSQ: Manchester prices compared")], "Get your exact price.")
+
+
+def best_instructor_mcr():
+    faqs = [("Who is the best driving instructor in Manchester?", "There is no single best one. The best instructor for you teaches near your home, around the test centre you will use, at times you can do, in the gearbox you want, and explains things in a way that works for you."),
+            ("How do I check a driving school's reviews?", "Read them on Google or another independent site, not only on the school's own website. Look at recent ones and at how the school replies to complaints."),
+            ("Can I change instructor if it is not working?", "Yes. Tell us and we will match you with another instructor at no charge."),
+            ("Can I ask for a female instructor?", "Yes. Ask in the form and we tell you whether one is available for your postcode before you pay."),
+            ("Does a higher pass rate mean a better instructor?", "Not on its own. A pass rate depends on who the learners are and when they are put in for the test. Ask how the instructor decides you are ready."),
+            ("How quickly can I start?", "It depends on your postcode and the times you can do. Use the form and a real person replies, usually within the hour.")]
+    secs = [sec("An honest answer", "How to choose the best driving instructor for you", "Nine things worth checking before you pay anyone.",
+                cards([("Local to you", "Pickup from your address, and lessons on the roads around your test centre."), ("Clear prices", "The hourly price and the block price in writing, with no extra for automatic."), ("Lesson length", "Two hours lets you travel somewhere new and practise it properly."),
+                       ("Progress you can see", "Notes after each lesson. Ours go in the free DriveSQ Student Portal."), ("Honest about test readiness", "Someone who tells you when you are not ready saves you a failed test."), ("A real person to talk to", "A reply within the hour, not a call centre."),
+                       ("Your gearbox", "Manual or automatic, decided by what suits you."), ("Your times", "Evenings and weekends if you work or study."), ("A way out", "The right to change instructor if it is not working.")])),
+            s_first(), l_cost(KEYS, ""), s_near(), s_demand("Where Manchester learners are booking instructors"), l_age(KEYS, "")]
+    return _std("best-driving-instructor-manchester.html", "Choosing well", "Best driving instructor Manchester.", "No school can honestly call itself the best. Here is how to choose the right instructor for you, with the Manchester test data that shows what good preparation is worth.",
+                "Best driving instructor Manchester", "Tell us your postcode, gearbox and times. We match you with a local instructor.", secs, faqs, "Best Driving Instructor Manchester | How to Choose | SQ",
+                "How to choose the best driving instructor in Manchester: nine checks, first-time pass rates at all 9 test centres and what a failed test costs. Book in 60 seconds.",
+                [("driving-instructors-manchester.html", "Driving instructors Manchester"), ("female-driving-instructor-manchester.html", "Female instructors"), ("knowledge/choosing-a-driving-instructor.html", "Choosing an instructor guide"), ("driving-school-manchester.html", "Driving school Manchester"),
+                 ("driving-test-pass-rates-manchester.html", "Pass rates"), (DSQ + "driving-instructors-manchester.html", "DriveSQ: instructors in Manchester")], "Find your instructor.")
+
+
+NEW_PAGES = {"driving-test-pass-rates-manchester.html": pass_rates_mcr, "driving-school-manchester.html": school_mcr, "driving-test-cancellations-manchester.html": cancellations_mcr,
+             "how-much-are-driving-lessons-manchester.html": cost_mcr, "best-driving-instructor-manchester.html": best_instructor_mcr}
