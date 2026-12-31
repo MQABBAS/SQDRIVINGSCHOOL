@@ -4368,5 +4368,135 @@
   "rule_src": "Highway Code · Rule 237",
   "duration": 30,
   "page_title": "Low winter sun: what do you do when you cannot see?"
+ },
+ {
+  "slug": "blind-bend",
+  "kind": "quiz",
+  "title": "A country lane. The sign says national speed limit. That means sixty.",
+  "tag": "Country roads",
+  "caption": "",
+  "lines": [
+   "A country lane. The sign says national speed limit. That means sixty!",
+   "So is sixty safe here?",
+   "No, slow down!",
+   "No. The limit is not a target.",
+   "Drive so you can stop in what you can see.",
+   "Expect tractors, horses and walkers.",
+   "Slow down before bends and brows."
+  ],
+  "options": [
+   "Yes, it is the limit",
+   "No, slow down",
+   "Go faster"
+  ],
+  "answer": 1,
+  "rule": "Stop in what you can see",
+  "rule_src": "Highway Code · Rule 154",
+  "duration": 30,
+  "page_title": "National speed limit on a country lane: is 60 safe?"
+ },
+ {
+  "slug": "single-track-passing-place",
+  "kind": "quiz",
+  "title": "A single track road. A van is coming towards you. The passing place is on your right.",
+  "tag": "Country roads",
+  "caption": "",
+  "lines": [
+   "A single track road. A van is coming towards you. The passing place is on your right!",
+   "What do you do?",
+   "Wait opposite it!",
+   "Wait opposite it.",
+   "They use the space. You stay left.",
+   "If it is on your left, pull into it.",
+   "Never park in a passing place."
+  ],
+  "options": [
+   "Drive into it",
+   "Wait opposite it",
+   "Reverse a mile"
+  ],
+  "answer": 1,
+  "rule": "Wait opposite the space",
+  "rule_src": "Highway Code · Rule 155",
+  "duration": 30,
+  "page_title": "Single track road: the passing place is on your right"
+ },
+ {
+  "slug": "tractor-ahead",
+  "kind": "quiz",
+  "title": "Stuck behind a tractor. It is doing fifteen. You're running late.",
+  "tag": "Country roads",
+  "caption": "",
+  "lines": [
+   "Stuck behind a tractor. It is doing fifteen. You're running late!",
+   "When can you overtake?",
+   "When the road is clear!",
+   "When the road is clear far ahead.",
+   "You need to see it is clear. Not hope.",
+   "Hang back so you can see past.",
+   "Then pass quickly and give it room."
+  ],
+  "options": [
+   "Right now",
+   "When the road is clear",
+   "Never"
+  ],
+  "answer": 1,
+  "rule": "Overtake only when clear",
+  "rule_src": "Highway Code · Rule 162",
+  "duration": 30,
+  "page_title": "Stuck behind a tractor: when can you overtake?"
+ },
+ {
+  "slug": "mud-on-the-road",
+  "kind": "quiz",
+  "title": "Harvest time. A tractor has just left a field. There's mud across your lane.",
+  "tag": "Country roads",
+  "caption": "",
+  "lines": [
+   "Harvest time. A tractor has just left a field. There's mud across your lane!",
+   "What changes?",
+   "Less grip!",
+   "Less grip. Like a wet road.",
+   "Slow down before you reach it.",
+   "Brake gently. Steer smoothly.",
+   "Leave a bigger gap to the car ahead."
+  ],
+  "options": [
+   "Nothing",
+   "Less grip",
+   "More grip"
+  ],
+  "answer": 1,
+  "rule": "Mud means less grip",
+  "rule_src": "Highway Code · Country roads",
+  "duration": 30,
+  "page_title": "Mud on a country road: what changes?"
+ },
+ {
+  "slug": "deer-warning-sign",
+  "kind": "quiz",
+  "title": "Dusk. A country road. A deer warning sign. Then one runs across.",
+  "tag": "Country roads",
+  "caption": "",
+  "lines": [
+   "Dusk. A country road. A deer warning sign. Then one runs across!",
+   "What do you expect next?",
+   "More deer!",
+   "More deer. They move in groups.",
+   "Slow down and be ready to stop.",
+   "Dawn and dusk are the risky times.",
+   "Do not swerve into oncoming traffic."
+  ],
+  "options": [
+   "Nothing, it has gone",
+   "More deer",
+   "A horse"
+  ],
+  "answer": 1,
+  "rule": "One deer? expect more",
+  "rule_src": "Highway Code · Animals",
+  "duration": 30,
+  "page_title": "One deer crosses the road: what do you expect next?"
  }
 ]
