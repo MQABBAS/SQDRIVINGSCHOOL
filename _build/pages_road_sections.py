@@ -125,6 +125,9 @@ def section_page(s, slug, road_pages, siblings):
                        side_title="Lessons on these roads", booking_heading="Book a lesson in 60 seconds", active="areas.html", side_html=SIDE)
 
 
+PID_PATH = {}        # count point id -> page path, filled by all_pages
+
+
 def all_pages(road_index):
     road_pages = {r: os.path.basename(p) for p, r, _ in road_index}
     secs = [s for s in _sections() if EARNS(s)]
@@ -146,5 +149,6 @@ def all_pages(road_index):
         sibs = [(g, _end(o["cur"]["start_junction_road_name"], o["cur"]["local_authority_name"]), _end(o["cur"]["end_junction_road_name"], o["cur"]["local_authority_name"]), F(o["rows"][-1]["all_motor_vehicles"])) for _, g, o in others]
         path, html = section_page(s, slug, road_pages, sibs)
         out[path] = html
+        PID_PATH[s["pid"]] = path
         index.append((path, s["road"], _end(s["cur"]["start_junction_road_name"], boro), _end(s["cur"]["end_junction_road_name"], boro), boro))
     return out, index

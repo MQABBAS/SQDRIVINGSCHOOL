@@ -127,6 +127,19 @@ _orphans = [(p, r, a, b, boro) for p, r, a, b, boro in SECTION_INDEX if r not in
 if _orphans:
     _ol = '<div class="container" style="max-width:900px"><h3>Sections of other numbered roads</h3><ul>' + "".join(f'<li><a href="{p}">{r}: {a} to {b}</a>, {boro}</li>' for p, r, a, b, boro in _orphans) + "</ul></div>"
     pages["roads.html"] = pages["roads.html"].replace('</section></main>', _ol + '</section></main>', 1) if '</section></main>' in pages["roads.html"] else pages["roads.html"].replace("</main>", _ol + "</main>", 1)
+
+import pages_sectors as SECT
+_sp, SECTOR_INDEX = SECT.all_pages({c[0] for c in CODES}, ROAD_INDEX)
+assert not (set(_sp) & set(pages)), set(_sp) & set(pages)
+pages.update(_sp)
+_SEC_MARK = '<div class="mt-3"><h3>Nearby postcodes</h3>'
+def sector_block(dist, root=""):
+    items = [(p, s) for p, s, d in SECTOR_INDEX if d == dist]
+    return ('<div class="mt-3" id="sectors"><h3>Postcode sectors in ' + dist + '</h3><div class="hero__badges">' + "".join(f'<a class="chip" href="{root}{os.path.basename(p)}">{s}</a>' for p, s in items) + '</div></div>') if items else ""
+for _d in {d for _, _, d in SECTOR_INDEX}:
+    _k = f"postcodes/{_d.lower()}.html"
+    assert _SEC_MARK in pages[_k], _k
+    pages[_k] = pages[_k].replace(_SEC_MARK, sector_block(_d) + _SEC_MARK, 1)
 pages.update(_new_places)
 # link the new pages from their hubs
 def _inject(path, marker, html):
