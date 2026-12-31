@@ -240,7 +240,7 @@ def instructors():
 <p class="lead">Looking for a driving instructor in Manchester? Instead of phoning round, tell us your postcode, gearbox and the times that suit you — SQ Driving School (part of DriveSQ) matches you with an instructor who covers your area, and you can see every lesson and skill in the free DriveSQ Student Portal.</p>
 <h2>How we match you with an instructor</h2>
 <ol><li><b>Your postcode</b> — we look for instructors who already teach around you, so pick-ups are easy and you learn your local roads.</li>
-<li><b>Manual or automatic</b> — and whether you'd like a <a href="female-driving-instructor-manchester.html">female instructor</a>.</li>
+<li><b>Manual or automatic</b> — and whether you'd like a <a href="female-driving-instructor-manchester.html">female instructor</a> or one who <a href="urdu-punjabi-speaking-driving-instructor-manchester.html">speaks Urdu or Punjabi</a>.</li>
 <li><b>Your times</b> — weekdays, <a href="evening-weekend-driving-lessons-manchester.html">evenings or weekends</a>.</li>
 <li><b>Your test centre</b> — so your lessons build towards West Didsbury, Cheetham Hill or wherever you'll test.</li></ol>
 <p>Not clicking with your instructor? Tell us and we'll find you another — no awkward conversations.</p>
@@ -292,6 +292,36 @@ def female():
              [("£35", "per hour"), ("You", "choose the pick-up"), ("Any time", "change instructor"), ("Free", "Student Portal")],
              ["Ask for a female instructor when you book.", "We confirm your instructor before lesson one.", "Same price — £35/hr.", "Change instructor any time."],
              body, faqs, ["lessons", "adi"], REL + [("comfort.html", "Comfort", "Nervous about driving?", "Our Comfort Zone and breathing coach.")])
+
+
+def languages():
+    path = "urdu-punjabi-speaking-driving-instructor-manchester.html"
+    body = """
+<p class="lead">Learning to drive is easier when the explanation is in the language you think in. If you would like an instructor who speaks Urdu or Punjabi as well as English, tell us when you book. We match you wherever one covers your postcode and your times, and we tell you straight away if one isn't free.</p>
+<h2>How to ask</h2>
+<ol><li>Message us on <a href="https://wa.me/447352932003?text=Hi%20SQ!%20I%27d%20like%20driving%20lessons%20with%20an%20Urdu%20or%20Punjabi%20speaking%20instructor.">WhatsApp</a> and say which language you'd like, or book below and tell us when we reply.</li>
+<li>Tell us your postcode, manual or automatic, and the times you're free.</li>
+<li>We confirm who your instructor is before your first lesson.</li></ol>
+<h2>What the lessons are like</h2>
+<ul><li><b>Explained in your language, practised in English.</b> Your instructor can explain a junction or a manoeuvre in Urdu or Punjabi, then use the English words the examiner will use, so nothing on test day is new.</li>
+<li><b>The road words you need.</b> "Take the next road on the left", "pull up on the left", "follow the signs for": you hear them every lesson until they are automatic.</li>
+<li><b>Family welcome to ask.</b> A parent or partner can message us with questions before you start.</li>
+<li><b>Everything written down</b> in your free DriveSQ Student Portal: lessons, progress and notes.</li></ul>
+<h2>The tests are in English</h2>
+<p>This matters, so we say it plainly. The theory test and the practical driving test are taken in English or Welsh only. Since April 2014 there have been no foreign-language voiceovers on the theory test and no interpreters on either test. Your lessons prepare you for that: by test day you will have heard every instruction in English many times. See <a href="guides/theory-test-languages-bsl-and-support.html">theory test languages and support</a> and <a href="driving-lessons-for-overseas-drivers-manchester.html">lessons for overseas drivers</a>.</p>
+<h2>Same prices, every option</h2>
+<p>£35/hr manual or automatic, £350 for 10 hours, or £320 for NHS staff, students and learners in M16, M18 and M19. Prefer a woman to teach you? See <a href="female-driving-instructor-manchester.html">female driving instructors in Manchester</a>.</p>
+"""
+    faqs = [("Can I have driving lessons in Urdu or Punjabi in Manchester?", "Ask when you book. We match you with an instructor who speaks Urdu or Punjabi where one covers your postcode and fits your times, and tell you straight away if not."),
+            ("Can I take my driving test in Urdu or Punjabi?", "No. The theory test and the practical test are taken in English or Welsh only, and interpreters are not allowed. Your lessons get you used to the English instructions the examiner uses."),
+            ("Does it cost more?", "No. It is the same £35 an hour as every lesson."),
+            ("Do you teach in other languages?", "We can offer English, Urdu and Punjabi."),
+            ("Can I change instructor later?", "Yes, at any time. Just message us.")]
+    return M(path, "Urdu & Punjabi Speaking Driving Instructor Manchester | SQ", "Languages", ("Urdu & Punjabi speaking instructor", path),
+             "Urdu and Punjabi speaking driving instructors in Manchester.", "Want lessons explained in Urdu or Punjabi? Ask when you book and we'll match you where an instructor covers your postcode, at the same £35 an hour.",
+             [("£35", "per hour"), ("3", "languages: English, Urdu, Punjabi"), ("English", "on both tests"), ("Free", "Student Portal")],
+             ["Ask for Urdu or Punjabi when you book.", "We confirm your instructor before lesson one.", "Both tests are in English or Welsh only.", "Same price: £35/hr."],
+             body, faqs, ["provisional", "lessons"], REL + [("driving-lessons-for-overseas-drivers-manchester.html", "Overseas", "Driving in the UK on a foreign licence", "The 12-month rule and exchanging a licence.")])
 
 
 def evenings():
@@ -407,6 +437,6 @@ def older():
 
 
 def all_pages():
-    return {PILLAR: pillar(), "driving-instructors-manchester.html": instructors(), "female-driving-instructor-manchester.html": female(),
+    return {PILLAR: pillar(), "driving-instructors-manchester.html": instructors(), "female-driving-instructor-manchester.html": female(), "urdu-punjabi-speaking-driving-instructor-manchester.html": languages(),
             "evening-weekend-driving-lessons-manchester.html": evenings(), "pass-driving-test-fast-manchester.html": fast(),
             "driving-lessons-for-overseas-drivers-manchester.html": overseas(), "driving-lessons-for-older-learners-manchester.html": older()}
