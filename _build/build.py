@@ -153,6 +153,12 @@ pages.update(_pp)
 _PLACES_BLOCK = '<section class="section--tight" id="places-link"><div class="container"><div class="rx-method" data-reveal="up"><h3>Near a railway or bus station?</h3><p class="mb-0">Road and traffic guides for ' + str(len(PLACE_LIST)) + ' stations across Greater Manchester. <a href="places.html">Find driving lessons near a station →</a></p></div></div></section>'
 pages["areas.html"] = pages["areas.html"].replace("</main>", _PLACES_BLOCK + "</main>", 1)
 pages.update(_new_places)
+import pages_wards as WARDS
+_wp, WARD_INDEX = WARDS.all_pages(SECTOR_INDEX, ROAD_INDEX)
+assert not (set(_wp) & set(pages)), set(_wp) & set(pages)
+pages.update(_wp)
+_WARDS_BLOCK = '<section class="section--tight" id="wards-link"><div class="container"><div class="rx-method" data-reveal="up"><h3>Know your council ward?</h3><p class="mb-0">Road guides to ' + str(len(WARD_INDEX)) + ' wards across the ten boroughs, each compared with its borough average. <a href="wards.html">Find your ward →</a></p></div></div></section>'
+pages["areas.html"] = pages["areas.html"].replace("</main>", _WARDS_BLOCK + "</main>", 1)
 # link the new pages from their hubs
 def _inject(path, marker, html):
     assert marker in pages[path], (path, marker)
