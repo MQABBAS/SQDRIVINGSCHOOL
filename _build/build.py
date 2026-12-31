@@ -109,6 +109,24 @@ def _road_data_links(html, root=""):
              f'<div class="hero__badges">{chips}</div></div></section>')
     return html if 'id="road-data"' in html else html.replace("</main>", block + "</main>", 1)
 pages["roads.html"] = _road_data_links(pages["roads.html"])
+import pages_road_sections as ROADSEC
+_rs, SECTION_INDEX = ROADSEC.all_pages(ROAD_INDEX)
+assert not (set(_rs) & set(pages)), set(_rs) & set(pages)
+pages.update(_rs)
+_by_road = {}
+for _p, _r, _a, _b, _boro in SECTION_INDEX:
+    _by_road.setdefault(_r, []).append((_p, _a, _b, _boro))
+_road_paths = {r: p for p, r, _ in ROAD_INDEX}
+_MARK = '<p class="mt-2"><a href="../roads.html">All Greater Manchester road guides'
+for _r, _items in _by_road.items():
+    _list = f'<h2 id="sections">Section by section</h2><p>Traffic and collision figures for each counted stretch of the {_r}.</p><ul>' + "".join(f'<li><a href="{os.path.basename(p)}">{a} to {b}</a>, {boro}</li>' for p, a, b, boro in _items) + "</ul>"
+    if _r in _road_paths:
+        assert _MARK in pages[_road_paths[_r]]
+        pages[_road_paths[_r]] = pages[_road_paths[_r]].replace(_MARK, _list + _MARK, 1)
+_orphans = [(p, r, a, b, boro) for p, r, a, b, boro in SECTION_INDEX if r not in _road_paths]
+if _orphans:
+    _ol = '<div class="container" style="max-width:900px"><h3>Sections of other numbered roads</h3><ul>' + "".join(f'<li><a href="{p}">{r}: {a} to {b}</a>, {boro}</li>' for p, r, a, b, boro in _orphans) + "</ul></div>"
+    pages["roads.html"] = pages["roads.html"].replace('</section></main>', _ol + '</section></main>', 1) if '</section></main>' in pages["roads.html"] else pages["roads.html"].replace("</main>", _ol + "</main>", 1)
 pages.update(_new_places)
 # link the new pages from their hubs
 def _inject(path, marker, html):

@@ -1,0 +1,56 @@
+{
+ "west-didsbury": {
+  "name": "West Didsbury",
+  "pc": "M21 7QY",
+  "e": 382910,
+  "n": 391997
+ },
+ "sale": {
+  "name": "Sale",
+  "pc": "M33 7ER",
+  "e": 378817,
+  "n": 391450
+ },
+ "bredbury": {
+  "name": "Bredbury",
+  "pc": "SK6 2QT",
+  "e": 391815,
+  "n": 392476
+ },
+ "cheetham-hill": {
+  "name": "Cheetham Hill",
+  "pc": "M8 0AL",
+  "e": 384038,
+  "n": 400483
+ },
+ "chadderton": {
+  "name": "Chadderton",
+  "pc": "OL9 9XA",
+  "e": 388906,
+  "n": 403959
+ },
+ "rochdale": {
+  "name": "Rochdale",
+  "pc": "OL16 5EB",
+  "e": 390840,
+  "n": 412603
+ },
+ "bolton": {
+  "name": "Bolton",
+  "pc": "BL3 2AW",
+  "e": 372060,
+  "n": 407709
+ },
+ "bury": {
+  "name": "Bury",
+  "pc": "BL9 6HH",
+  "e": 381203,
+  "n": 411452
+ },
+ "atherton": {
+  "name": "Atherton",
+  "pc": "M46 0SU",
+  "e": 366543,
+  "n": 403848
+ }
+}
