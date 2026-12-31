@@ -4212,5 +4212,161 @@
   "rule_src": "DVSA · Show me question",
   "duration": 30,
   "page_title": "Show me: washing the windscreen while driving"
+ },
+ {
+  "slug": "dipped-or-full-beam",
+  "kind": "quiz",
+  "title": "A dark country road. Full beam on. You can see for miles. Then a car comes towards you.",
+  "tag": "Night driving",
+  "caption": "",
+  "lines": [
+   "A dark country road. Full beam on. You can see for miles. Then a car comes towards you!",
+   "Full beam: keep it or dip it?",
+   "Dip it!",
+   "Dip it.",
+   "Full beam dazzles oncoming drivers.",
+   "Dip when you follow someone, too.",
+   "Back to full beam once they have gone."
+  ],
+  "options": [
+   "Keep it on",
+   "Dip it",
+   "Flash them"
+  ],
+  "answer": 1,
+  "rule": "Do not dazzle",
+  "rule_src": "Highway Code · Rule 114",
+  "duration": 30,
+  "page_title": "Night driving: when do you dip your headlights?"
+ },
+ {
+  "slug": "dazzled-by-headlights",
+  "kind": "quiz",
+  "title": "Night. An oncoming car. Their full beam is still on. You cannot see a thing.",
+  "tag": "Night driving",
+  "caption": "",
+  "lines": [
+   "Night. An oncoming car. Their full beam is still on. You cannot see a thing!",
+   "What do you do?",
+   "Slow down!",
+   "Slow down. Stop if you have to.",
+   "Do not stare into their lights.",
+   "Look to the left edge of the road.",
+   "Never dazzle them back."
+  ],
+  "options": [
+   "Flash back",
+   "Slow down",
+   "Close one eye"
+  ],
+  "answer": 1,
+  "rule": "Dazzled? slow down",
+  "rule_src": "Highway Code · Rule 115",
+  "duration": 30,
+  "page_title": "Dazzled by oncoming headlights: what do you do?"
+ },
+ {
+  "slug": "fog-on-the-motorway",
+  "kind": "quiz",
+  "title": "Thick fog on the motorway. You follow the tail lights ahead. It feels safe. It is not.",
+  "tag": "Weather",
+  "caption": "",
+  "lines": [
+   "Thick fog on the motorway. You follow the tail lights ahead. It feels safe. It is not!",
+   "How fast should you go?",
+   "Slow enough to stop!",
+   "Slow enough to stop in what you can see.",
+   "Tail lights give a false sense of security.",
+   "Drop back. Leave a bigger gap.",
+   "Dipped headlights and fog lights on."
+  ],
+  "options": [
+   "Keep up with them",
+   "Slow enough to stop",
+   "The speed limit"
+  ],
+  "answer": 1,
+  "rule": "Stop in what you can see",
+  "rule_src": "Highway Code · Driving in fog",
+  "duration": 30,
+  "page_title": "Thick fog on the motorway: how fast should you drive?"
+ },
+ {
+  "slug": "aquaplaning",
+  "kind": "quiz",
+  "title": "Heavy rain. Standing water. The steering suddenly goes light. The car is floating.",
+  "tag": "Weather",
+  "caption": "",
+  "lines": [
+   "Heavy rain. Standing water. The steering suddenly goes light. The car is floating!",
+   "What do you do?",
+   "Ease off the gas!",
+   "Ease off the accelerator.",
+   "Slow down gradually.",
+   "No hard braking. No sudden steering.",
+   "The tyres will grip again."
+  ],
+  "options": [
+   "Brake hard",
+   "Ease off the gas",
+   "Steer sharply"
+  ],
+  "answer": 1,
+  "rule": "Ease off, slow gradually",
+  "rule_src": "Highway Code · Rule 227",
+  "duration": 30,
+  "page_title": "The steering goes light in heavy rain: what do you do?"
+ },
+ {
+  "slug": "ice-and-stopping",
+  "kind": "quiz",
+  "title": "A freezing morning. The road looks wet. It could be black ice.",
+  "tag": "Weather",
+  "caption": "",
+  "lines": [
+   "A freezing morning. The road looks wet. It could be black ice!",
+   "How much further to stop?",
+   "Up to ten times!",
+   "Up to ten times as far.",
+   "So leave a much bigger gap.",
+   "Gentle on the brakes, gas and steering.",
+   "Use a higher gear to help grip."
+  ],
+  "options": [
+   "Twice as far",
+   "Up to ten times",
+   "The same"
+  ],
+  "answer": 1,
+  "rule": "Ice: up to ten times",
+  "rule_src": "Highway Code · Rule 230",
+  "duration": 30,
+  "page_title": "Ice on the road: how much further to stop?"
+ },
+ {
+  "slug": "low-sun",
+  "kind": "quiz",
+  "title": "Low winter sun. It hits the windscreen. You cannot see the road ahead.",
+  "tag": "Weather",
+  "caption": "",
+  "lines": [
+   "Low winter sun. It hits the windscreen. You cannot see the road ahead!",
+   "What do you do?",
+   "Slow down!",
+   "Slow down. Stop if you must.",
+   "Use the sun visor.",
+   "Keep the windscreen clean, inside and out.",
+   "Others cannot see you either."
+  ],
+  "options": [
+   "Carry on",
+   "Slow down",
+   "Speed up to get past it"
+  ],
+  "answer": 1,
+  "rule": "Dazzled by sun? slow down",
+  "rule_src": "Highway Code · Rule 237",
+  "duration": 30,
+  "page_title": "Low winter sun: what do you do when you cannot see?"
  }
 ]
