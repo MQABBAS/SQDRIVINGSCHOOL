@@ -128,6 +128,11 @@ if _orphans:
     _ol = '<div class="container" style="max-width:900px"><h3>Sections of other numbered roads</h3><ul>' + "".join(f'<li><a href="{p}">{r}: {a} to {b}</a>, {boro}</li>' for p, r, a, b, boro in _orphans) + "</ul></div>"
     pages["roads.html"] = pages["roads.html"].replace('</section></main>', _ol + '</section></main>', 1) if '</section></main>' in pages["roads.html"] else pages["roads.html"].replace("</main>", _ol + "</main>", 1)
 
+import pages_videos as VID
+_vp = VID.all_pages()
+assert not (set(_vp) & set(pages)), set(_vp) & set(pages)
+pages.update(_vp)
+pages["knowledge.html"] = pages["knowledge.html"].replace("</main>", '<section class="section--tight" id="videos-link"><div class="container"><div class="rx-method" data-reveal="up"><h3>Prefer to watch?</h3><p class="mb-0">111 short driving videos, each with a question, the answer, the Highway Code rule and a full transcript. <a href="videos.html">Watch the driving videos →</a></p></div></div></section>' + "</main>", 1)
 import pages_sectors as SECT
 _sp, SECTOR_INDEX = SECT.all_pages({c[0] for c in CODES}, ROAD_INDEX)
 assert not (set(_sp) & set(pages)), set(_sp) & set(pages)

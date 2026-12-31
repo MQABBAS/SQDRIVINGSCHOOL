@@ -1,0 +1,2908 @@
+[
+ {
+  "slug": "a-horse-called-kevin",
+  "kind": "quiz",
+  "title": "A quiet country lane. A horse. Looks like a Kevin. Kevin is in no hurry.",
+  "tag": "Overtaking",
+  "caption": "A quiet country lane. A horse. Looks like a Kevin. Kevin is in no hurry. How do you pass Kevin? Watch to the end for the answer.",
+  "lines": [
+   "A quiet country lane. A horse. Looks like a Kevin. Kevin is in no hurry!",
+   "How do you pass Kevin?",
+   "Slow and wide!",
+   "Slow right down, under 10 mph.",
+   "Leave at least 2 metres.",
+   "No horn. No revving.",
+   "Kevin says thanks."
+  ],
+  "options": [
+   "Rev to say hello",
+   "Slow and wide",
+   "Quick and close"
+  ],
+  "answer": 1,
+  "rule": "Under 10 mph, 2 metres",
+  "rule_src": "Highway Code · Rule 215",
+  "duration": 30
+ },
+ {
+  "slug": "advanced-stop-line",
+  "kind": "quiz",
+  "title": "A red light ahead. There are two stop lines. And a green box between them.",
+  "tag": "Traffic lights",
+  "caption": "A red light ahead. There are two stop lines. And a green box between them. Which line is yours? Watch to the end for the answer.",
+  "lines": [
+   "A red light ahead. There are two stop lines. And a green box between them!",
+   "Which line is yours?",
+   "The first line!",
+   "Stop at the first line.",
+   "The box is for cyclists.",
+   "Give them time and room to move off.",
+   "Then follow, with plenty of space."
+  ],
+  "options": [
+   "The second line",
+   "The first line",
+   "Either one"
+  ],
+  "answer": 1,
+  "rule": "Stop at the first line",
+  "rule_src": "Highway Code · Rule 178",
+  "duration": 30
+ },
+ {
+  "slug": "amber-light",
+  "kind": "quiz",
+  "title": "The light is green. You're nearly there. It turns amber.",
+  "tag": "Traffic lights",
+  "caption": "The light is green. You're nearly there. It turns amber. Go or stop? Watch to the end for the answer.",
+  "lines": [
+   "The light is green. You're nearly there. It turns amber!",
+   "Go or stop?",
+   "Stop, if it is safe!",
+   "Amber means stop.",
+   "Only go on if stopping could cause a crash.",
+   "So approach every green ready to stop.",
+   "Wait for green. Not red and amber."
+  ],
+  "options": [
+   "Speed up",
+   "Stop, if it is safe",
+   "Slam the brakes"
+  ],
+  "answer": 1,
+  "rule": "Amber means stop",
+  "rule_src": "Highway Code · Light signals",
+  "duration": 30
+ },
+ {
+  "slug": "ambulance-at-red-light",
+  "kind": "quiz",
+  "title": "You're stopped at a red light. Sirens behind you. An ambulance can't get through.",
+  "tag": "Emergency vehicles",
+  "caption": "You're stopped at a red light. Sirens behind you. An ambulance can't get through. What do you do? Watch to the end for the answer.",
+  "lines": [
+   "You're stopped at a red light. Sirens behind you. An ambulance can't get through!",
+   "What do you do?",
+   "Stay put!",
+   "Stay where you are.",
+   "Crossing a red line is still an offence.",
+   "When it turns green, move off and pull in.",
+   "Then let it pass."
+  ],
+  "options": [
+   "Drive through the red",
+   "Stay put",
+   "Mount the kerb"
+  ],
+  "answer": 1,
+  "rule": "Do not break the law",
+  "rule_src": "Highway Code · Rule 219",
+  "duration": 30
+ },
+ {
+  "slug": "baby-on-board",
+  "kind": "quiz",
+  "title": "Baby on board, says the sticker. You can read the small print. Then it brakes.",
+  "tag": "Following",
+  "caption": "Baby on board, says the sticker. You can read the small print. Then it brakes. How big a gap? Watch to the end for the answer.",
+  "lines": [
+   "Baby on board, says the sticker. You can read the small print. Then it brakes!",
+   "How big a gap?",
+   "Two seconds!",
+   "Leave at least two seconds.",
+   "Pick a fixed point. A sign or a lamp post.",
+   "Only a fool breaks the two second rule.",
+   "Stickers are not for reading."
+  ],
+  "options": [
+   "One car length",
+   "Two seconds",
+   "Half a second"
+  ],
+  "answer": 1,
+  "rule": "The two second rule",
+  "rule_src": "Highway Code · Rule 126",
+  "duration": 30
+ },
+ {
+  "slug": "box-junction-blocked",
+  "kind": "quiz",
+  "title": "The light is green. But the traffic ahead has stopped. There's a yellow box.",
+  "tag": "Box junctions",
+  "caption": "The light is green. But the traffic ahead has stopped. There's a yellow box. Do you go? Watch to the end for the answer.",
+  "lines": [
+   "The light is green. But the traffic ahead has stopped. There's a yellow box!",
+   "Do you go?",
+   "No, wait!",
+   "No.",
+   "Do not enter the box unless your exit is clear.",
+   "Green means go if the way is clear.",
+   "Stopping in the box can mean a fine."
+  ],
+  "options": [
+   "Yes, it is green",
+   "No, wait",
+   "Half way in"
+  ],
+  "answer": 1,
+  "rule": "Exit clear? then enter",
+  "rule_src": "Highway Code · Rule 174",
+  "duration": 30
+ },
+ {
+  "slug": "box-junction-right-turn",
+  "kind": "quiz",
+  "title": "A yellow box junction. You're turning right. Oncoming traffic in the way.",
+  "tag": "Box junctions",
+  "caption": "A yellow box junction. You're turning right. Oncoming traffic in the way. Can you wait in the box? Watch to the end for the answer.",
+  "lines": [
+   "A yellow box junction. You're turning right. Oncoming traffic in the way!",
+   "Can you wait in the box?",
+   "Yes, when turning right!",
+   "Yes. This is the one exception.",
+   "You may wait if only oncoming traffic stops you.",
+   "Your exit must be clear.",
+   "Then complete the turn."
+  ],
+  "options": [
+   "No, never",
+   "Yes, when turning right",
+   "Only on amber"
+  ],
+  "answer": 1,
+  "rule": "The right turn exception",
+  "rule_src": "Highway Code · Rule 174",
+  "duration": 30
+ },
+ {
+  "slug": "bus-pulling-out",
+  "kind": "quiz",
+  "title": "You're in town. A bus at the stop starts signalling. It wants to pull out.",
+  "tag": "Buses",
+  "caption": "You're in town. A bus at the stop starts signalling. It wants to pull out. What do you do? Watch to the end for the answer.",
+  "lines": [
+   "You're in town. A bus at the stop starts signalling. It wants to pull out!",
+   "What do you do?",
+   "Let it out, if safe!",
+   "Give priority to buses leaving a stop.",
+   "As long as it is safe to do so.",
+   "Watch for people getting off.",
+   "Then follow at a safe distance."
+  ],
+  "options": [
+   "Speed up past it",
+   "Let it out, if safe",
+   "Sound the horn"
+  ],
+  "answer": 1,
+  "rule": "Let buses pull out",
+  "rule_src": "Highway Code · Rule 223",
+  "duration": 30
+ },
+ {
+  "slug": "child-between-parked-cars",
+  "kind": "quiz",
+  "title": "A quiet street. Parked cars down one side. A ball rolls out.",
+  "tag": "Hazards",
+  "caption": "A quiet street. Parked cars down one side. A ball rolls out. What is coming next? Watch to the end for the answer.",
+  "lines": [
+   "A quiet street. Parked cars down one side. A ball rolls out!",
+   "What is coming next?",
+   "A child!",
+   "Where there is a ball, expect a child.",
+   "Slow right down past parked cars.",
+   "Be ready to stop.",
+   "Spotting this early is hazard perception."
+  ],
+  "options": [
+   "Nothing",
+   "A child",
+   "A dog"
+  ],
+  "answer": 1,
+  "rule": "Expect the child",
+  "rule_src": "Highway Code · Rule 206",
+  "duration": 30
+ },
+ {
+  "slug": "chips-are-getting-cold",
+  "kind": "quiz",
+  "title": "The chips are getting cold. There's a space by the corner. It saves a thirty second walk.",
+  "tag": "Parking",
+  "caption": "The chips are getting cold. There's a space by the corner. It saves a thirty second walk. How far from the junction? Watch to the end for the answer.",
+  "lines": [
+   "The chips are getting cold. There's a space by the corner. It saves a thirty second walk!",
+   "How far from the junction?",
+   "10 metres!",
+   "At least 10 metres.",
+   "About two car lengths.",
+   "Parked cars hide people crossing.",
+   "Walk. The chips will survive."
+  ],
+  "options": [
+   "5 metres",
+   "10 metres",
+   "Any, if brief"
+  ],
+  "answer": 1,
+  "rule": "10 metres from a junction",
+  "rule_src": "Highway Code · Rule 243",
+  "duration": 30
+ },
+ {
+  "slug": "coffee-with-no-lid",
+  "kind": "quiz",
+  "title": "Your instructor's got a coffee. No lid. Red light. Two stop lines.",
+  "tag": "Traffic lights",
+  "caption": "Your instructor's got a coffee. No lid. Red light. Two stop lines. Which line is yours? Watch to the end for the answer.",
+  "lines": [
+   "Your instructor's got a coffee. No lid. Red light. Two stop lines!",
+   "Which line is yours?",
+   "The first line!",
+   "Stop at the first line.",
+   "The box is for cyclists.",
+   "Give them time and room to move off.",
+   "Stop smoothly. Save the coffee."
+  ],
+  "options": [
+   "The second line",
+   "The first line",
+   "Either one"
+  ],
+  "answer": 1,
+  "rule": "Stop at the first line",
+  "rule_src": "Highway Code · Rule 178",
+  "duration": 30
+ },
+ {
+  "slug": "creep-and-peep",
+  "kind": "quiz",
+  "title": "You're at a give way line. A parked van blocks your view. You can't see what's coming.",
+  "tag": "Junctions",
+  "caption": "You're at a give way line. A parked van blocks your view. You can't see what's coming. What do you do? Watch to the end for the answer.",
+  "lines": [
+   "You're at a give way line. A parked van blocks your view. You can't see what's coming!",
+   "What do you do?",
+   "Creep and peep!",
+   "Creep and peep.",
+   "Edge forward slowly until you can see.",
+   "Be ready to stop.",
+   "Go only when you know it is clear."
+  ],
+  "options": [
+   "Go and hope",
+   "Creep and peep",
+   "Wait for a wave"
+  ],
+  "answer": 1,
+  "rule": "Creep and peep",
+  "rule_src": "Highway Code · Junctions",
+  "duration": 30
+ },
+ {
+  "slug": "dad-in-the-passenger-seat",
+  "kind": "quiz",
+  "title": "First drive with Dad. He's gripping the door handle. Go! No, wait! Go!",
+  "tag": "Junctions",
+  "caption": "First drive with Dad. He's gripping the door handle. Go! No, wait! Go! Who decides? Watch to the end for the answer.",
+  "lines": [
+   "First drive with Dad. He's gripping the door handle. Go! No, wait! Go!",
+   "Who decides?",
+   "You, when clear!",
+   "You're the driver. You decide.",
+   "Give way to traffic on the main road.",
+   "Go only when it is clear.",
+   "Sorry, Dad."
+  ],
+  "options": [
+   "Dad",
+   "You, when clear",
+   "The car behind"
+  ],
+  "answer": 1,
+  "rule": "Give way means give way",
+  "rule_src": "Highway Code · Rule 172",
+  "duration": 30
+ },
+ {
+  "slug": "double-white-lines-cyclist",
+  "kind": "quiz",
+  "title": "Double white lines. Solid on your side. A cyclist doing 8 miles an hour.",
+  "tag": "Road markings",
+  "caption": "Double white lines. Solid on your side. A cyclist doing 8 miles an hour. Can you cross the line? Watch to the end for the answer.",
+  "lines": [
+   "Double white lines. Solid on your side. A cyclist doing 8 miles an hour!",
+   "Can you cross the line?",
+   "Yes, if it is safe!",
+   "Yes. They are doing 10 mph or less.",
+   "So you may cross, if it is safe.",
+   "Same for a horse or a road works vehicle.",
+   "Still give 1.5 metres."
+  ],
+  "options": [
+   "Never",
+   "Yes, if it is safe",
+   "Only with a horn"
+  ],
+  "answer": 1,
+  "rule": "10 mph or less",
+  "rule_src": "Highway Code · Rule 129",
+  "duration": 30
+ },
+ {
+  "slug": "double-white-lines-slow-car",
+  "kind": "quiz",
+  "title": "Double white lines. Solid on your side. The car ahead is doing 25.",
+  "tag": "Road markings",
+  "caption": "Double white lines. Solid on your side. The car ahead is doing 25. Can you overtake? Watch to the end for the answer.",
+  "lines": [
+   "Double white lines. Solid on your side. The car ahead is doing 25!",
+   "Can you overtake?",
+   "No!",
+   "No. 25 is not slow enough.",
+   "A solid line on your side means do not cross.",
+   "Stay back and be patient.",
+   "Wait for the line to turn broken."
+  ],
+  "options": [
+   "Yes, if it is clear",
+   "No",
+   "Yes, with a signal"
+  ],
+  "answer": 1,
+  "rule": "Solid line: stay behind",
+  "rule_src": "Highway Code · Rule 129",
+  "duration": 30
+ },
+ {
+  "slug": "dual-carriageway-limit",
+  "kind": "quiz",
+  "title": "A dual carriageway. A barrier down the middle. The national speed limit sign.",
+  "tag": "Speed limits",
+  "caption": "A dual carriageway. A barrier down the middle. The national speed limit sign. What's the limit in a car? Watch to the end for the answer.",
+  "lines": [
+   "A dual carriageway. A barrier down the middle. The national speed limit sign!",
+   "What's the limit in a car?",
+   "70 mph!",
+   "70.",
+   "The same as a motorway.",
+   "Towing a trailer? It is 60.",
+   "And it is still a limit, not a target."
+  ],
+  "options": [
+   "50 mph",
+   "60 mph",
+   "70 mph"
+  ],
+  "answer": 2,
+  "rule": "Dual carriageway: 70",
+  "rule_src": "Highway Code · Rule 124",
+  "duration": 30
+ },
+ {
+  "slug": "dutch-reach",
+  "kind": "quiz",
+  "title": "You've parked up. Seatbelt off. Hand on the door. A cyclist is coming.",
+  "tag": "Parking",
+  "caption": "You've parked up. Seatbelt off. Hand on the door. A cyclist is coming. Which hand opens it? Watch to the end for the answer.",
+  "lines": [
+   "You've parked up. Seatbelt off. Hand on the door. A cyclist is coming!",
+   "Which hand opens it?",
+   "The far hand!",
+   "Use the hand furthest from the door.",
+   "It turns your body, so you look behind.",
+   "It's called the Dutch Reach.",
+   "Check, then open. Every single time."
+  ],
+  "options": [
+   "The nearest hand",
+   "The far hand",
+   "Either hand"
+  ],
+  "answer": 1,
+  "rule": "The dutch reach",
+  "rule_src": "Highway Code · Rule 239",
+  "duration": 30
+ },
+ {
+  "slug": "first-roundabout-ever",
+  "kind": "quiz",
+  "title": "Your first ever roundabout. Palms: sweaty. A car is already coming round.",
+  "tag": "Roundabouts",
+  "caption": "Your first ever roundabout. Palms: sweaty. A car is already coming round. Who has priority? Watch to the end for the answer.",
+  "lines": [
+   "Your first ever roundabout. Palms: sweaty. A car is already coming round!",
+   "Who has priority?",
+   "Traffic from the right!",
+   "Traffic from your right.",
+   "Slow down early and look right.",
+   "If it is clear, keep moving.",
+   "See? Easy."
+  ],
+  "options": [
+   "You, I was first",
+   "Traffic from the right",
+   "The bigger road"
+  ],
+  "answer": 1,
+  "rule": "Give way to the right",
+  "rule_src": "Highway Code · Rule 185",
+  "duration": 30
+ },
+ {
+  "slug": "first-time-on-the-motorway",
+  "kind": "quiz",
+  "title": "Your first time on a motorway. You're on the slip road. And a lorry is right alongside.",
+  "tag": "Motorways",
+  "caption": "Your first time on a motorway. You're on the slip road. And a lorry is right alongside. Who gives way? Watch to the end for the answer.",
+  "lines": [
+   "Your first time on a motorway. You're on the slip road. And a lorry is right alongside!",
+   "Who gives way?",
+   "You do!",
+   "You do.",
+   "Give priority to traffic already on it.",
+   "Match your speed and find a gap.",
+   "Breathe. Mirror. Find your gap."
+  ],
+  "options": [
+   "The lorry",
+   "You do",
+   "Whoever is ahead"
+  ],
+  "answer": 1,
+  "rule": "Give way when joining",
+  "rule_src": "Highway Code · Rule 259",
+  "duration": 30
+ },
+ {
+  "slug": "flashing-headlights",
+  "kind": "quiz",
+  "title": "You're waiting to turn. The other driver flashes their lights. Go on then.",
+  "tag": "Signals",
+  "caption": "You're waiting to turn. The other driver flashes their lights. Go on then. Does a flash mean go? Watch to the end for the answer.",
+  "lines": [
+   "You're waiting to turn. The other driver flashes their lights. Go on then!",
+   "Does a flash mean go?",
+   "No!",
+   "No. It only means I am here.",
+   "They might be flashing someone else.",
+   "Check for yourself that it is safe.",
+   "Then decide."
+  ],
+  "options": [
+   "Yes",
+   "No",
+   "Only at night"
+  ],
+  "answer": 1,
+  "rule": "A flash is not a signal",
+  "rule_src": "Highway Code · Rule 111",
+  "duration": 30
+ },
+ {
+  "slug": "give-way-emerging",
+  "kind": "quiz",
+  "title": "The end of a side road. You're turning left. A car is coming from the right.",
+  "tag": "Junctions",
+  "caption": "The end of a side road. You're turning left. A car is coming from the right. Go or wait? Watch to the end for the answer.",
+  "lines": [
+   "The end of a side road. You're turning left. A car is coming from the right!",
+   "Go or wait?",
+   "Wait!",
+   "Wait.",
+   "Give way to traffic on the main road.",
+   "Pulling out and making them brake is a fail.",
+   "Look right, left, right again."
+  ],
+  "options": [
+   "Go, I am quick",
+   "Wait",
+   "Edge out"
+  ],
+  "answer": 1,
+  "rule": "Give way means give way",
+  "rule_src": "Highway Code · Rule 172",
+  "duration": 30
+ },
+ {
+  "slug": "green-means-go-right",
+  "kind": "quiz",
+  "title": "The light is green. The car behind is beeping. But the traffic ahead has stopped.",
+  "tag": "Box junctions",
+  "caption": "The light is green. The car behind is beeping. But the traffic ahead has stopped. Do you go? Watch to the end for the answer.",
+  "lines": [
+   "The light is green. The car behind is beeping. But the traffic ahead has stopped!",
+   "Do you go?",
+   "No, wait!",
+   "No.",
+   "Do not enter the box unless your exit is clear.",
+   "Green means go if the way is clear.",
+   "Let them beep."
+  ],
+  "options": [
+   "Yes, it is green",
+   "No, wait",
+   "Half way in"
+  ],
+  "answer": 1,
+  "rule": "Exit clear? then enter",
+  "rule_src": "Highway Code · Rule 174",
+  "duration": 30
+ },
+ {
+  "slug": "headphones-on",
+  "kind": "quiz",
+  "title": "You're turning left. Someone is waiting to cross. Headphones on. Not looking.",
+  "tag": "Junctions",
+  "caption": "You're turning left. Someone is waiting to cross. Headphones on. Not looking. Who goes first? Watch to the end for the answer.",
+  "lines": [
+   "You're turning left. Someone is waiting to cross. Headphones on. Not looking!",
+   "Who goes first?",
+   "They do!",
+   "They do.",
+   "Give way to people crossing or waiting to cross.",
+   "The rule changed in 2022.",
+   "Assume they have not seen you."
+  ],
+  "options": [
+   "You do",
+   "They do",
+   "Whoever moves first"
+  ],
+  "answer": 1,
+  "rule": "Pedestrians first",
+  "rule_src": "Highway Code · Rule H2",
+  "duration": 30
+ },
+ {
+  "slug": "it-is-only-paint",
+  "kind": "quiz",
+  "title": "A mini roundabout. Your mate says: It's only paint. A car is coming from your right.",
+  "tag": "Roundabouts",
+  "caption": "A mini roundabout. Your mate says: It's only paint. A car is coming from your right. Do the same rules apply? Watch to the end for the answer.",
+  "lines": [
+   "A mini roundabout. Your mate says: It's only paint. A car is coming from your right!",
+   "Do the same rules apply?",
+   "Yes, exactly the same!",
+   "Exactly the same.",
+   "Give way to the right.",
+   "Drive around the circle, not over it.",
+   "Your mate is wrong. Again."
+  ],
+  "options": [
+   "No, it is paint",
+   "Yes, exactly the same",
+   "Only if busy"
+  ],
+  "answer": 1,
+  "rule": "Same rules, less space",
+  "rule_src": "Highway Code · Rule 188",
+  "duration": 30
+ },
+ {
+  "slug": "joining-a-motorway",
+  "kind": "quiz",
+  "title": "You're on the slip road. First time on a motorway. A lorry is right where you want to be.",
+  "tag": "Motorways",
+  "caption": "You're on the slip road. First time on a motorway. A lorry is right where you want to be. Who gives way? Watch to the end for the answer.",
+  "lines": [
+   "You're on the slip road. First time on a motorway. A lorry is right where you want to be!",
+   "Who gives way?",
+   "You do!",
+   "You do.",
+   "Give priority to traffic already on it.",
+   "Match your speed and find a gap.",
+   "Never stop on the slip road unless you must."
+  ],
+  "options": [
+   "The lorry",
+   "You do",
+   "Whoever is ahead"
+  ],
+  "answer": 1,
+  "rule": "Give way when joining",
+  "rule_src": "Highway Code · Rule 259",
+  "duration": 30
+ },
+ {
+  "slug": "late-for-the-interview",
+  "kind": "quiz",
+  "title": "Job interview in ten minutes. A cyclist ahead, doing eight. Sat nav says: good luck.",
+  "tag": "Overtaking",
+  "caption": "Job interview in ten minutes. A cyclist ahead, doing eight. Sat nav says: good luck. What's the move? Watch to the end for the answer.",
+  "lines": [
+   "Job interview in ten minutes. A cyclist ahead, doing eight. Sat nav says: good luck!",
+   "What's the move?",
+   "Hold back!",
+   "Hold back until the road is clear.",
+   "Then give at least 1.5 metres.",
+   "Pull in only when you are well clear.",
+   "Calm drivers interview better."
+  ],
+  "options": [
+   "Squeeze past",
+   "Shout encouragement",
+   "Hold back"
+  ],
+  "answer": 2,
+  "rule": "Patience first",
+  "rule_src": "Highway Code · Rule 163",
+  "duration": 30
+ },
+ {
+  "slug": "late-for-work",
+  "kind": "quiz",
+  "title": "You're late for work. The boss has texted twice. A patrol steps out with a sign.",
+  "tag": "Schools",
+  "caption": "You're late for work. The boss has texted twice. A patrol steps out with a sign. Do you have to stop? Watch to the end for the answer.",
+  "lines": [
+   "You're late for work. The boss has texted twice. A patrol steps out with a sign!",
+   "Do you have to stop?",
+   "Yes, it is the law!",
+   "Yes. You must stop.",
+   "Stay stopped until they leave the road.",
+   "Expect children to dash across.",
+   "The boss can wait."
+  ],
+  "options": [
+   "No, it is advice",
+   "Yes, it is the law",
+   "Only for children"
+  ],
+  "answer": 1,
+  "rule": "You must stop",
+  "rule_src": "Highway Code · Rule 105",
+  "duration": 30
+ },
+ {
+  "slug": "left-turn-cyclist",
+  "kind": "quiz",
+  "title": "You're turning left. A cyclist is on your inside. They are going straight on.",
+  "tag": "Junctions",
+  "caption": "You're turning left. A cyclist is on your inside. They are going straight on. What do you do? Watch to the end for the answer.",
+  "lines": [
+   "You're turning left. A cyclist is on your inside. They are going straight on!",
+   "What do you do?",
+   "Let them go first!",
+   "Do not cut across.",
+   "Hold back and let them go ahead.",
+   "Check your left mirror and blind spot.",
+   "Then make your turn."
+  ],
+  "options": [
+   "Turn in front",
+   "Let them go first",
+   "Beep and turn"
+  ],
+  "answer": 1,
+  "rule": "Do not cut across",
+  "rule_src": "Highway Code · Rule H3",
+  "duration": 30
+ },
+ {
+  "slug": "left-turn-pedestrian",
+  "kind": "quiz",
+  "title": "You're turning left. Signal's on. Someone is waiting to cross that road.",
+  "tag": "Junctions",
+  "caption": "You're turning left. Signal's on. Someone is waiting to cross that road. Who goes first? Watch to the end for the answer.",
+  "lines": [
+   "You're turning left. Signal's on. Someone is waiting to cross that road!",
+   "Who goes first?",
+   "They do!",
+   "They do.",
+   "Give way to people crossing or waiting to cross.",
+   "The rule changed in 2022.",
+   "Many drivers still do not know it."
+  ],
+  "options": [
+   "You do",
+   "They do",
+   "Whoever moves first"
+  ],
+  "answer": 1,
+  "rule": "Pedestrians first",
+  "rule_src": "Highway Code · Rule H2",
+  "duration": 30
+ },
+ {
+  "slug": "limit-is-not-a-target",
+  "kind": "quiz",
+  "title": "It's a 30 limit. School has just finished. Children on both pavements.",
+  "tag": "Speed limits",
+  "caption": "It's a 30 limit. School has just finished. Children on both pavements. What speed? Watch to the end for the answer.",
+  "lines": [
+   "It's a 30 limit. School has just finished. Children on both pavements!",
+   "What speed?",
+   "Slower than 30!",
+   "The limit is the maximum.",
+   "It does not mean it is safe to drive at it.",
+   "Here, 20 or less is right.",
+   "Read the road, not just the sign."
+  ],
+  "options": [
+   "30, it is the limit",
+   "Slower than 30",
+   "35 to keep up"
+  ],
+  "answer": 1,
+  "rule": "A limit is not a target",
+  "rule_src": "Highway Code · Rule 125",
+  "duration": 30
+ },
+ {
+  "slug": "lorry-blind-spot",
+  "kind": "quiz",
+  "title": "You're alongside a lorry. Matching its speed. The driver cannot see you.",
+  "tag": "Motorways",
+  "caption": "You're alongside a lorry. Matching its speed. The driver cannot see you. What do you do? Watch to the end for the answer.",
+  "lines": [
+   "You're alongside a lorry. Matching its speed. The driver cannot see you!",
+   "What do you do?",
+   "Pass, or drop back!",
+   "Do not sit alongside.",
+   "Pass briskly, or drop back.",
+   "Can't see their mirrors? They can't see you.",
+   "Leave plenty of room before moving in."
+  ],
+  "options": [
+   "Stay there",
+   "Pass, or drop back",
+   "Sound the horn"
+  ],
+  "answer": 1,
+  "rule": "Do not linger",
+  "rule_src": "Highway Code · Overtaking",
+  "duration": 30
+ },
+ {
+  "slug": "match-day-traffic",
+  "kind": "quiz",
+  "title": "It's match day. Traffic is crawling. There's a gap on the crossing.",
+  "tag": "Crossings",
+  "caption": "It's match day. Traffic is crawling. There's a gap on the crossing. Where do you stop? Watch to the end for the answer.",
+  "lines": [
+   "It's match day. Traffic is crawling. There's a gap on the crossing!",
+   "Where do you stop?",
+   "Before the crossing!",
+   "Stop before it. Keep it clear.",
+   "Only go on when there is room to clear it.",
+   "People must be able to cross.",
+   "The match will wait for you."
+  ],
+  "options": [
+   "On the crossing",
+   "Before the crossing",
+   "Tight behind the car"
+  ],
+  "answer": 1,
+  "rule": "Keep crossings clear",
+  "rule_src": "Highway Code · Rule 192",
+  "duration": 30
+ },
+ {
+  "slug": "merge-in-turn",
+  "kind": "quiz",
+  "title": "Roadworks. Your lane is closed ahead. Traffic is crawling.",
+  "tag": "Lane discipline",
+  "caption": "Roadworks. Your lane is closed ahead. Traffic is crawling. When do you merge? Watch to the end for the answer.",
+  "lines": [
+   "Roadworks. Your lane is closed ahead. Traffic is crawling!",
+   "When do you merge?",
+   "In turn, at the end!",
+   "Merge in turn.",
+   "In slow traffic, use both lanes.",
+   "One from each lane, like a zip.",
+   "It is not queue jumping. It is the rule."
+  ],
+  "options": [
+   "As early as I can",
+   "In turn, at the end",
+   "Force my way in"
+  ],
+  "answer": 1,
+  "rule": "Merge in turn",
+  "rule_src": "Highway Code · Rule 134",
+  "duration": 30
+ },
+ {
+  "slug": "middle-lane-hogging",
+  "kind": "quiz",
+  "title": "You're in the middle lane. The left lane is empty. A car is stuck behind you.",
+  "tag": "Motorways",
+  "caption": "You're in the middle lane. The left lane is empty. A car is stuck behind you. Which lane should you be in? Watch to the end for the answer.",
+  "lines": [
+   "You're in the middle lane. The left lane is empty. A car is stuck behind you!",
+   "Which lane should you be in?",
+   "The left lane!",
+   "The left lane.",
+   "The other lanes are for overtaking.",
+   "Finished overtaking? Move back.",
+   "Hogging can get you fined."
+  ],
+  "options": [
+   "The middle lane",
+   "The left lane",
+   "The right lane"
+  ],
+  "answer": 1,
+  "rule": "Keep left",
+  "rule_src": "Highway Code · Rule 264",
+  "duration": 30
+ },
+ {
+  "slug": "mini-roundabout",
+  "kind": "quiz",
+  "title": "A mini roundabout. Just a painted circle. A car is coming from the right.",
+  "tag": "Roundabouts",
+  "caption": "A mini roundabout. Just a painted circle. A car is coming from the right. Do the same rules apply? Watch to the end for the answer.",
+  "lines": [
+   "A mini roundabout. Just a painted circle. A car is coming from the right!",
+   "Do the same rules apply?",
+   "Yes, exactly the same!",
+   "Exactly the same.",
+   "Give way to the right.",
+   "Drive around the circle, not over it.",
+   "There is less time to signal. Be early."
+  ],
+  "options": [
+   "No, it is paint",
+   "Yes, exactly the same",
+   "Only if busy"
+  ],
+  "answer": 1,
+  "rule": "Same rules, less space",
+  "rule_src": "Highway Code · Rule 188",
+  "duration": 30
+ },
+ {
+  "slug": "missed-your-exit",
+  "kind": "quiz",
+  "title": "That's your exit. And you're in the wrong lane. It's too late.",
+  "tag": "Motorways",
+  "caption": "That's your exit. And you're in the wrong lane. It's too late. What do you do? Watch to the end for the answer.",
+  "lines": [
+   "That's your exit. And you're in the wrong lane. It's too late!",
+   "What do you do?",
+   "Carry on!",
+   "Carry on to the next exit.",
+   "Never reverse. Never cross the hatching.",
+   "It costs you five minutes.",
+   "Not your life."
+  ],
+  "options": [
+   "Swerve across",
+   "Stop and reverse",
+   "Carry on"
+  ],
+  "answer": 2,
+  "rule": "Go on to the next exit",
+  "rule_src": "Highway Code · Rule 263",
+  "duration": 30
+ },
+ {
+  "slug": "motorway-breakdown",
+  "kind": "quiz",
+  "title": "You're doing 70. A warning light comes on. The engine loses power.",
+  "tag": "Motorways",
+  "caption": "You're doing 70. A warning light comes on. The engine loses power. Where do you go? Watch to the end for the answer.",
+  "lines": [
+   "You're doing 70. A warning light comes on. The engine loses power!",
+   "Where do you go?",
+   "Left, and off the road!",
+   "Go left. Hard shoulder or emergency area.",
+   "Hazard lights on.",
+   "Get out by the left hand doors.",
+   "Wait behind the barrier and call for help."
+  ],
+  "options": [
+   "Stop in your lane",
+   "Left, and off the road",
+   "The right lane"
+  ],
+  "answer": 1,
+  "rule": "Go left. get out.",
+  "rule_src": "Highway Code · Breakdowns",
+  "duration": 30
+ },
+ {
+  "slug": "mspsl-routine",
+  "kind": "quiz",
+  "title": "You're turning right. One routine covers every junction. Five steps. Always the same order.",
+  "tag": "Junctions",
+  "caption": "You're turning right. One routine covers every junction. Five steps. Always the same order. What comes first? Watch to the end for the answer.",
+  "lines": [
+   "You're turning right. One routine covers every junction. Five steps. Always the same order!",
+   "What comes first?",
+   "Mirrors!",
+   "Mirrors first. Then signal.",
+   "Position: just left of the centre line.",
+   "Speed: slow down, pick the right gear.",
+   "Look: go only when it is safe."
+  ],
+  "options": [
+   "Signal",
+   "Mirrors",
+   "Brake"
+  ],
+  "answer": 1,
+  "rule": "Mirrors, signal, position, speed, look",
+  "rule_src": "Highway Code · Rule 179",
+  "duration": 30
+ },
+ {
+  "slug": "nan-and-the-trifle",
+  "kind": "quiz",
+  "title": "Nan's in the back. Trifle on her lap. The light turns amber.",
+  "tag": "Traffic lights",
+  "caption": "Nan's in the back. Trifle on her lap. The light turns amber. Go or stop? Watch to the end for the answer.",
+  "lines": [
+   "Nan's in the back. Trifle on her lap. The light turns amber!",
+   "Go or stop?",
+   "Stop, if it is safe!",
+   "Amber means stop.",
+   "Only go on if stopping would be unsafe.",
+   "Brake smoothly. Save the trifle.",
+   "Approach every green ready to stop."
+  ],
+  "options": [
+   "Floor it",
+   "Stop, if it is safe",
+   "Close your eyes"
+  ],
+  "answer": 1,
+  "rule": "Amber means stop",
+  "rule_src": "Highway Code · Light signals",
+  "duration": 30
+ },
+ {
+  "slug": "national-speed-limit-single",
+  "kind": "quiz",
+  "title": "A country road. One lane each way. A white sign with a black stripe.",
+  "tag": "Speed limits",
+  "caption": "A country road. One lane each way. A white sign with a black stripe. What's the limit in a car? Watch to the end for the answer.",
+  "lines": [
+   "A country road. One lane each way. A white sign with a black stripe!",
+   "What's the limit in a car?",
+   "60 mph!",
+   "National speed limit.",
+   "On a single carriageway that is 60.",
+   "It is a limit, not a target.",
+   "Bends and hedges? Slow down."
+  ],
+  "options": [
+   "50 mph",
+   "60 mph",
+   "70 mph"
+  ],
+  "answer": 1,
+  "rule": "Single carriageway: 60",
+  "rule_src": "Highway Code · Rule 124",
+  "duration": 30
+ },
+ {
+  "slug": "overtake-cyclist",
+  "kind": "quiz",
+  "title": "You're running late. There's a cyclist ahead. And a van coming the other way.",
+  "tag": "Overtaking",
+  "caption": "You're running late. There's a cyclist ahead. And a van coming the other way. What do you do? Watch to the end for the answer.",
+  "lines": [
+   "You're running late. There's a cyclist ahead. And a van coming the other way!",
+   "What do you do?",
+   "Hold back!",
+   "Hold back until the road is clear.",
+   "Then give at least 1.5 metres.",
+   "That's about a car door's width.",
+   "Pull in only when you are well clear."
+  ],
+  "options": [
+   "Squeeze past",
+   "Sound the horn",
+   "Hold back"
+  ],
+  "answer": 2,
+  "rule": "Leave 1.5 metres",
+  "rule_src": "Highway Code · Rule 163",
+  "duration": 30
+ },
+ {
+  "slug": "overtake-horse",
+  "kind": "quiz",
+  "title": "A quiet country lane. A horse and rider ahead. And you're doing forty.",
+  "tag": "Overtaking",
+  "caption": "A quiet country lane. A horse and rider ahead. And you're doing forty. How do you pass? Watch to the end for the answer.",
+  "lines": [
+   "A quiet country lane. A horse and rider ahead. And you're doing forty!",
+   "How do you pass?",
+   "Slow and wide!",
+   "Slow right down, under 10 mph.",
+   "Leave at least 2 metres.",
+   "No horn. No revving.",
+   "Then pull away gently."
+  ],
+  "options": [
+   "Rev to warn them",
+   "Slow and wide",
+   "Quick and close"
+  ],
+  "answer": 1,
+  "rule": "Under 10 mph, 2 metres",
+  "rule_src": "Highway Code · Rule 215",
+  "duration": 30
+ },
+ {
+  "slug": "parked-cars-their-side",
+  "kind": "quiz",
+  "title": "Parked cars on their side. So it's your priority. But the van isn't stopping.",
+  "tag": "Priority",
+  "caption": "Parked cars on their side. So it's your priority. But the van isn't stopping. What do you do? Watch to the end for the answer.",
+  "lines": [
+   "Parked cars on their side. So it's your priority. But the van isn't stopping!",
+   "What do you do?",
+   "Slow, let them through!",
+   "Priority is given, not taken.",
+   "Slow down and let them through.",
+   "Being right will not stop a crash.",
+   "Then carry on calmly."
+  ],
+  "options": [
+   "Hold your line",
+   "Flash and beep",
+   "Slow, let them through"
+  ],
+  "answer": 2,
+  "rule": "Never assume priority",
+  "rule_src": "Highway Code · Rule 163",
+  "duration": 30
+ },
+ {
+  "slug": "parked-cars-your-side",
+  "kind": "quiz",
+  "title": "Parked cars on your side. A car is coming towards you. There's only room for one.",
+  "tag": "Priority",
+  "caption": "Parked cars on your side. A car is coming towards you. There's only room for one. Who goes first? Watch to the end for the answer.",
+  "lines": [
+   "Parked cars on your side. A car is coming towards you. There's only room for one!",
+   "Who goes first?",
+   "They do!",
+   "The obstruction is on your side.",
+   "So you give way.",
+   "Hold back early, so you can see past.",
+   "Then move out when it is clear."
+  ],
+  "options": [
+   "You do",
+   "They do",
+   "Whoever is faster"
+  ],
+  "answer": 1,
+  "rule": "Give way to oncoming",
+  "rule_src": "Highway Code · Rule 163",
+  "duration": 30
+ },
+ {
+  "slug": "parking-near-junction",
+  "kind": "quiz",
+  "title": "You're popping to the shop. There's a space by the corner. Only two minutes.",
+  "tag": "Parking",
+  "caption": "You're popping to the shop. There's a space by the corner. Only two minutes. How far from the junction? Watch to the end for the answer.",
+  "lines": [
+   "You're popping to the shop. There's a space by the corner. Only two minutes!",
+   "How far from the junction?",
+   "10 metres!",
+   "At least 10 metres.",
+   "About two car lengths.",
+   "Parked cars hide people crossing.",
+   "Roll on to a safe space."
+  ],
+  "options": [
+   "5 metres",
+   "10 metres",
+   "Any, if brief"
+  ],
+  "answer": 1,
+  "rule": "10 metres from a junction",
+  "rule_src": "Highway Code · Rule 243",
+  "duration": 30
+ },
+ {
+  "slug": "pelican-flashing-amber",
+  "kind": "quiz",
+  "title": "You stop at a pelican crossing. The light starts flashing amber. The car behind beeps.",
+  "tag": "Crossings",
+  "caption": "You stop at a pelican crossing. The light starts flashing amber. The car behind beeps. Can you go? Watch to the end for the answer.",
+  "lines": [
+   "You stop at a pelican crossing. The light starts flashing amber. The car behind beeps!",
+   "Can you go?",
+   "Only when it is clear!",
+   "Flashing amber means give way.",
+   "Someone is still crossing. So you wait.",
+   "Once it is clear, you may go.",
+   "Ignore the beeping."
+  ],
+  "options": [
+   "Yes, go now",
+   "Only when it is clear",
+   "Wait for green"
+  ],
+  "answer": 1,
+  "rule": "Flashing amber: give way",
+  "rule_src": "Highway Code · Rule 196",
+  "duration": 30
+ },
+ {
+  "slug": "pizza-on-the-back-seat",
+  "kind": "quiz",
+  "title": "You've parked up. The pizza is getting cold. You grab the door handle.",
+  "tag": "Parking",
+  "caption": "You've parked up. The pizza is getting cold. You grab the door handle. Which hand opens it? Watch to the end for the answer.",
+  "lines": [
+   "You've parked up. The pizza is getting cold. You grab the door handle!",
+   "Which hand opens it?",
+   "The far hand!",
+   "Use the hand furthest from the door.",
+   "It turns your body, so you look behind.",
+   "It's called the Dutch Reach.",
+   "The pizza can wait two seconds."
+  ],
+  "options": [
+   "The nearest hand",
+   "The far hand",
+   "Either hand"
+  ],
+  "answer": 1,
+  "rule": "The dutch reach",
+  "rule_src": "Highway Code · Rule 239",
+  "duration": 30
+ },
+ {
+  "slug": "pom-routine",
+  "kind": "quiz",
+  "title": "You're parked up. Engine on. Ready to go. Your instructor says: POM.",
+  "tag": "Moving off",
+  "caption": "You're parked up. Engine on. Ready to go. Your instructor says: POM. What does POM stand for? Watch to the end for the answer.",
+  "lines": [
+   "You're parked up. Engine on. Ready to go. Your instructor says: POM!",
+   "What does POM stand for?",
+   "Prepare, Observe, Move!",
+   "Prepare: clutch down, first gear, find the bite.",
+   "Observe: all round. Mirrors and blind spots.",
+   "Move: handbrake off, only when it is safe.",
+   "Signal if it helps anyone."
+  ],
+  "options": [
+   "Park, Open, Move",
+   "Prepare, Observe, Move",
+   "Push, Off, Mirror"
+  ],
+  "answer": 1,
+  "rule": "Prepare, observe, move",
+  "rule_src": "Moving off safely",
+  "duration": 30
+ },
+ {
+  "slug": "power-cut",
+  "kind": "quiz",
+  "title": "There's been a power cut. The traffic lights are dead. Another car arrives when you do.",
+  "tag": "Traffic lights",
+  "caption": "There's been a power cut. The traffic lights are dead. Another car arrives when you do. Who has priority? Watch to the end for the answer.",
+  "lines": [
+   "There's been a power cut. The traffic lights are dead. Another car arrives when you do!",
+   "Who has priority?",
+   "Nobody!",
+   "Nobody.",
+   "Treat it as an unmarked junction.",
+   "Go forward with great care.",
+   "Eye contact. Then go slowly."
+  ],
+  "options": [
+   "The main road",
+   "Nobody",
+   "Whoever is first"
+  ],
+  "answer": 1,
+  "rule": "Lights out: take care",
+  "rule_src": "Highway Code · Rule 176",
+  "duration": 30
+ },
+ {
+  "slug": "queue-over-crossing",
+  "kind": "quiz",
+  "title": "Traffic is queuing. There's a crossing in the way. The gap ahead looks tempting.",
+  "tag": "Crossings",
+  "caption": "Traffic is queuing. There's a crossing in the way. The gap ahead looks tempting. Where do you stop? Watch to the end for the answer.",
+  "lines": [
+   "Traffic is queuing. There's a crossing in the way. The gap ahead looks tempting!",
+   "Where do you stop?",
+   "Before the crossing!",
+   "Stop before it. Keep it clear.",
+   "Only go on when there is room to clear it.",
+   "People must be able to cross.",
+   "Blocking it is a serious test fault."
+  ],
+  "options": [
+   "On the crossing",
+   "Before the crossing",
+   "Tight behind the car"
+  ],
+  "answer": 1,
+  "rule": "Keep crossings clear",
+  "rule_src": "Highway Code · Rule 192",
+  "duration": 30
+ },
+ {
+  "slug": "red-x",
+  "kind": "quiz",
+  "title": "A smart motorway. A red X above your lane. The lane looks empty.",
+  "tag": "Motorways",
+  "caption": "A smart motorway. A red X above your lane. The lane looks empty. Can you stay in it? Watch to the end for the answer.",
+  "lines": [
+   "A smart motorway. A red X above your lane. The lane looks empty!",
+   "Can you stay in it?",
+   "No, move out!",
+   "No. The lane is closed.",
+   "Move out safely and in good time.",
+   "There could be a breakdown ahead.",
+   "Ignoring it means a fine and points."
+  ],
+  "options": [
+   "Yes, until I see why",
+   "No, move out",
+   "Yes, if slow"
+  ],
+  "answer": 1,
+  "rule": "Red x: lane closed",
+  "rule_src": "Highway Code · Rule 258",
+  "duration": 30
+ },
+ {
+  "slug": "right-turn-oncoming",
+  "kind": "quiz",
+  "title": "You're turning right. You're in position. A car is coming towards you.",
+  "tag": "Junctions",
+  "caption": "You're turning right. You're in position. A car is coming towards you. Can you make it? Watch to the end for the answer.",
+  "lines": [
+   "You're turning right. You're in position. A car is coming towards you!",
+   "Can you make it?",
+   "Wait for a safe gap!",
+   "Wait.",
+   "If they would have to slow down, you stay.",
+   "Keep your wheels straight while waiting.",
+   "Then turn. Do not cut the corner."
+  ],
+  "options": [
+   "Go, quickly",
+   "Wait for a safe gap",
+   "Creep across"
+  ],
+  "answer": 1,
+  "rule": "Wait for a safe gap",
+  "rule_src": "Highway Code · Rule 180",
+  "duration": 30
+ },
+ {
+  "slug": "roundabout-cyclist",
+  "kind": "quiz",
+  "title": "A roundabout. A cyclist goes in front of you. They stay on the outside.",
+  "tag": "Roundabouts",
+  "caption": "A roundabout. A cyclist goes in front of you. They stay on the outside. Can you overtake? Watch to the end for the answer.",
+  "lines": [
+   "A roundabout. A cyclist goes in front of you. They stay on the outside!",
+   "Can you overtake?",
+   "No, stay behind!",
+   "Stay behind.",
+   "They may be going all the way round.",
+   "Do not cut across their path.",
+   "Give them priority and plenty of room."
+  ],
+  "options": [
+   "Yes, on the inside",
+   "No, stay behind",
+   "Yes, with a beep"
+  ],
+  "answer": 1,
+  "rule": "Do not cut across",
+  "rule_src": "Highway Code · Rule 186",
+  "duration": 30
+ },
+ {
+  "slug": "roundabout-first-exit",
+  "kind": "quiz",
+  "title": "A roundabout. You're taking the first exit. Turning left.",
+  "tag": "Roundabouts",
+  "caption": "A roundabout. You're taking the first exit. Turning left. Which signal? Watch to the end for the answer.",
+  "lines": [
+   "A roundabout. You're taking the first exit. Turning left!",
+   "Which signal?",
+   "Left, on approach!",
+   "Signal left as you approach.",
+   "Keep to the left.",
+   "Keep the signal on until you have left.",
+   "Mirrors before you signal."
+  ],
+  "options": [
+   "None",
+   "Left, on approach",
+   "Right, then left"
+  ],
+  "answer": 1,
+  "rule": "First exit: signal left",
+  "rule_src": "Highway Code · Rule 186",
+  "duration": 30
+ },
+ {
+  "slug": "roundabout-give-way",
+  "kind": "quiz",
+  "title": "A roundabout. You're going ahead. A car is already coming round.",
+  "tag": "Roundabouts",
+  "caption": "A roundabout. You're going ahead. A car is already coming round. Who has priority? Watch to the end for the answer.",
+  "lines": [
+   "A roundabout. You're going ahead. A car is already coming round!",
+   "Who has priority?",
+   "Traffic from the right!",
+   "Traffic from your right.",
+   "Slow down early and look right.",
+   "If it is clear, keep moving.",
+   "Do not stop for no reason."
+  ],
+  "options": [
+   "You, I was first",
+   "Traffic from the right",
+   "The bigger road"
+  ],
+  "answer": 1,
+  "rule": "Give way to the right",
+  "rule_src": "Highway Code · Rule 185",
+  "duration": 30
+ },
+ {
+  "slug": "roundabout-straight-ahead",
+  "kind": "quiz",
+  "title": "A roundabout. You're going straight ahead. The second exit.",
+  "tag": "Roundabouts",
+  "caption": "A roundabout. You're going straight ahead. The second exit. Which signal on approach? Watch to the end for the answer.",
+  "lines": [
+   "A roundabout. You're going straight ahead. The second exit!",
+   "Which signal on approach?",
+   "None!",
+   "No signal on approach.",
+   "Signal left just after the exit before yours.",
+   "That tells everyone you are leaving.",
+   "A late signal is a common fault."
+  ],
+  "options": [
+   "Left",
+   "Right",
+   "None"
+  ],
+  "answer": 2,
+  "rule": "Signal after exit one",
+  "rule_src": "Highway Code · Rule 186",
+  "duration": 30
+ },
+ {
+  "slug": "roundabout-turning-right",
+  "kind": "quiz",
+  "title": "A roundabout. You're turning right. The third exit.",
+  "tag": "Roundabouts",
+  "caption": "A roundabout. You're turning right. The third exit. Which signals? Watch to the end for the answer.",
+  "lines": [
+   "A roundabout. You're turning right. The third exit!",
+   "Which signals?",
+   "Right, then left!",
+   "Signal right on approach.",
+   "Keep it on as you go round.",
+   "After the second exit, switch to left.",
+   "Mirror check before you leave."
+  ],
+  "options": [
+   "Right all the way",
+   "Right, then left",
+   "Left only"
+  ],
+  "answer": 1,
+  "rule": "Right, then left",
+  "rule_src": "Highway Code · Rule 186",
+  "duration": 30
+ },
+ {
+  "slug": "sat-nav-knows-best",
+  "kind": "quiz",
+  "title": "Sat nav: take the exit. You: what exit? Sat nav: that one. Back there.",
+  "tag": "Motorways",
+  "caption": "Sat nav: take the exit. You: what exit? Sat nav: that one. Back there. What do you do? Watch to the end for the answer.",
+  "lines": [
+   "Sat nav: take the exit. You: what exit? Sat nav: that one. Back there!",
+   "What do you do?",
+   "Carry on!",
+   "Never reverse. Never cross the hatching.",
+   "Carry on to the next exit.",
+   "It costs you five minutes.",
+   "The sat nav will forgive you."
+  ],
+  "options": [
+   "Swerve across",
+   "Stop and reverse",
+   "Carry on"
+  ],
+  "answer": 2,
+  "rule": "Go on to the next exit",
+  "rule_src": "Highway Code · Motorways",
+  "duration": 30
+ },
+ {
+  "slug": "school-crossing-patrol",
+  "kind": "quiz",
+  "title": "It's quarter past three. A school is up ahead. A patrol steps out with a sign.",
+  "tag": "Schools",
+  "caption": "It's quarter past three. A school is up ahead. A patrol steps out with a sign. Do you have to stop? Watch to the end for the answer.",
+  "lines": [
+   "It's quarter past three. A school is up ahead. A patrol steps out with a sign!",
+   "Do you have to stop?",
+   "Yes, it is the law!",
+   "Yes. You must stop.",
+   "Stay stopped until they leave the road.",
+   "Expect children to dash across.",
+   "Then pull away slowly."
+  ],
+  "options": [
+   "No, it is advice",
+   "Yes, it is the law",
+   "Only for children"
+  ],
+  "answer": 1,
+  "rule": "You must stop",
+  "rule_src": "Highway Code · Rule 105",
+  "duration": 30
+ },
+ {
+  "slug": "six-point-check",
+  "kind": "quiz",
+  "title": "You're about to move off. Mirrors: clear. But is anything in your blind spot?",
+  "tag": "Moving off",
+  "caption": "You're about to move off. Mirrors: clear. But is anything in your blind spot? How many checks before you move? Watch to the end for the answer.",
+  "lines": [
+   "You're about to move off. Mirrors: clear. But is anything in your blind spot?",
+   "How many checks before you move?",
+   "Six!",
+   "Left shoulder, left mirror.",
+   "Interior mirror, then the road ahead.",
+   "Right mirror, right shoulder.",
+   "Blind spot last. Then go."
+  ],
+  "options": [
+   "Two",
+   "Four",
+   "Six"
+  ],
+  "answer": 2,
+  "rule": "The six point check",
+  "rule_src": "Highway Code · Rule 159",
+  "duration": 30
+ },
+ {
+  "slug": "somebodys-gran",
+  "kind": "quiz",
+  "title": "You're waiting to turn. A car flashes. It's somebody's gran. She looks friendly.",
+  "tag": "Signals",
+  "caption": "You're waiting to turn. A car flashes. It's somebody's gran. She looks friendly. Does a flash mean go? Watch to the end for the answer.",
+  "lines": [
+   "You're waiting to turn. A car flashes. It's somebody's gran. She looks friendly!",
+   "Does a flash mean go?",
+   "No!",
+   "No. It only means I am here.",
+   "She might be flashing someone else.",
+   "Check for yourself that it is safe.",
+   "Then wave at gran."
+  ],
+  "options": [
+   "Yes",
+   "No",
+   "Only from grans"
+  ],
+  "answer": 1,
+  "rule": "A flash is not a signal",
+  "rule_src": "Highway Code · Rule 111",
+  "duration": 30
+ },
+ {
+  "slug": "street-lights-speed-limit",
+  "kind": "quiz",
+  "title": "You're in a town. No speed signs anywhere. Just street lights.",
+  "tag": "Speed limits",
+  "caption": "You're in a town. No speed signs anywhere. Just street lights. What's the limit? Watch to the end for the answer.",
+  "lines": [
+   "You're in a town. No speed signs anywhere. Just street lights!",
+   "What's the limit?",
+   "30 mph!",
+   "Street lights mean a 30 limit.",
+   "Unless a sign says something else.",
+   "In Wales it is usually 20.",
+   "No signs is never an excuse."
+  ],
+  "options": [
+   "30 mph",
+   "40 mph",
+   "60 mph"
+  ],
+  "answer": 0,
+  "rule": "Street lights mean 30",
+  "rule_src": "Highway Code · Rule 124",
+  "duration": 30
+ },
+ {
+  "slug": "sunday-driver",
+  "kind": "quiz",
+  "title": "Sunday afternoon. The car ahead is doing 25 in a 60. Solid white line on your side.",
+  "tag": "Road markings",
+  "caption": "Sunday afternoon. The car ahead is doing 25 in a 60. Solid white line on your side. Can you overtake? Watch to the end for the answer.",
+  "lines": [
+   "Sunday afternoon. The car ahead is doing 25 in a 60. Solid white line on your side!",
+   "Can you overtake?",
+   "No!",
+   "No. 25 is not slow enough.",
+   "A solid line on your side means do not cross.",
+   "Stay back and be patient.",
+   "Enjoy the view."
+  ],
+  "options": [
+   "Yes, if it is clear",
+   "No",
+   "Yes, with a signal"
+  ],
+  "answer": 1,
+  "rule": "Solid line: stay behind",
+  "rule_src": "Highway Code · Rule 129",
+  "duration": 30
+ },
+ {
+  "slug": "tailgater-behind",
+  "kind": "quiz",
+  "title": "A van is right on your bumper. It fills your mirror. You feel pushed.",
+  "tag": "Following",
+  "caption": "A van is right on your bumper. It fills your mirror. You feel pushed. What do you do? Watch to the end for the answer.",
+  "lines": [
+   "A van is right on your bumper. It fills your mirror. You feel pushed!",
+   "What do you do?",
+   "Ease off gently!",
+   "Ease off and open the gap in front of you.",
+   "That gives you both room to stop.",
+   "Never brake test. Never speed up.",
+   "Let them pass when it is safe."
+  ],
+  "options": [
+   "Speed up",
+   "Tap the brakes",
+   "Ease off gently"
+  ],
+  "answer": 2,
+  "rule": "Make space ahead",
+  "rule_src": "Highway Code · Stopping distances",
+  "duration": 30
+ },
+ {
+  "slug": "test-day-bus",
+  "kind": "quiz",
+  "title": "It's your driving test. The examiner hasn't blinked. A bus starts signalling.",
+  "tag": "Buses",
+  "caption": "It's your driving test. The examiner hasn't blinked. A bus starts signalling. What do you do? Watch to the end for the answer.",
+  "lines": [
+   "It's your driving test. The examiner hasn't blinked. A bus starts signalling!",
+   "What do you do?",
+   "Let it out, if safe!",
+   "Give priority to buses leaving a stop.",
+   "As long as it is safe to do so.",
+   "Watch for people getting off.",
+   "The examiner almost smiles."
+  ],
+  "options": [
+   "Race it",
+   "Let it out, if safe",
+   "Ask the examiner"
+  ],
+  "answer": 1,
+  "rule": "Let buses pull out",
+  "rule_src": "Highway Code · Rule 223",
+  "duration": 30
+ },
+ {
+  "slug": "test-day-no-lines",
+  "kind": "quiz",
+  "title": "Test day. A crossroads. No signs. No lines. Your brain: We got here first.",
+  "tag": "Junctions",
+  "caption": "Test day. A crossroads. No signs. No lines. Your brain: We got here first. Who has priority? Watch to the end for the answer.",
+  "lines": [
+   "Test day. A crossroads. No signs. No lines. Your brain: We got here first!",
+   "Who has priority?",
+   "Nobody!",
+   "Nobody.",
+   "So slow down and be ready to give way.",
+   "Make eye contact. Take your time.",
+   "Never assume they will stop."
+  ],
+  "options": [
+   "You do",
+   "They do",
+   "Nobody"
+  ],
+  "answer": 2,
+  "rule": "Nobody has priority",
+  "rule_src": "Highway Code · Junctions",
+  "duration": 30
+ },
+ {
+  "slug": "test-day-rain",
+  "kind": "quiz",
+  "title": "Test day. It is pouring. You're close to the car in front. Your brain: It's fine.",
+  "tag": "Following",
+  "caption": "Test day. It is pouring. You're close to the car in front. Your brain: It's fine. How big a gap now? Watch to the end for the answer.",
+  "lines": [
+   "Test day. It is pouring. You're close to the car in front. Your brain: It's fine!",
+   "How big a gap now?",
+   "Four seconds!",
+   "Double it in the wet. Four seconds.",
+   "Tyres have less grip on wet roads.",
+   "So stopping takes twice as far.",
+   "On ice? Up to ten times."
+  ],
+  "options": [
+   "Two seconds",
+   "Four seconds",
+   "One second"
+  ],
+  "answer": 1,
+  "rule": "Double the gap in rain",
+  "rule_src": "Highway Code · Rule 126",
+  "duration": 30
+ },
+ {
+  "slug": "test-day-roundabout",
+  "kind": "quiz",
+  "title": "Test day. A roundabout. Straight ahead. The second exit. Your brain: Signal everything.",
+  "tag": "Roundabouts",
+  "caption": "Test day. A roundabout. Straight ahead. The second exit. Your brain: Signal everything. Which signal on approach? Watch to the end for the answer.",
+  "lines": [
+   "Test day. A roundabout. Straight ahead. The second exit. Your brain: Signal everything!",
+   "Which signal on approach?",
+   "None!",
+   "No signal on approach.",
+   "Signal left just after the exit before yours.",
+   "That tells everyone you are leaving.",
+   "A late signal is a common fault."
+  ],
+  "options": [
+   "Left",
+   "Right",
+   "None"
+  ],
+  "answer": 2,
+  "rule": "Signal after exit one",
+  "rule_src": "Highway Code · Rule 186",
+  "duration": 30
+ },
+ {
+  "slug": "test-day-school-run",
+  "kind": "quiz",
+  "title": "Test day. A 30 limit. School has just finished. Your brain: 30 means 30.",
+  "tag": "Speed limits",
+  "caption": "Test day. A 30 limit. School has just finished. Your brain: 30 means 30. What speed? Watch to the end for the answer.",
+  "lines": [
+   "Test day. A 30 limit. School has just finished. Your brain: 30 means 30!",
+   "What speed?",
+   "Slower than 30!",
+   "The limit is the maximum.",
+   "It does not mean it is safe to drive at it.",
+   "Here, 20 or less is right.",
+   "Read the road, not just the sign."
+  ],
+  "options": [
+   "30, it is the limit",
+   "Slower than 30",
+   "35 to look confident"
+  ],
+  "answer": 1,
+  "rule": "A limit is not a target",
+  "rule_src": "Highway Code · Rule 125",
+  "duration": 30
+ },
+ {
+  "slug": "test-day-sirens",
+  "kind": "quiz",
+  "title": "Test day. A red light. Sirens behind you. Your brain: Be a hero.",
+  "tag": "Emergency vehicles",
+  "caption": "Test day. A red light. Sirens behind you. Your brain: Be a hero. What do you do? Watch to the end for the answer.",
+  "lines": [
+   "Test day. A red light. Sirens behind you. Your brain: Be a hero!",
+   "What do you do?",
+   "Stay put!",
+   "Stay where you are.",
+   "Crossing a red line is still an offence.",
+   "When it turns green, move off and pull in.",
+   "Then let it pass."
+  ],
+  "options": [
+   "Drive through the red",
+   "Stay put",
+   "Mount the kerb"
+  ],
+  "answer": 1,
+  "rule": "Do not break the law",
+  "rule_src": "Highway Code · Rule 219",
+  "duration": 30
+ },
+ {
+  "slug": "test-day-stop-sign",
+  "kind": "quiz",
+  "title": "Test day. A stop sign. The road is totally empty. Your brain: Just roll it.",
+  "tag": "Junctions",
+  "caption": "Test day. A stop sign. The road is totally empty. Your brain: Just roll it. Do you still have to stop? Watch to the end for the answer.",
+  "lines": [
+   "Test day. A stop sign. The road is totally empty. Your brain: Just roll it!",
+   "Do you still have to stop?",
+   "Yes, fully!",
+   "Yes. Every time.",
+   "Wheels stopped, behind the line.",
+   "Rolling through is an offence.",
+   "And an instant test fail."
+  ],
+  "options": [
+   "No, just slow down",
+   "Yes, fully",
+   "Ask the examiner"
+  ],
+  "answer": 1,
+  "rule": "Stop means stop",
+  "rule_src": "Highway Code · Rule 171",
+  "duration": 30
+ },
+ {
+  "slug": "test-day-van-in-the-way",
+  "kind": "quiz",
+  "title": "Test day. A give way line. A parked van blocks your view. Your brain: Go and hope.",
+  "tag": "Junctions",
+  "caption": "Test day. A give way line. A parked van blocks your view. Your brain: Go and hope. What do you do? Watch to the end for the answer.",
+  "lines": [
+   "Test day. A give way line. A parked van blocks your view. Your brain: Go and hope!",
+   "What do you do?",
+   "Creep and peep!",
+   "Creep and peep.",
+   "Edge forward slowly until you can see.",
+   "Be ready to stop.",
+   "Go only when you know it is clear."
+  ],
+  "options": [
+   "Go and hope",
+   "Creep and peep",
+   "Close your eyes"
+  ],
+  "answer": 1,
+  "rule": "Creep and peep",
+  "rule_src": "Highway Code · Junctions",
+  "duration": 30
+ },
+ {
+  "slug": "the-big-red-x",
+  "kind": "quiz",
+  "title": "You're on the motorway. A big red X above your lane. But the lane looks empty.",
+  "tag": "Motorways",
+  "caption": "You're on the motorway. A big red X above your lane. But the lane looks empty. Can you stay in it? Watch to the end for the answer.",
+  "lines": [
+   "You're on the motorway. A big red X above your lane. But the lane looks empty!",
+   "Can you stay in it?",
+   "No, move out!",
+   "No. The lane is closed.",
+   "Move out safely and in good time.",
+   "There could be a breakdown ahead.",
+   "Empty does not mean open."
+  ],
+  "options": [
+   "Yes, until I see why",
+   "No, move out",
+   "Yes, if slow"
+  ],
+  "answer": 1,
+  "rule": "Red x: lane closed",
+  "rule_src": "Highway Code · Rule 258",
+  "duration": 30
+ },
+ {
+  "slug": "the-bin-lorry",
+  "kind": "quiz",
+  "title": "It's bin day. Parked cars all down your side. And a car coming towards you.",
+  "tag": "Priority",
+  "caption": "It's bin day. Parked cars all down your side. And a car coming towards you. Who goes first? Watch to the end for the answer.",
+  "lines": [
+   "It's bin day. Parked cars all down your side. And a car coming towards you!",
+   "Who goes first?",
+   "They do!",
+   "The obstruction is on your side.",
+   "So you give way.",
+   "Hold back early, so you can see past.",
+   "Thirty seconds late beats a scrape."
+  ],
+  "options": [
+   "You do",
+   "They do",
+   "Whoever is faster"
+  ],
+  "answer": 1,
+  "rule": "Give way to oncoming",
+  "rule_src": "Highway Code · Rule 163",
+  "duration": 30
+ },
+ {
+  "slug": "the-delivery-rider",
+  "kind": "quiz",
+  "title": "You're turning left. A delivery rider is coming up inside you. Somebody's tea is in that bag.",
+  "tag": "Junctions",
+  "caption": "You're turning left. A delivery rider is coming up inside you. Somebody's tea is in that bag. What do you do? Watch to the end for the answer.",
+  "lines": [
+   "You're turning left. A delivery rider is coming up inside you. Somebody's tea is in that bag!",
+   "What do you do?",
+   "Let them go first!",
+   "Do not cut across.",
+   "Hold back and let them go ahead.",
+   "Check your left mirror and blind spot.",
+   "Let the tea arrive hot."
+  ],
+  "options": [
+   "Turn in front",
+   "Let them go first",
+   "Beep and turn"
+  ],
+  "answer": 1,
+  "rule": "Do not cut across",
+  "rule_src": "Highway Code · Rule H3",
+  "duration": 30
+ },
+ {
+  "slug": "the-ice-cream-van",
+  "kind": "quiz",
+  "title": "Summer. Half past three. Parked cars. An ice cream jingle. A ball rolls out.",
+  "tag": "Hazards",
+  "caption": "Summer. Half past three. Parked cars. An ice cream jingle. A ball rolls out. What is coming next? Watch to the end for the answer.",
+  "lines": [
+   "Summer. Half past three. Parked cars. An ice cream jingle. A ball rolls out!",
+   "What is coming next?",
+   "A child!",
+   "Where there is a ball, expect a child.",
+   "Slow right down past parked cars.",
+   "Be ready to stop.",
+   "Kids see ice cream. Not cars."
+  ],
+  "options": [
+   "Nothing",
+   "A child",
+   "A dog"
+  ],
+  "answer": 1,
+  "rule": "Expect the child",
+  "rule_src": "Highway Code · Rule 206",
+  "duration": 30
+ },
+ {
+  "slug": "the-lorry-cant-see-you",
+  "kind": "quiz",
+  "title": "A lorry the size of a house. You're sat right beside it. The driver has no idea.",
+  "tag": "Motorways",
+  "caption": "A lorry the size of a house. You're sat right beside it. The driver has no idea. What do you do? Watch to the end for the answer.",
+  "lines": [
+   "A lorry the size of a house. You're sat right beside it. The driver has no idea!",
+   "What do you do?",
+   "Pass, or drop back!",
+   "Do not sit alongside.",
+   "Pass briskly, or drop back.",
+   "Can't see their mirrors? They can't see you.",
+   "Out of sight is out of mind."
+  ],
+  "options": [
+   "Stay there",
+   "Pass, or drop back",
+   "Wave at the driver"
+  ],
+  "answer": 1,
+  "rule": "Do not linger",
+  "rule_src": "Highway Code · Overtaking",
+  "duration": 30
+ },
+ {
+  "slug": "the-middle-lane-uncle",
+  "kind": "quiz",
+  "title": "Your uncle loves the middle lane. It's the safest, he says. The left lane is empty.",
+  "tag": "Motorways",
+  "caption": "Your uncle loves the middle lane. It's the safest, he says. The left lane is empty. Which lane should you be in? Watch to the end for the answer.",
+  "lines": [
+   "Your uncle loves the middle lane. It's the safest, he says. The left lane is empty!",
+   "Which lane should you be in?",
+   "The left lane!",
+   "The left lane.",
+   "The other lanes are for overtaking.",
+   "Finished overtaking? Move back.",
+   "Sorry, uncle. Move over."
+  ],
+  "options": [
+   "The middle lane",
+   "The left lane",
+   "The right lane"
+  ],
+  "answer": 1,
+  "rule": "Keep left",
+  "rule_src": "Highway Code · Rule 264",
+  "duration": 30
+ },
+ {
+  "slug": "the-new-estate",
+  "kind": "quiz",
+  "title": "A brand new housing estate. Not a single sign. Your mate says: no sign, no limit.",
+  "tag": "Speed limits",
+  "caption": "A brand new housing estate. Not a single sign. Your mate says: no sign, no limit. What's the limit? Watch to the end for the answer.",
+  "lines": [
+   "A brand new housing estate. Not a single sign. Your mate says: no sign, no limit!",
+   "What's the limit?",
+   "30 mph!",
+   "Street lights mean a 30 limit.",
+   "Unless a sign says something else.",
+   "In Wales it is usually 20.",
+   "Your mate is wrong again."
+  ],
+  "options": [
+   "30 mph",
+   "40 mph",
+   "60 mph"
+  ],
+  "answer": 0,
+  "rule": "Street lights mean 30",
+  "rule_src": "Highway Code · Rule 124",
+  "duration": 30
+ },
+ {
+  "slug": "the-queue-jumper",
+  "kind": "quiz",
+  "title": "Roadworks. One lane closed ahead. Everyone is queuing in one lane. Are you pushing in if you use the other?",
+  "tag": "Lane discipline",
+  "caption": "Roadworks. One lane closed ahead. Everyone is queuing in one lane. Are you pushing in if you use the other? When do you merge? Watch to the end for the answer.",
+  "lines": [
+   "Roadworks. One lane closed ahead. Everyone is queuing in one lane. Are you pushing in if you use the other?",
+   "When do you merge?",
+   "In turn, at the end!",
+   "Merge in turn.",
+   "In slow traffic, use both lanes.",
+   "One from each lane, like a zip.",
+   "Zip it. Everybody wins."
+  ],
+  "options": [
+   "As early as I can",
+   "In turn, at the end",
+   "Force my way in"
+  ],
+  "answer": 1,
+  "rule": "Merge in turn",
+  "rule_src": "Highway Code · Rule 134",
+  "duration": 30
+ },
+ {
+  "slug": "the-school-run-mum",
+  "kind": "quiz",
+  "title": "It's 8:50. School run. The parked cars are on their side. But they are not slowing down.",
+  "tag": "Priority",
+  "caption": "It's 8:50. School run. The parked cars are on their side. But they are not slowing down. What do you do? Watch to the end for the answer.",
+  "lines": [
+   "It's 8:50. School run. The parked cars are on their side. But they are not slowing down!",
+   "What do you do?",
+   "Slow, let them through!",
+   "Priority is given, not taken.",
+   "Slow down and let them through.",
+   "Being right will not stop a crash.",
+   "Let them be in a hurry."
+  ],
+  "options": [
+   "Hold your line",
+   "Flash and beep",
+   "Slow, let them through"
+  ],
+  "answer": 2,
+  "rule": "Never assume priority",
+  "rule_src": "Highway Code · Rule 163",
+  "duration": 30
+ },
+ {
+  "slug": "the-slow-walker",
+  "kind": "quiz",
+  "title": "The light goes flashing amber. One man is still crossing. Slowly. The car behind beeps.",
+  "tag": "Crossings",
+  "caption": "The light goes flashing amber. One man is still crossing. Slowly. The car behind beeps. Can you go? Watch to the end for the answer.",
+  "lines": [
+   "The light goes flashing amber. One man is still crossing. Slowly. The car behind beeps!",
+   "Can you go?",
+   "Only when it is clear!",
+   "Flashing amber means give way.",
+   "Someone is still crossing. So you wait.",
+   "Once it is clear, you may go.",
+   "He will get there. So will you."
+  ],
+  "options": [
+   "Yes, go now",
+   "Only when it is clear",
+   "Wait for green"
+  ],
+  "answer": 1,
+  "rule": "Flashing amber: give way",
+  "rule_src": "Highway Code · Rule 196",
+  "duration": 30
+ },
+ {
+  "slug": "the-warning-light",
+  "kind": "quiz",
+  "title": "A warning light comes on. Then the car starts to shudder. You're on the motorway.",
+  "tag": "Motorways",
+  "caption": "A warning light comes on. Then the car starts to shudder. You're on the motorway. Where do you go? Watch to the end for the answer.",
+  "lines": [
+   "A warning light comes on. Then the car starts to shudder. You're on the motorway!",
+   "Where do you go?",
+   "Left, and off the road!",
+   "Go left. Hard shoulder or emergency area.",
+   "Hazard lights on.",
+   "Get out by the left hand doors.",
+   "Stay calm. Left and out."
+  ],
+  "options": [
+   "Stop in your lane",
+   "Left, and off the road",
+   "The right lane"
+  ],
+  "answer": 1,
+  "rule": "Go left. get out.",
+  "rule_src": "Highway Code · Breakdowns",
+  "duration": 30
+ },
+ {
+  "slug": "the-white-van",
+  "kind": "quiz",
+  "title": "A white van. In your mirror. Reading your number plate. You're already doing the limit.",
+  "tag": "Following",
+  "caption": "A white van. In your mirror. Reading your number plate. You're already doing the limit. What do you do? Watch to the end for the answer.",
+  "lines": [
+   "A white van. In your mirror. Reading your number plate. You're already doing the limit!",
+   "What do you do?",
+   "Ease off gently!",
+   "Ease off and open the gap in front of you.",
+   "That gives you both room to stop.",
+   "Never brake test. Never speed up.",
+   "Their hurry is not your problem."
+  ],
+  "options": [
+   "Speed up",
+   "Tap the brakes",
+   "Ease off gently"
+  ],
+  "answer": 2,
+  "rule": "Make space ahead",
+  "rule_src": "Highway Code · Stopping distances",
+  "duration": 30
+ },
+ {
+  "slug": "the-zebra-stand-off",
+  "kind": "quiz",
+  "title": "Someone waits at a zebra. You wave. They wave. Nobody moves.",
+  "tag": "Crossings",
+  "caption": "Someone waits at a zebra. You wave. They wave. Nobody moves. Should you wave them over? Watch to the end for the answer.",
+  "lines": [
+   "Someone waits at a zebra. You wave. They wave. Nobody moves!",
+   "Should you wave them over?",
+   "No, just stop!",
+   "Give way to anyone waiting to cross.",
+   "Stop at the give way line.",
+   "Don't wave them across. Others may not stop.",
+   "Just wait. They will work it out."
+  ],
+  "options": [
+   "Yes, be polite",
+   "No, just stop",
+   "Flash your lights"
+  ],
+  "answer": 1,
+  "rule": "Stop. do not wave.",
+  "rule_src": "Highway Code · Rule 195",
+  "duration": 30
+ },
+ {
+  "slug": "traffic-lights-out",
+  "kind": "quiz",
+  "title": "A busy junction. The traffic lights are all dark. A power cut.",
+  "tag": "Traffic lights",
+  "caption": "A busy junction. The traffic lights are all dark. A power cut. Who has priority? Watch to the end for the answer.",
+  "lines": [
+   "A busy junction. The traffic lights are all dark. A power cut!",
+   "Who has priority?",
+   "Nobody!",
+   "Nobody.",
+   "Treat it as an unmarked junction.",
+   "Go forward with great care.",
+   "Be ready to stop."
+  ],
+  "options": [
+   "The main road",
+   "Nobody",
+   "Whoever is first"
+  ],
+  "answer": 1,
+  "rule": "Lights out: take care",
+  "rule_src": "Highway Code · Rule 176",
+  "duration": 30
+ },
+ {
+  "slug": "two-second-rule",
+  "kind": "quiz",
+  "title": "You're following a car. And you're close. If they brake, you're in the boot.",
+  "tag": "Following",
+  "caption": "You're following a car. And you're close. If they brake, you're in the boot. How big a gap? Watch to the end for the answer.",
+  "lines": [
+   "You're following a car. And you're close. If they brake, you're in the boot!",
+   "How big a gap?",
+   "Two seconds!",
+   "At least two seconds on a dry road.",
+   "Pick a fixed point. A sign or a lamp post.",
+   "Only a fool breaks the two second rule.",
+   "Said it before the point? Drop back."
+  ],
+  "options": [
+   "One car length",
+   "Two seconds",
+   "Half a second"
+  ],
+  "answer": 1,
+  "rule": "The two second rule",
+  "rule_src": "Highway Code · Rule 126",
+  "duration": 30
+ },
+ {
+  "slug": "undertaking",
+  "kind": "quiz",
+  "title": "A car is hogging the middle lane. You're in the left lane, catching up. The left is wide open.",
+  "tag": "Motorways",
+  "caption": "A car is hogging the middle lane. You're in the left lane, catching up. The left is wide open. Can you pass on the left? Watch to the end for the answer.",
+  "lines": [
+   "A car is hogging the middle lane. You're in the left lane, catching up. The left is wide open!",
+   "Can you pass on the left?",
+   "No!",
+   "No.",
+   "Do not overtake on the left.",
+   "Move out and pass on the right.",
+   "Then come back to the left."
+  ],
+  "options": [
+   "Yes, it is clear",
+   "No",
+   "Yes, if quick"
+  ],
+  "answer": 1,
+  "rule": "Overtake on the right",
+  "rule_src": "Highway Code · Rule 268",
+  "duration": 30
+ },
+ {
+  "slug": "unmarked-crossroads",
+  "kind": "quiz",
+  "title": "A crossroads. No signs. No lines. Another car arrives when you do.",
+  "tag": "Junctions",
+  "caption": "A crossroads. No signs. No lines. Another car arrives when you do. Who has priority? Watch to the end for the answer.",
+  "lines": [
+   "A crossroads. No signs. No lines. Another car arrives when you do!",
+   "Who has priority?",
+   "Nobody!",
+   "Nobody.",
+   "So slow down and be ready to give way.",
+   "Make eye contact. Take your time.",
+   "Never assume they will stop."
+  ],
+  "options": [
+   "You do",
+   "They do",
+   "Nobody"
+  ],
+  "answer": 2,
+  "rule": "Nobody has priority",
+  "rule_src": "Highway Code · Junctions",
+  "duration": 30
+ },
+ {
+  "slug": "variable-speed-limit",
+  "kind": "quiz",
+  "title": "You're doing 70. The gantry shows 50 in a red ring. The road looks clear.",
+  "tag": "Motorways",
+  "caption": "You're doing 70. The gantry shows 50 in a red ring. The road looks clear. Is 50 just advice? Watch to the end for the answer.",
+  "lines": [
+   "You're doing 70. The gantry shows 50 in a red ring. The road looks clear!",
+   "Is 50 just advice?",
+   "No, it is the law!",
+   "A red ring makes it the law.",
+   "Slow down smoothly.",
+   "It is there for something ahead.",
+   "And the cameras are on."
+  ],
+  "options": [
+   "Yes, advice",
+   "No, it is the law",
+   "Only when busy"
+  ],
+  "answer": 1,
+  "rule": "Red ring: it is the law",
+  "rule_src": "Highway Code · Motorway signals",
+  "duration": 30
+ },
+ {
+  "slug": "your-mate-the-expert",
+  "kind": "quiz",
+  "title": "Your mate's riding shotgun. Just undertake him, he says. Your mate failed three tests.",
+  "tag": "Motorways",
+  "caption": "Your mate's riding shotgun. Just undertake him, he says. Your mate failed three tests. Can you pass on the left? Watch to the end for the answer.",
+  "lines": [
+   "Your mate's riding shotgun. Just undertake him, he says. Your mate failed three tests!",
+   "Can you pass on the left?",
+   "No!",
+   "Do not overtake on the left.",
+   "Move out and pass on the right.",
+   "Then move back in.",
+   "And ignore your mate."
+  ],
+  "options": [
+   "Yes, it is clear",
+   "No",
+   "Yes, if quick"
+  ],
+  "answer": 1,
+  "rule": "Overtake on the right",
+  "rule_src": "Highway Code · Motorways",
+  "duration": 30
+ },
+ {
+  "slug": "zebra-waiting",
+  "kind": "quiz",
+  "title": "A zebra crossing ahead. Someone is waiting on the pavement. They have not stepped out yet.",
+  "tag": "Crossings",
+  "caption": "A zebra crossing ahead. Someone is waiting on the pavement. They have not stepped out yet. Do you stop? Watch to the end for the answer.",
+  "lines": [
+   "A zebra crossing ahead. Someone is waiting on the pavement. They have not stepped out yet!",
+   "Do you stop?",
+   "Yes, give way!",
+   "Yes. Give way to anyone waiting to cross.",
+   "Stop at the give way line.",
+   "Don't wave them across.",
+   "Move off when the crossing is clear."
+  ],
+  "options": [
+   "No, keep going",
+   "Yes, give way",
+   "Only if they wave"
+  ],
+  "answer": 1,
+  "rule": "Give way at zebras",
+  "rule_src": "Highway Code · Rule 195",
+  "duration": 30
+ },
+ {
+  "slug": "amber-rush",
+  "kind": "story",
+  "title": "It wasn't even red. So why did the examiner pick up the pen?",
+  "tag": "Driving test faults",
+  "caption": "Amber doesn't mean hurry. It means stop, unless you've already crossed the line or you're too close to stop safely.",
+  "lines": [
+   "You're on your driving test.",
+   "Green light ahead. Nice and steady.",
+   "Then it changes. Amber.",
+   "You're so close. So you put your foot down.",
+   "Made it. Just in time, right?",
+   "Your examiner just picked up the pen.",
+   "Wait. It wasn't even red.",
+   "Let's rewind.",
+   "Here's where the light changed.",
+   "Look how much road you had.",
+   "Amber doesn't mean hurry. It means stop.",
+   "Unless you've crossed the line. Or you're too close to stop safely.",
+   "You sped up instead.",
+   "And that can fail your test.",
+   "So on the approach, ask yourself: if it changes now, can I stop?",
+   "Amber. Mirror. Brake smoothly.",
+   "Stop at the line. And wait for green.",
+   "Now go.",
+   "Follow DriveSQ for more driving test tips.",
+   "Now. Let's try those lights again."
+  ],
+  "options": null,
+  "answer": null,
+  "rule": "",
+  "rule_src": "",
+  "duration": 43
+ },
+ {
+  "slug": "blind-spot",
+  "kind": "story",
+  "title": "Mirror. Signal. Go. So why did the examiner pick up the pen?",
+  "tag": "Driving test faults",
+  "caption": "You checked your mirrors and signalled. But your mirrors can't see everything. One look over your right shoulder before you move off.",
+  "lines": [
+   "You're on your driving test.",
+   "You've pulled up on the left.",
+   "The examiner says: move off when you're ready.",
+   "Mirror. Signal. Go.",
+   "Nice and smooth. Nailed it, right?",
+   "Your examiner just picked up the pen.",
+   "Wait. What did you miss?",
+   "Let's rewind.",
+   "Centre mirror? Clear.",
+   "Door mirror? Looks clear.",
+   "But look here.",
+   "A cyclist. Right beside you. And your mirrors can't see them.",
+   "That's your blind spot.",
+   "Pull out now, and the cyclist has to swerve.",
+   "And that can fail your test.",
+   "So before you move:",
+   "Mirrors. Then one look over your right shoulder.",
+   "Let the cyclist pass.",
+   "Now go.",
+   "Follow DriveSQ for more driving test tips.",
+   "Now. Let's try moving off again."
+  ],
+  "options": null,
+  "answer": null,
+  "rule": "",
+  "rule_src": "",
+  "duration": 42
+ },
+ {
+  "slug": "close-pass",
+  "kind": "story",
+  "title": "You didn't touch the cyclist. So why did you fail?",
+  "tag": "Driving test faults",
+  "caption": "A car was coming, so you stayed in your lane and squeezed past the cyclist. Leave at least 1.5 metres. No room? Hold back until there is.",
+  "lines": [
+   "You're on your driving test.",
+   "Cyclist ahead. And a car coming the other way.",
+   "No room to move out. So you squeeze by.",
+   "Didn't touch them. Fine, right?",
+   "Your examiner just picked up the pen.",
+   "Wait. You never touched them.",
+   "Let's rewind.",
+   "Look how close that was.",
+   "About half a metre. At nearly thirty.",
+   "The Highway Code says at least one and a half.",
+   "One wobble. One pothole. And there's nowhere for them to go.",
+   "On your test, that's a serious fault.",
+   "No room? Then don't go.",
+   "Hold back. Let the car through.",
+   "Now pass. Wide. Like you'd pass a car.",
+   "Follow DriveSQ for more driving test tips.",
+   "Now. Let's try that road again."
+  ],
+  "options": null,
+  "answer": null,
+  "rule": "",
+  "rule_src": "",
+  "duration": 39
+ },
+ {
+  "slug": "cut-in-too-soon",
+  "kind": "story",
+  "title": "You overtook the van safely. So why did you fail?",
+  "tag": "Driving test faults",
+  "caption": "You got past the van and moved straight back in, right in front of it. Wait until you can see the whole vehicle in your centre mirror, then move back.",
+  "lines": [
+   "You're on your driving test.",
+   "Dual carriageway. You're overtaking a van.",
+   "You're past. So you move back in.",
+   "Overtake done. Smooth, right?",
+   "Your examiner just picked up the pen.",
+   "Wait. You were past it.",
+   "Let's rewind.",
+   "Look at the gap you left.",
+   "About one car length. At fifty miles an hour.",
+   "The van driver had to brake. Just to get their gap back.",
+   "Cutting in. On your test, that's a serious fault.",
+   "So keep going. Check your centre mirror.",
+   "Can you see the whole van in it?",
+   "Now signal. And ease back in.",
+   "Follow DriveSQ for more driving test tips.",
+   "Now. Let's try that overtake again."
+  ],
+  "options": null,
+  "answer": null,
+  "rule": "",
+  "rule_src": "",
+  "duration": 37
+ },
+ {
+  "slug": "lane-change-blind-spot",
+  "kind": "story",
+  "title": "You checked your mirror and signalled. So why did you fail?",
+  "tag": "Driving test faults",
+  "caption": "Catching up a van, you checked the mirror, signalled and moved out. But a car was sitting in your blind spot. Mirrors, then a quick look, then move.",
+  "lines": [
+   "You're on your driving test.",
+   "Dual carriageway. A van ahead. Slower than you.",
+   "Mirror. Signal. Move out.",
+   "Clean lane change. Right?",
+   "Your examiner just picked up the pen.",
+   "Wait. You checked your mirror.",
+   "Let's rewind.",
+   "Here's what your mirror showed. Nothing.",
+   "Here's what was actually there.",
+   "A car. Right in your blind spot.",
+   "You moved out. They had to brake.",
+   "At this speed? That's a serious fault.",
+   "So: mirrors. Then a quick look to the side.",
+   "Someone there? Hold your lane. Let them pass.",
+   "Now signal. And move.",
+   "Follow DriveSQ for more driving test tips.",
+   "Now. Let's try that lane change again."
+  ],
+  "options": null,
+  "answer": null,
+  "rule": "",
+  "rule_src": "",
+  "duration": 37
+ },
+ {
+  "slug": "left-hook-cyclist",
+  "kind": "story",
+  "title": "Mirror, signal, turn. So why did you fail?",
+  "tag": "Driving test faults",
+  "caption": "You passed a cyclist, then turned left across them. If there isn't room to get past well before the turn, hold back and let them go first.",
+  "lines": [
+   "You're on your driving test.",
+   "Next left, please.",
+   "There's a cyclist. You get past just in time.",
+   "Mirror. Signal. Turn. Tidy, right?",
+   "Your examiner just picked up the pen.",
+   "Wait. You did everything in order.",
+   "Let's rewind.",
+   "Where's the cyclist now?",
+   "Right there. On your left. Going straight on.",
+   "And you're about to turn across them.",
+   "They had to brake. Hard.",
+   "The Highway Code says: don't cut across cyclists going ahead.",
+   "On your test, that's a serious fault.",
+   "Turn coming up? Don't race the cyclist.",
+   "Hold back. Check your left mirror.",
+   "Let them go. Then turn.",
+   "Follow DriveSQ for more driving test tips.",
+   "Now. Let's try that left turn again."
+  ],
+  "options": null,
+  "answer": null,
+  "rule": "",
+  "rule_src": "",
+  "duration": 40
+ },
+ {
+  "slug": "parked-cars-priority",
+  "kind": "story",
+  "title": "You squeezed past the parked cars. So why did you fail?",
+  "tag": "Driving test faults",
+  "caption": "Parked cars on your side of the road and a van coming the other way. Who goes first? If the obstruction is on your side, you give way.",
+  "lines": [
+   "You're on your driving test.",
+   "Parked cars on your side.",
+   "A van coming the other way.",
+   "You're closer. So you go for it.",
+   "Squeezed through. No harm done, right?",
+   "Your examiner just picked up the pen.",
+   "Wait. What was wrong with that?",
+   "Let's rewind.",
+   "Whose side are the parked cars on?",
+   "Yours. So the van has priority.",
+   "You pulled out anyway. And the van had to brake.",
+   "Make someone slow down or stop for you, and that's a serious fault.",
+   "So hold back. And leave room to see past.",
+   "Let the van through.",
+   "Road clear? Now go.",
+   "Follow DriveSQ for more driving test tips.",
+   "Now. Let's try that road again."
+  ],
+  "options": null,
+  "answer": null,
+  "rule": "",
+  "rule_src": "",
+  "duration": 37
+ },
+ {
+  "slug": "pedestrian-side-road",
+  "kind": "story",
+  "title": "They weren't even in the road. So why did the examiner mark it?",
+  "tag": "Driving test faults",
+  "caption": "Turning into a side road? Since 2022 the Highway Code says give way to people waiting to cross it, not only people already crossing.",
+  "lines": [
+   "You're on your driving test.",
+   "Next left, please.",
+   "Mirror. Signal. Slow down.",
+   "Someone's at the corner. But they haven't stepped out.",
+   "So you turn in. Easy, right?",
+   "Your examiner just picked up the pen.",
+   "Wait. They weren't even in the road.",
+   "Let's rewind.",
+   "See them? Waiting to cross.",
+   "Since twenty twenty-two, the Highway Code is clear.",
+   "Turning into a road? Give way to people waiting to cross it.",
+   "You drove straight across their path.",
+   "On your test, that can be a serious fault.",
+   "So slow down early. And look into the road.",
+   "Someone waiting? Let them cross.",
+   "Then turn.",
+   "Follow DriveSQ for more driving test tips.",
+   "Now. Let's try that left turn again."
+  ],
+  "options": null,
+  "answer": null,
+  "rule": "",
+  "rule_src": "",
+  "duration": 40
+ },
+ {
+  "slug": "pull-out-gap",
+  "kind": "story",
+  "title": "It looked far away. So why did you fail?",
+  "tag": "Driving test faults",
+  "caption": "You looked right and the car seemed miles off. But it was fast. Judge the speed, not only the distance. If they'd have to slow down, wait.",
+  "lines": [
+   "You're on your driving test.",
+   "End of the road. Turn left.",
+   "You stop. You look right.",
+   "One car. Miles away. So you go.",
+   "Loads of time. Right?",
+   "Your examiner just picked up the pen.",
+   "Wait. It was miles away.",
+   "Let's rewind.",
+   "Here's what you saw. A car. Far away.",
+   "Here's what you missed. How fast it was closing.",
+   "You pulled out. And they had to brake.",
+   "Make someone slow down for you, and that's a serious fault.",
+   "So judge the speed. Not only the distance.",
+   "Would they have to slow down? Then wait.",
+   "Clear both ways. Now go.",
+   "Follow DriveSQ for more driving test tips.",
+   "Now. Let's try that junction again."
+  ],
+  "options": null,
+  "answer": null,
+  "rule": "",
+  "rule_src": "",
+  "duration": 38
+ },
+ {
+  "slug": "right-lane-hog",
+  "kind": "story",
+  "title": "You weren't speeding. So why did the examiner pick up the pen?",
+  "tag": "Driving test faults",
+  "caption": "On a dual carriageway the right-hand lane is for overtaking. Finished overtaking? Mirrors, signal, back to the left.",
+  "lines": [
+   "You're on your driving test.",
+   "Dual carriageway. Up to speed.",
+   "You settle into the right-hand lane.",
+   "Steady speed. Clear road. Easy, right?",
+   "Your examiner just picked up the pen.",
+   "Wait. You're not even speeding.",
+   "Let's rewind.",
+   "Look at the left lane.",
+   "Empty.",
+   "The right lane is for overtaking. And you're not overtaking anyone.",
+   "And look who's stuck behind you.",
+   "That's poor lane discipline. And it gets marked.",
+   "Finished overtaking?",
+   "Mirrors. Signal.",
+   "Back to the left. And let them through.",
+   "Follow DriveSQ for more driving test tips.",
+   "Now. Let's try that road again."
+  ],
+  "options": null,
+  "answer": null,
+  "rule": "",
+  "rule_src": "",
+  "duration": 36
+ },
+ {
+  "slug": "right-turn-gap",
+  "kind": "story",
+  "title": "There was a gap. So why did the examiner pick up the pen?",
+  "tag": "Driving test faults",
+  "caption": "Turning right, you cross the path of oncoming traffic, so they have priority. If they have to brake for you, it wasn't a gap.",
+  "lines": [
+   "You're on your driving test.",
+   "Next right, please.",
+   "Mirror. Signal. Position.",
+   "A car's coming. But there's a gap. So you go.",
+   "Quick and tidy. Good decision, right?",
+   "Your examiner just picked up the pen.",
+   "Wait. There was a gap.",
+   "Let's rewind.",
+   "See that car?",
+   "It's going straight on. You're crossing its path.",
+   "So it has priority. Not you.",
+   "You turned anyway. And it had to brake.",
+   "If they brake for you, it wasn't a gap. It's a serious fault.",
+   "So stop level with the centre line. Wheels straight.",
+   "Let them pass.",
+   "Properly clear? Now turn.",
+   "Follow DriveSQ for more driving test tips.",
+   "Now. Let's try that right turn again."
+  ],
+  "options": null,
+  "answer": null,
+  "rule": "",
+  "rule_src": "",
+  "duration": 39
+ },
+ {
+  "slug": "rolling-stop",
+  "kind": "story",
+  "title": "You slowed right down at the stop sign. So why did you fail?",
+  "tag": "Driving test faults",
+  "caption": "You slowed right down. Nothing was coming. So why did the examiner pick up the pen? At a stop sign the wheels have to stop. Every time.",
+  "lines": [
+   "You're on your driving test.",
+   "Quiet road. Junction ahead.",
+   "You slow right down.",
+   "Nothing's coming. So you roll out.",
+   "Smooth. Careful. Perfect, right?",
+   "Your examiner just picked up the pen.",
+   "Wait. What did you do wrong?",
+   "Let's rewind.",
+   "See that sign?",
+   "And that solid white line?",
+   "That doesn't mean slow down. It means stop.",
+   "You got down to three miles an hour. Nice and slow.",
+   "But your wheels never stopped.",
+   "That's a rolling stop. And yes, it can fail your test.",
+   "So stop. Fully. Behind the line.",
+   "Look right. Left. Right again.",
+   "See what that wall was hiding?",
+   "Now go.",
+   "Follow DriveSQ for more driving test tips.",
+   "Now. Let's try that junction again."
+  ],
+  "options": null,
+  "answer": null,
+  "rule": "",
+  "rule_src": "",
+  "duration": 41
+ },
+ {
+  "slug": "roundabout-empty-stop",
+  "kind": "story",
+  "title": "You stopped at the roundabout to be safe. So why the fault?",
+  "tag": "Driving test faults",
+  "caption": "The roundabout was empty, but you stopped anyway. A give way line is not a stop line. Look early, and if it's clear, keep moving.",
+  "lines": [
+   "You're on your driving test.",
+   "Roundabout ahead. Straight on.",
+   "Nothing's coming. But you stop anyway.",
+   "One more look. Just to be sure.",
+   "Careful beats quick. Right?",
+   "Your examiner just picked up the pen.",
+   "Wait. You're being marked for stopping?",
+   "Let's rewind.",
+   "Look at the roundabout. Empty.",
+   "Nothing from the right. Nothing at all.",
+   "Those are give way lines. Not a stop line.",
+   "And the driver behind? Didn't expect you to stop.",
+   "Examiners call it undue hesitation. And it gets marked.",
+   "So look right early. On the approach.",
+   "Slow enough to stop if you need to.",
+   "Clear? Keep it moving.",
+   "Follow DriveSQ for more driving test tips.",
+   "Now. Let's try that roundabout again."
+  ],
+  "options": null,
+  "answer": null,
+  "rule": "",
+  "rule_src": "",
+  "duration": 41
+ },
+ {
+  "slug": "roundabout-from-right",
+  "kind": "story",
+  "title": "You kept moving at the roundabout. So why did you fail?",
+  "tag": "Driving test faults",
+  "caption": "You kept it flowing and joined the roundabout. But a car was already coming round from your right, and it had to brake. Give way to the right.",
+  "lines": [
+   "You're on your driving test.",
+   "Roundabout ahead. Straight on.",
+   "You slow down. You glance right.",
+   "Looks alright. So you keep it moving.",
+   "No stopping. Nice and smooth, right?",
+   "Your examiner just picked up the pen.",
+   "Wait. You did look.",
+   "Let's rewind.",
+   "See that car? Already on the roundabout.",
+   "Coming from your right.",
+   "At a roundabout, they have priority.",
+   "You pulled out. And they had to brake.",
+   "On your test, that's a serious fault.",
+   "So look right early. Is anything coming round?",
+   "Yes? Then wait at the line.",
+   "Clear. Now go.",
+   "Follow DriveSQ for more driving test tips.",
+   "Now. Let's try that roundabout again."
+  ],
+  "options": null,
+  "answer": null,
+  "rule": "",
+  "rule_src": "",
+  "duration": 38
+ },
+ {
+  "slug": "too-close-behind",
+  "kind": "story",
+  "title": "You stopped in time. So why did the examiner pick up the pen?",
+  "tag": "Driving test faults",
+  "caption": "You didn't hit anything. But you were under a second behind the car in front. Leave at least two seconds, and double it in the wet.",
+  "lines": [
+   "You're on your driving test.",
+   "Steady traffic. You're keeping up.",
+   "Nice and close. Nobody can cut in.",
+   "Then the car in front brakes. Hard.",
+   "You stop. Just. No bump, no problem, right?",
+   "Your examiner just picked up the pen.",
+   "Wait. You didn't even touch it.",
+   "Let's rewind.",
+   "Look at the gap.",
+   "That's less than one second behind.",
+   "The Highway Code says two. At least.",
+   "So when they braked, you had nowhere to go.",
+   "Following too close. On your test, that can be a serious fault.",
+   "So drop back.",
+   "Pick a marker. When they pass it, count. One. Two.",
+   "Now when they brake... you've got time.",
+   "Follow DriveSQ for more driving test tips.",
+   "Now. Let's try that road again."
+  ],
+  "options": null,
+  "answer": null,
+  "rule": "",
+  "rule_src": "",
+  "duration": 41
+ },
+ {
+  "slug": "too-slow",
+  "kind": "story",
+  "title": "You drove slowly to be safe. So why did you fail?",
+  "tag": "Driving test faults",
+  "caption": "Thirty is a limit, not a target. But crawling along a clear road holds everyone up, and examiners mark it as not making progress.",
+  "lines": [
+   "You're on your driving test.",
+   "Clear road. Thirty limit.",
+   "You hold it at seventeen. Just to be safe.",
+   "Slow is safe. And safe is a pass, right?",
+   "Your examiner just picked up the pen.",
+   "Wait. Since when is careful a fault?",
+   "Let's rewind.",
+   "The limit here? Thirty.",
+   "The road? Dry. Clear. Wide open.",
+   "Your speed? Seventeen.",
+   "And look behind you.",
+   "That's called not making progress. And yes, it can fail your test.",
+   "Thirty is a limit. Not a target.",
+   "But when it's safe, drive at a speed that fits the road.",
+   "Mirrors. Smoothly up to speed. And keep your gap.",
+   "Follow DriveSQ for more driving test tips.",
+   "Now. Let's try that road again."
+  ],
+  "options": null,
+  "answer": null,
+  "rule": "",
+  "rule_src": "",
+  "duration": 40
+ },
+ {
+  "slug": "twenty-zone",
+  "kind": "story",
+  "title": "You kept up with the traffic. So why did you fail?",
+  "tag": "Driving test faults",
+  "caption": "The road felt like a thirty and the car behind was pushing. But the sign said twenty. The limit is the limit, whatever the car behind wants.",
+  "lines": [
+   "You're on your driving test.",
+   "Wide road. Feels like a thirty.",
+   "And the car behind is right on your bumper.",
+   "So you keep up. Going with the flow, right?",
+   "Your examiner just picked up the pen.",
+   "Wait. Everyone drives like this here.",
+   "Let's rewind.",
+   "See that sign?",
+   "Twenty. Not thirty. Not about twenty.",
+   "Your speed? Twenty-eight.",
+   "The car behind doesn't set the limit. The sign does.",
+   "Break the limit on your test, and that's a fail.",
+   "So spot the sign early.",
+   "Mirror. Ease off the gas.",
+   "And hold it at twenty. Whatever the car behind thinks.",
+   "Follow DriveSQ for more driving test tips.",
+   "Now. Let's try that road again."
+  ],
+  "options": null,
+  "answer": null,
+  "rule": "",
+  "rule_src": "",
+  "duration": 39
+ },
+ {
+  "slug": "zebra-kerb",
+  "kind": "story",
+  "title": "Nobody was on the crossing. So why did you fail?",
+  "tag": "Driving test faults",
+  "caption": "Someone standing at a zebra crossing is your cue to slow down and stop. Give way to people waiting to cross, not only people already on it.",
+  "lines": [
+   "You're on your driving test.",
+   "Zebra crossing ahead.",
+   "Someone's standing at the kerb.",
+   "They're not crossing. So you keep going.",
+   "Nobody stepped out. All good, right?",
+   "Your examiner just picked up the pen.",
+   "Wait. Nobody was on the crossing.",
+   "Let's rewind.",
+   "See them? Waiting at the kerb.",
+   "At a zebra crossing, that's your cue.",
+   "Give way to people waiting to cross. Not only people already on it.",
+   "You drove straight past.",
+   "On your test, that can be a serious fault.",
+   "So spot the crossing early. Mirror. Ease off.",
+   "Someone waiting? Stop at the line.",
+   "Let them cross. Then go.",
+   "Follow DriveSQ for more driving test tips.",
+   "Now. Let's try that crossing again."
+  ],
+  "options": null,
+  "answer": null,
+  "rule": "",
+  "rule_src": "",
+  "duration": 40
+ },
+ {
+  "slug": "zebra-too-soon",
+  "kind": "story",
+  "title": "You stopped at the zebra crossing. So why did you fail?",
+  "tag": "Driving test faults",
+  "caption": "You stopped and they walked past your car, so you moved off. But they were still on the crossing. Wait until they've finished crossing.",
+  "lines": [
+   "You're on your driving test.",
+   "Zebra crossing. Someone steps out.",
+   "You stop. Perfect.",
+   "They walk past your bonnet. So off you go.",
+   "You stopped. You waited. Job done, right?",
+   "Your examiner just picked up the pen.",
+   "Wait. You did stop.",
+   "Let's rewind.",
+   "Look where they are.",
+   "Still on the crossing.",
+   "And you're already moving.",
+   "What if they turn back? Or drop something?",
+   "Moving off too soon. On your test, that can be a serious fault.",
+   "So stop. Handbrake on if you'll be a while.",
+   "Wait until they've finished crossing.",
+   "Crossing clear? Now go.",
+   "Follow DriveSQ for more driving test tips.",
+   "Now. Let's try that crossing again."
+  ],
+  "options": null,
+  "answer": null,
+  "rule": "",
+  "rule_src": "",
+  "duration": 39
+ }
+]
