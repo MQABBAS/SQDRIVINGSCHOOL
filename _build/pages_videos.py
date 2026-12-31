@@ -8,6 +8,7 @@ from hub_shell import *
 import pages_road_data as RD
 
 VIDEOS = json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "data", "videos.json")))
+PLAN = [x for x in json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "data", "video_plan.json"))) if x["slug"] not in {v["slug"] for v in VIDEOS}]
 FILES = "https://vwvbfqrlumvoabzkjxoa.supabase.co/storage/v1/object/public/sq-videos/library/"
 SRC = [("GOV.UK — The Highway Code", "https://www.gov.uk/guidance/the-highway-code"),
        ("GOV.UK — Understanding your driving test result", "https://www.gov.uk/guidance/understanding-your-driving-test-result")]
@@ -15,8 +16,15 @@ SIDE = RD.SIDE
 name = lambda v: v["slug"].replace("-", " ").capitalize()
 
 
+_len = lambda v: f"{v['duration']} seconds" if v["duration"] < 100 else f"{v['duration'] // 60} min {v['duration'] % 60} s"
+
+
+def _file(v):
+    return FILES.replace("library/", "") + v["file"] if v.get("file") else f"{FILES}{v['slug']}.mp4"
+
+
 def _title(v):
-    if v["kind"] == "story":
+    if v["kind"] in ("story", "clip", "guide"):
         return v["title"]
     q = v["lines"][1] if len(v["lines"]) > 1 else ""
     return f"{name(v)}: {q[0].lower() + q[1:]}" if q else name(v)
@@ -26,8 +34,8 @@ def _player(v, root="../"):
     alt = f"Animated driving video: {v['caption'] or _title(v)}"
     return (f'<figure style="max-width:360px;margin:0 auto 1.4em"><video controls playsinline preload="none" poster="{root}assets/video/{v["slug"]}.jpg" width="540" height="960" '
             f'style="width:100%;height:auto;border-radius:18px;background:#000;display:block" aria-label="{alt.replace(chr(34), "")}">'
-            f'<source src="{FILES}{v["slug"]}.mp4" type="video/mp4">Your browser cannot play this video. The full transcript is below.</video>'
-            f'<figcaption style="font-size:.85em;color:var(--grey);text-align:center;margin-top:.5em">{v["duration"]} seconds · {v["tag"]} · made by DriveSQ</figcaption></figure>')
+            f'<source src="{_file(v)}" type="video/mp4">Your browser cannot play this video. The full transcript is below.</video>'
+            f'<figcaption style="font-size:.85em;color:var(--grey);text-align:center;margin-top:.5em">{_len(v)} · {v["tag"]} · made by DriveSQ</figcaption></figure>')
 
 
 def video_page(v, same):
@@ -45,6 +53,12 @@ def video_page(v, same):
         faqs = [(q if len(q) > 12 else f"{name(v)}: {q}", f"{ans}. {' '.join(explain)}" + (f" ({v['rule_src']}.)" if v["rule_src"] else ""))]
         desc = f"{v['duration']}-second video. {setup.rstrip('!')}. {q} Watch, then check the answer, the Highway Code rule and the full transcript."
         keys = [f"Question: {q}", f"Answer: {ans}."] + ([f"{v['rule']} ({v['rule_src']})."] if v["rule"] else [])
+    elif v["kind"] in ("clip", "guide"):
+        first = " ".join(v["lines"])[:230].rsplit(" ", 1)[0]
+        mid = (f'<h2>What this video covers</h2><p>{v["caption"]}</p>' if v.get("caption") else "")
+        faqs = []
+        desc = f"{v['duration'] // 60} minute video. {v['caption']}" if v["kind"] == "guide" else f"{v['duration']}-second video. {first}…"
+        keys = [v["caption"]] if v.get("caption") else [first + "…"]
     else:
         mid = f'<h2>What went wrong</h2><p>{v["caption"]}</p><p>The video shows one drive on a driving test twice: first as the learner saw it, then as the examiner marked it.</p>'
         faqs = [(v["title"], v["caption"])]
@@ -60,9 +74,9 @@ def video_page(v, same):
 {f'<h2>More {v["tag"].lower()} videos</h2><ul>{more}</ul>' if more else ''}
 <p class="mt-2"><a href="../videos.html">All driving videos →</a></p>"""
     vo = [{"@context": "https://schema.org", "@type": "VideoObject", "name": t, "description": desc, "thumbnailUrl": [f"{SITE}/assets/video/{v['slug']}.jpg"], "uploadDate": UPDATED_ISO + "T09:00:00+00:00",
-           "duration": f"PT{v['duration']}S", "contentUrl": f"{FILES}{v['slug']}.mp4", "transcript": " ".join(v["lines"]), "inLanguage": "en-GB",
+           "duration": f"PT{v['duration']}S", "contentUrl": _file(v), "transcript": " ".join(v["lines"]), "inLanguage": "en-GB",
            "publisher": {"@type": "Organization", "name": "SQ Driving School", "logo": {"@type": "ImageObject", "url": SITE + "/assets/img/icon-512.png"}}}]
-    stats = [(f"{v['duration']}s", "video length"), (v["tag"], "topic"), ("£35", "per hour")]
+    stats = [(f"{v['duration']}s" if v["duration"] < 100 else f"{v['duration'] // 60} min", "video length"), (v["tag"], "topic"), ("£35", "per hour")]
     return path, shell(path, f"{t} | Driving Video", v["tag"], [("Videos", "videos.html"), (name(v), path)], t if t.endswith(("?", ".")) else t + ".", desc, stats, keys, body, faqs, SRC,
                        [("knowledge.html", "Guides", "Driving knowledge hub", "Plain-English guides for learners."),
                         ("driving-test-readiness-checker.html", "Tool", "Am I ready for my test?", "A two-minute check."),
@@ -75,9 +89,16 @@ def hub():
     secs = ""
     for tg in tags:
         cards = "".join(f'<a class="card" href="videos/{v["slug"]}.html" data-reveal="up" style="padding:0;overflow:hidden"><img src="assets/video/{v["slug"]}.jpg" width="540" height="960" loading="lazy" '
-                        f'alt="Still from the driving video: {_title(v).replace(chr(34), "")}" style="width:100%;height:auto;aspect-ratio:9/12;object-fit:cover;display:block"><div style="padding:14px 16px"><h3 style="font-size:1rem;margin:0">{_title(v)}</h3><p class="mb-0" style="font-size:.85em">{v["duration"]} seconds</p></div></a>'
+                        f'alt="Still from the driving video: {_title(v).replace(chr(34), "")}" style="width:100%;height:auto;aspect-ratio:9/12;object-fit:cover;display:block"><div style="padding:14px 16px"><h3 style="font-size:1rem;margin:0">{_title(v)}</h3><p class="mb-0" style="font-size:.85em">{_len(v)}</p></div></a>'
                         for v in VIDEOS if v["tag"] == tg)
         secs += f'<section class="section--tight"><div class="container"><h2 id="{tg.lower().replace(" ", "-")}">{tg}</h2><div class="grid grid--4" data-stagger=".04">{cards}</div></div></section>'
+    topics = list(dict.fromkeys(x["topic"] for x in PLAN))
+    soon = ""
+    for tp in topics:
+        items = "".join(f'<div class="card" data-reveal="up" style="opacity:.75;border-style:dashed"><span class="k-cat">Coming soon</span><h3 style="font-size:1rem;margin:.3em 0 0">{x["title"]}</h3></div>' for x in PLAN if x["topic"] == tp)
+        soon += f'<h3 id="soon-{tp.lower().replace(" ", "-").replace(",", "")}" class="mt-3">{tp}</h3><div class="grid grid--3" data-stagger=".04">{items}</div>'
+    if soon:
+        secs += f'<section class="section--tight" id="coming-soon"><div class="container"><div class="section__head"><div class="eyebrow">In production</div><h2>Videos we are making next</h2><p class="lead">{len(PLAN)} more videos, topic by topic. Each one appears here with its own page and transcript as soon as it is finished.</p></div>{soon}</div></section>'
     desc = f"{len(VIDEOS)} short driving videos for learners: a real situation, a question, the answer and the Highway Code rule behind it, each with a full transcript."
     body = page_hero("Driving videos", "Short driving videos for learners.", desc, ["Videos"], "",
                      f'<div class="article-meta" data-reveal="up"><span class="rx-badge"><i></i>Videos</span><span>Updated {UPDATED}</span><span>By SQ Driving School · part of DriveSQ</span></div>')
