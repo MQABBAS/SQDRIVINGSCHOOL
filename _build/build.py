@@ -145,6 +145,13 @@ for _d in {d for _, _, d in SECTOR_INDEX}:
     _k = f"postcodes/{_d.lower()}.html"
     assert _SEC_MARK in pages[_k], _k
     pages[_k] = pages[_k].replace(_SEC_MARK, sector_block(_d) + _SEC_MARK, 1)
+
+import pages_landmarks as LANDMARKS
+_pp, PLACE_LIST = LANDMARKS.all_pages(SECTOR_INDEX, {c[0] for c in CODES}, ROAD_INDEX)
+assert not (set(_pp) & set(pages)), set(_pp) & set(pages)
+pages.update(_pp)
+_PLACES_BLOCK = '<section class="section--tight" id="places-link"><div class="container"><div class="rx-method" data-reveal="up"><h3>Near a railway or bus station?</h3><p class="mb-0">Road and traffic guides for ' + str(len(PLACE_LIST)) + ' stations across Greater Manchester. <a href="places.html">Find driving lessons near a station →</a></p></div></div></section>'
+pages["areas.html"] = pages["areas.html"].replace("</main>", _PLACES_BLOCK + "</main>", 1)
 pages.update(_new_places)
 # link the new pages from their hubs
 def _inject(path, marker, html):
