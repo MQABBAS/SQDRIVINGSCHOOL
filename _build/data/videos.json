@@ -4030,5 +4030,187 @@
   "rule": "Look all round first",
   "rule_src": "Highway Code · Rule 159",
   "duration": 30
+ },
+ {
+  "slug": "tell-me-tyres",
+  "kind": "quiz",
+  "title": "Test day. Before you drive. The examiner asks about your tyres. Your brain: They're round?",
+  "tag": "Show me, tell me",
+  "caption": "",
+  "lines": [
+   "Test day. Before you drive. The examiner asks about your tyres. Your brain: They're round?",
+   "Minimum tread depth?",
+   "1.6 millimetres!",
+   "1.6 millimetres.",
+   "Across the middle three quarters.",
+   "And all the way around the tyre.",
+   "Plus no cuts and no bulges."
+  ],
+  "options": [
+   "1 millimetre",
+   "1.6 millimetres",
+   "3 millimetres"
+  ],
+  "answer": 1,
+  "rule": "1.6 mm of tread",
+  "rule_src": "DVSA · Tell me question",
+  "duration": 30,
+  "page_title": "Tell me: what is the minimum tyre tread depth?"
+ },
+ {
+  "slug": "tell-me-oil",
+  "kind": "quiz",
+  "title": "Test day. Bonnet question. How do you check the engine oil? Your brain: With my eyes?",
+  "tag": "Show me, tell me",
+  "caption": "",
+  "lines": [
+   "Test day. Bonnet question. How do you check the engine oil? Your brain: With my eyes?",
+   "Where should the level be?",
+   "Between min and max!",
+   "Between the minimum and maximum marks.",
+   "Find the dipstick or oil level indicator.",
+   "Check it against the two markers.",
+   "You explain it. You do not do it."
+  ],
+  "options": [
+   "Above the maximum",
+   "Between min and max",
+   "Below the minimum"
+  ],
+  "answer": 1,
+  "rule": "Between min and max",
+  "rule_src": "DVSA · Tell me question",
+  "duration": 30,
+  "page_title": "Tell me: how do you check the engine oil?"
+ },
+ {
+  "slug": "tell-me-lights",
+  "kind": "quiz",
+  "title": "Test day. Brake lights. You can't see the back of the car. And you're on your own.",
+  "tag": "Show me, tell me",
+  "caption": "",
+  "lines": [
+   "Test day. Brake lights. You can't see the back of the car. And you're on your own!",
+   "How do you check them?",
+   "Use a reflection!",
+   "Press the brake pedal.",
+   "Look for the reflection in a window or door.",
+   "Or ask someone to stand behind.",
+   "Simple answer. Full marks."
+  ],
+  "options": [
+   "Guess",
+   "Use a reflection",
+   "Turn the engine off"
+  ],
+  "answer": 1,
+  "rule": "Use a reflection",
+  "rule_src": "DVSA · Tell me question",
+  "duration": 30,
+  "page_title": "Tell me: how do you check the brake lights work?"
+ },
+ {
+  "slug": "tell-me-fog-lights",
+  "kind": "quiz",
+  "title": "Thick fog. You can barely see the car ahead. Fog lights: on or off?",
+  "tag": "Show me, tell me",
+  "caption": "",
+  "lines": [
+   "Thick fog. You can barely see the car ahead. Fog lights: on or off?",
+   "Use them when you see less than...",
+   "100 metres!",
+   "100 metres.",
+   "That's when visibility is seriously reduced.",
+   "Switch them off when it clears.",
+   "Or you dazzle the drivers behind."
+  ],
+  "options": [
+   "500 metres",
+   "100 metres",
+   "10 metres"
+  ],
+  "answer": 1,
+  "rule": "Fog lights: under 100 m",
+  "rule_src": "Highway Code · Rule 226",
+  "duration": 30,
+  "page_title": "Tell me: when do you use the fog lights?"
+ },
+ {
+  "slug": "show-me-demister",
+  "kind": "quiz",
+  "title": "Mid test. It starts to rain. The windscreen mists up. The examiner says: Show me.",
+  "tag": "Show me, tell me",
+  "caption": "",
+  "lines": [
+   "Mid test. It starts to rain. The windscreen mists up. The examiner says: Show me!",
+   "Where does the air go?",
+   "The windscreen!",
+   "Onto the windscreen.",
+   "Fan up. Temperature up.",
+   "Use the heated screen if you have one.",
+   "Eyes stay on the road."
+  ],
+  "options": [
+   "Your feet",
+   "The windscreen",
+   "Your face"
+  ],
+  "answer": 1,
+  "rule": "Air onto the windscreen",
+  "rule_src": "DVSA · Show me question",
+  "duration": 30,
+  "page_title": "Show me: how do you demist the windscreen?"
+ },
+ {
+  "slug": "show-me-horn",
+  "kind": "quiz",
+  "title": "Mid test. The examiner says: Show me the horn. Easy. But there's a rule.",
+  "tag": "Show me, tell me",
+  "caption": "",
+  "lines": [
+   "Mid test. The examiner says: Show me the horn. Easy. But there's a rule!",
+   "In town at night, no horn after...",
+   "11:30pm!",
+   "11:30pm, until 7am.",
+   "And never when you are standing still.",
+   "It is a warning. Not a telling off.",
+   "On test: one short press when asked."
+  ],
+  "options": [
+   "9pm",
+   "11:30pm",
+   "Midnight"
+  ],
+  "answer": 1,
+  "rule": "Horn: not 11:30pm to 7am",
+  "rule_src": "Highway Code · Rule 112",
+  "duration": 30,
+  "page_title": "Show me the horn: when must you not use it?"
+ },
+ {
+  "slug": "show-me-wash-wipe",
+  "kind": "quiz",
+  "title": "Mid test. Spray off a van. Show me how you wash the windscreen. Your brain: Which stalk?!",
+  "tag": "Show me, tell me",
+  "caption": "",
+  "lines": [
+   "Mid test. Spray off a van. Show me how you wash the windscreen. Your brain: Which stalk?!",
+   "What matters most?",
+   "Keeping control!",
+   "Keeping control.",
+   "Glance. Do not stare at the controls.",
+   "Wrong answer? One minor fault.",
+   "Swerving while you do it is far worse."
+  ],
+  "options": [
+   "Doing it fast",
+   "Keeping control",
+   "Finding the stalk"
+  ],
+  "answer": 1,
+  "rule": "Control comes first",
+  "rule_src": "DVSA · Show me question",
+  "duration": 30,
+  "page_title": "Show me: washing the windscreen while driving"
  }
 ]

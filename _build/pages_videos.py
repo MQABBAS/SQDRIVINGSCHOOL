@@ -25,6 +25,8 @@ def _file(v):
 
 
 def _title(v):
+    if v.get("page_title"):
+        return v["page_title"]
     if v["kind"] in ("story", "clip", "guide"):
         return v["title"]
     q = v["lines"][1] if len(v["lines"]) > 1 else ""
