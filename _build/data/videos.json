@@ -3855,5 +3855,180 @@
   "rule_src": "",
   "duration": 1315,
   "file": "library/e568f8ac/guide-complete.mp4"
+ },
+ {
+  "slug": "parallel-park-reference",
+  "kind": "quiz",
+  "title": "Parallel park. You start to reverse in. A car comes up behind you.",
+  "tag": "Manoeuvres",
+  "caption": "",
+  "lines": [
+   "Parallel park. You start to reverse in. A car comes up behind you!",
+   "What do you do?",
+   "Pause and let it pass!",
+   "Pause. Let them pass.",
+   "Look all around before you carry on.",
+   "Reverse slowly. Keep looking.",
+   "Finish close to the kerb, without touching it."
+  ],
+  "options": [
+   "Keep going",
+   "Pause and let it pass",
+   "Speed up"
+  ],
+  "answer": 1,
+  "rule": "Give way while reversing",
+  "rule_src": "Highway Code · Reversing",
+  "duration": 30
+ },
+ {
+  "slug": "bay-park-reverse",
+  "kind": "quiz",
+  "title": "Reverse bay park. You've got a reversing camera. And someone is walking behind.",
+  "tag": "Manoeuvres",
+  "caption": "",
+  "lines": [
+   "Reverse bay park. You've got a reversing camera. And someone is walking behind!",
+   "Where do you look?",
+   "All around!",
+   "All around. Not only the screen.",
+   "Look over both shoulders before you move.",
+   "Reverse at a walking pace.",
+   "Stop if anyone comes near."
+  ],
+  "options": [
+   "Only the camera",
+   "All around",
+   "Just the mirrors"
+  ],
+  "answer": 1,
+  "rule": "Look all around",
+  "rule_src": "Highway Code · Reversing",
+  "duration": 30
+ },
+ {
+  "slug": "bay-park-forward",
+  "kind": "quiz",
+  "title": "You parked nose in. Now you have to reverse out. A car is coming. So is a pedestrian.",
+  "tag": "Manoeuvres",
+  "caption": "",
+  "lines": [
+   "You parked nose in. Now you have to reverse out. A car is coming. So is a pedestrian!",
+   "Who has priority?",
+   "Everyone else!",
+   "Everyone else. You give way.",
+   "Wait until both have gone past.",
+   "Reverse slowly, looking all around.",
+   "Then drive off when it is clear."
+  ],
+  "options": [
+   "You do",
+   "Everyone else",
+   "Whoever is quicker"
+  ],
+  "answer": 1,
+  "rule": "Give way when reversing out",
+  "rule_src": "Highway Code · Reversing",
+  "duration": 30
+ },
+ {
+  "slug": "pull-up-on-the-right",
+  "kind": "quiz",
+  "title": "Pull up on the right. You've stopped against the traffic. Now the examiner says: reverse.",
+  "tag": "Manoeuvres",
+  "caption": "",
+  "lines": [
+   "Pull up on the right. You've stopped against the traffic. Now the examiner says: reverse!",
+   "How far?",
+   "Two car lengths!",
+   "About two car lengths.",
+   "Keep straight and close to the kerb.",
+   "Look behind, and all around.",
+   "Then rejoin the traffic when it is safe."
+  ],
+  "options": [
+   "One car length",
+   "Two car lengths",
+   "To the junction"
+  ],
+  "answer": 1,
+  "rule": "Reverse two car lengths",
+  "rule_src": "DVSA · Driving test manoeuvres",
+  "duration": 30
+ },
+ {
+  "slug": "emergency-stop",
+  "kind": "quiz",
+  "title": "Your driving test. The examiner raises a hand. And says: STOP!",
+  "tag": "Manoeuvres",
+  "caption": "",
+  "lines": [
+   "Your driving test. The examiner raises a hand. And says: STOP!",
+   "Which pedal first?",
+   "Brake!",
+   "Brake first. Firmly and fast.",
+   "Both hands on the wheel.",
+   "Clutch down just before you stop.",
+   "Then look all around before moving off."
+  ],
+  "options": [
+   "Clutch",
+   "Brake",
+   "Check the mirror"
+  ],
+  "answer": 1,
+  "rule": "Brake first, then clutch",
+  "rule_src": "DVSA · Emergency stop",
+  "duration": 30
+ },
+ {
+  "slug": "moving-off-uphill",
+  "kind": "quiz",
+  "title": "Parked on a steep hill. Handbrake off. You roll back. There's a car right behind.",
+  "tag": "Manoeuvres",
+  "caption": "",
+  "lines": [
+   "Parked on a steep hill. Handbrake off. You roll back. There's a car right behind!",
+   "What went wrong?",
+   "No biting point!",
+   "No biting point.",
+   "Set the gas. Bring the clutch up to the bite.",
+   "Feel the car want to pull.",
+   "Then release the handbrake."
+  ],
+  "options": [
+   "Too many revs",
+   "No biting point",
+   "Wrong gear"
+  ],
+  "answer": 1,
+  "rule": "Bite before handbrake",
+  "rule_src": "DVSA · Moving off",
+  "duration": 30
+ },
+ {
+  "slug": "moving-off-at-an-angle",
+  "kind": "quiz",
+  "title": "Parked close behind a van. You'll have to swing out. Cars are coming both ways.",
+  "tag": "Manoeuvres",
+  "caption": "",
+  "lines": [
+   "Parked close behind a van. You'll have to swing out. Cars are coming both ways!",
+   "What do you check?",
+   "All round, both ways!",
+   "All round. Both directions.",
+   "Your nose swings across the road.",
+   "Wait for a gap both ways.",
+   "Then move off slowly."
+  ],
+  "options": [
+   "Just the mirror",
+   "All round, both ways",
+   "Nothing, just signal"
+  ],
+  "answer": 1,
+  "rule": "Look all round first",
+  "rule_src": "Highway Code · Rule 159",
+  "duration": 30
  }
 ]

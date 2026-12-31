@@ -13,7 +13,8 @@ FILES = "https://vwvbfqrlumvoabzkjxoa.supabase.co/storage/v1/object/public/sq-vi
 SRC = [("GOV.UK — The Highway Code", "https://www.gov.uk/guidance/the-highway-code"),
        ("GOV.UK — Understanding your driving test result", "https://www.gov.uk/guidance/understanding-your-driving-test-result")]
 SIDE = RD.SIDE
-name = lambda v: v["slug"].replace("-", " ").capitalize()
+NAMES = {"parallel-park-reference": "Parallel park"}
+name = lambda v: NAMES.get(v["slug"]) or v["slug"].replace("-", " ").capitalize()
 
 
 _len = lambda v: f"{v['duration']} seconds" if v["duration"] < 100 else f"{v['duration'] // 60} min {v['duration'] % 60} s"
