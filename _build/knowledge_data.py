@@ -601,3 +601,251 @@ CENTRES = [
      "Expect suburban and semi-rural roads, roundabouts and main roads such as the A577 and A580 East Lancs Road.",
      ["Higher-speed main roads", "Roundabouts", "Semi-rural bends and junctions", "Independent driving"]),
 ]
+
+
+# ---------------------------------------------------------------- added 31 December 2026: questions learners search for
+GOV_OWN_CAR = ("GOV.UK — Using your own car for your driving test", "https://www.gov.uk/driving-test/using-your-own-car")
+GOV_TEST = ("GOV.UK — What happens during the driving test", "https://www.gov.uk/driving-test/what-happens-during-test")
+GOV_THEORY_HP = ("GOV.UK — Theory test: hazard perception", "https://www.gov.uk/theory-test/hazard-perception-test")
+GOV_EYES = ("GOV.UK — Driving eyesight rules", "https://www.gov.uk/driving-eyesight-rules")
+GOV_MEDICAL = ("GOV.UK — Medical conditions, disabilities and driving", "https://www.gov.uk/driving-medical-conditions")
+GOV_NEW_DRIVERS = ("GOV.UK — Penalty points: new drivers", "https://www.gov.uk/penalty-points-endorsements/new-drivers")
+GOV_PHONE = ("GOV.UK — Using a phone or sat nav when driving", "https://www.gov.uk/using-mobile-phones-when-driving-the-law")
+
+ARTICLES += [
+    {
+        "slug": "how-many-driving-lessons-do-i-need", "cat": "Learner life", "icon": "clock",
+        "title": "How many driving lessons do I need?",
+        "desc": "There is no legal minimum. What the DVSA's own research found, what changes the number for you, and what the hours cost at £35 an hour.",
+        "takeaways": [
+            "There is no minimum number of lessons in law. You can take the test when you are ready.",
+            "DVSA research found learners who passed had, on average, about 45 hours of lessons and 22 hours of private practice.",
+            "Practice between lessons and regular weekly lessons are the two things that bring the number down most.",
+            "At £35 an hour, 45 hours of lessons costs £1,575.",
+        ],
+        "body": """
+<h2>The honest answer</h2>
+<p>Nobody can give you a number before they have seen you drive. There is no legal minimum, and learners pass after very different amounts of tuition. The figure most often quoted comes from DVSA research: learners who passed had taken, on average, about <b>45 hours of professional lessons</b> and <b>22 hours of private practice</b>. Treat that as a guide to budget with, not a target.</p>
+<h2>What changes the number</h2>
+<ul><li><b>Private practice.</b> Driving with a family member between lessons is the biggest single help. See <a href="practising-with-family-supervisor-rules.html">the rules for supervising a learner</a>.</li>
+<li><b>How often you drive.</b> One 2-hour lesson every week beats the same hours spread over months, because less is forgotten in between.</li>
+<li><b>Manual or automatic.</b> With no clutch or gears to learn, many learners need fewer hours in an automatic. An automatic pass only lets you drive automatics. See <a href="../guides/manual-vs-automatic.html">manual or automatic</a>.</li>
+<li><b>Where you will take the test.</b> Busy multi-lane roads, trams and large roundabouts take longer to get comfortable with than quiet roads.</li>
+<li><b>Nerves.</b> Confidence takes hours, not just skill. That is normal.</li></ul>
+<h2>What the hours cost</h2>
+<p>Lessons with SQ Driving School are £35 an hour, manual or automatic.</p>
+<table class="table"><thead><tr><th>Hours of lessons</th><th>At £35 an hour</th><th>At the £32 discount rate</th></tr></thead><tbody>
+<tr><td><b>20 hours</b></td><td>£700</td><td>£640</td></tr>
+<tr><td><b>30 hours</b></td><td>£1,050</td><td>£960</td></tr>
+<tr><td><b>45 hours</b></td><td>£1,575</td><td>£1,440</td></tr></tbody></table>
+<p>The discount rate (10 hours for £320) is for NHS staff, students and learners in M16, M18 and M19. Add the fees every learner pays: £34 for a provisional licence, £23 for the theory test and £62 for a weekday practical test. See <a href="../how-much-are-driving-lessons-manchester.html">how much driving lessons cost in Manchester</a>.</p>
+<h2>How you know you are ready</h2>
+<p>You are ready when you can drive for a full lesson with no help from your instructor, on roads you have not seen before, and deal with what other road users do. Your DriveSQ Student Portal shows each skill and how independent you are at it, and a <a href="../driving-test-readiness-checker.html">readiness check</a> takes two minutes.</p>
+""",
+        "faqs": [("Is there a minimum number of driving lessons?", "No. There is no legal minimum. You can take the practical test once you have passed the theory test and are ready."),
+                 ("What is the average number of lessons to pass?", "DVSA research found an average of about 45 hours of lessons and 22 hours of private practice among learners who passed."),
+                 ("Do you need fewer lessons in an automatic?", "Many learners do, because there is no clutch or gear changing to learn. An automatic pass only covers automatic cars.")],
+        "sources": [("GOV.UK — Driving lessons and learning to drive", "https://www.gov.uk/driving-lessons-learning-to-drive"), ("GOV.UK — Driving test cost", "https://www.gov.uk/driving-test-cost")],
+        "related": ["practising-with-family-supervisor-rules", "why-learners-fail-the-driving-test", "choosing-a-driving-instructor"],
+    },
+    {
+        "slug": "taking-your-driving-test-in-your-own-car", "cat": "Tests & booking", "icon": "shield",
+        "title": "Taking your driving test in your own car: the rules",
+        "desc": "You can take the practical test in your own car if it meets the DVSA's rules: insurance, an extra mirror, L plates, no warning lights and more. The full checklist.",
+        "takeaways": [
+            "The car must be taxed, insured for a driving test, roadworthy and free of warning lights.",
+            "It needs L plates front and rear and an extra interior mirror for the examiner.",
+            "A few models cannot be used because the examiner cannot see well enough out of them.",
+            "If the car does not meet the rules, the test is cancelled and you lose the fee.",
+        ],
+        "body": """
+<h2>The checklist</h2>
+<p>The examiner checks the car before you set off. Under the GOV.UK rules it must:</p>
+<ul><li>be taxed and have a current MOT if it is over three years old</li>
+<li>be insured for a driving test: check with your insurer, because some learner policies exclude it</li>
+<li>be roadworthy, with no warning lights showing (for example the airbag light)</li>
+<li>have no tyre damage and the legal tread depth on every tyre, with no space-saver spare fitted</li>
+<li>be smoke-free: do not smoke in it just before or during the test</li>
+<li>be able to reach at least 62 mph and have a speedometer in mph</li>
+<li>have four wheels and a maximum authorised mass of no more than 3,500 kg</li></ul>
+<h2>What you must fit</h2>
+<ul><li><b>An extra interior rear-view mirror</b> for the examiner.</li>
+<li><b>L plates</b> on the front and rear (L or D plates in Wales).</li>
+<li><b>A passenger seatbelt and a proper head restraint</b> for the examiner. Slip-on head restraints are not accepted.</li></ul>
+<h2>Features that are allowed</h2>
+<p>An electronic parking brake and hill-start assist are both fine. A dash cam is allowed if it faces outward and does not film or record sound inside the car.</p>
+<h2>Cars that cannot be used</h2>
+<p>Some cars do not give the examiner all-round vision. GOV.UK lists the BMW Mini convertible, Ford KA convertible, Toyota iQ and VW Beetle convertible. Check the current list if you drive a convertible or panel van. A hire car can only be used if it has dual controls and meets every other rule, and a car under a safety recall needs proof the work was done.</p>
+<h2>Own car or instructor's car?</h2>
+<p>Your own car is the one you know best. An instructor's car has dual controls, is already insured and equipped for the test, and you get a warm-up drive on the way. If you take your own, do the checks a week early so there is time to fix anything. See the <a href="../guides/test-day-checklist.html">test day checklist</a>.</p>
+""",
+        "faqs": [("Can I take my driving test in my own car?", "Yes, if it meets the DVSA rules: taxed, insured for a test, roadworthy, no warning lights, L plates, and an extra interior mirror for the examiner."),
+                 ("What happens if my car fails the examiner's check?", "The test is cancelled and you lose the fee."),
+                 ("Can I use a car with an electronic handbrake?", "Yes. Electronic parking brakes and hill-start assist are allowed.")],
+        "sources": [GOV_OWN_CAR],
+        "related": ["driving-test-booking-rules-2026", "learner-driver-insurance", "why-learners-fail-the-driving-test"],
+    },
+    {
+        "slug": "hazard-perception-test-how-scoring-works", "cat": "Tests & booking", "icon": "target",
+        "title": "Hazard perception: how the scoring works",
+        "desc": "14 clips, 15 developing hazards, up to 5 points each and a pass mark of 44 out of 75. How the scoring window works and why clicking too much scores zero.",
+        "takeaways": [
+            "There are 14 video clips with 15 developing hazards: one clip has two.",
+            "Each hazard scores from 5 down to 0, depending on how early you respond.",
+            "The car pass mark is 44 out of 75.",
+            "Clicking continuously or in a pattern scores zero for that clip.",
+        ],
+        "body": """
+<h2>Where it fits in the theory test</h2>
+<p>The car theory test has two parts taken in one sitting. First, 50 multiple-choice questions in 57 minutes, with a pass mark of 43. Then the hazard perception part. You must pass both parts at the same sitting to pass the test. The test costs £23.</p>
+<h2>What you see</h2>
+<p>You watch <b>14 video clips</b> of everyday road scenes. Each contains at least one <b>developing hazard</b>, and one clip contains two, so there are 15 scored hazards. A developing hazard is something that would make you change speed or direction: a car pulling out from a side road, a pedestrian stepping off the kerb, a cyclist moving round a parked car.</p>
+<h2>How points are given</h2>
+<p>Each hazard has a scoring window that opens when the hazard starts to develop. The window is split into five parts. Click in the first part and you score 5; the score drops by one for each later part, and a click after the window closes scores 0. That gives a maximum of 75. The pass mark for car drivers is <b>44</b>.</p>
+<div class="callout">You cannot go back or replay a clip, and you do not lose points for a click that turns out not to be a hazard.</div>
+<h2>Why clicking a lot does not work</h2>
+<p>If you click continuously or in a pattern, the system scores that clip as zero and shows a message telling you so. The reliable method is to click once when you first notice something that could develop, and once more as it does develop. That covers you if your first click was slightly early.</p>
+<h2>How to practise</h2>
+<ul><li>Use the official DVSA practice clips before the test.</li>
+<li>On lessons, say hazards out loud as you spot them. It trains the same early scanning.</li>
+<li>Try the free <a href="../hazard-game.html">hazard game</a> and <a href="../theory-quiz.html">theory quiz</a> on this site.</li></ul>
+<h2>After you pass</h2>
+<p>A theory test pass lasts <b>two years</b>. If you have not passed the practical test by then, you have to take the theory test again. See the <a href="theory-test-greater-manchester.html">Greater Manchester theory test guide</a>.</p>
+""",
+        "faqs": [("What is the pass mark for hazard perception?", "44 out of 75 for car drivers."),
+                 ("How many clips are in the hazard perception test?", "14 clips containing 15 developing hazards. One clip has two hazards."),
+                 ("Do you lose points for clicking too much?", "Not for an occasional extra click. But clicking continuously or in a pattern scores zero for that clip.")],
+        "sources": [GOV_THEORY_HP, ("GOV.UK — Theory test: pass mark and result", "https://www.gov.uk/theory-test/pass-mark-and-result")],
+        "related": ["theory-test-greater-manchester", "driving-test-booking-rules-2026", "how-many-driving-lessons-do-i-need"],
+    },
+    {
+        "slug": "independent-driving-and-sat-nav-on-the-driving-test", "cat": "Tests & booking", "icon": "road",
+        "title": "Independent driving and the sat nav on your driving test",
+        "desc": "About 20 minutes of the test is independent driving, usually following a sat nav the examiner sets up. What happens, and why a wrong turn is not a fault.",
+        "takeaways": [
+            "Independent driving lasts about 20 minutes, roughly half the test.",
+            "Most tests use a sat nav that the examiner provides and sets up. One in five follows traffic signs instead.",
+            "Going the wrong way is not a fault. Driving badly while you do it is.",
+            "You can ask the examiner to confirm a direction at any time.",
+        ],
+        "body": """
+<h2>What the test contains</h2>
+<p>The practical test lasts about 40 minutes of driving. It includes an eyesight check, a 'tell me' question before you set off and a 'show me' question while driving, general driving, one reversing manoeuvre and about <b>20 minutes of independent driving</b>. Roughly one test in three also includes an emergency stop.</p>
+<h2>The sat nav</h2>
+<p>For most tests the examiner fits a sat nav and sets the route. You do not touch it and you cannot use your own. Follow its directions as you would on any drive. In about <b>one test in five</b> the examiner asks you to follow traffic signs to a place instead.</p>
+<h2>If you go the wrong way</h2>
+<p>It does not matter. The examiner is assessing how you drive, not whether you can navigate. If you take a wrong turn, carry on safely and they will get you back on route. What does get marked is the driving: changing lanes late without checking mirrors, braking hard for a turn you nearly missed, or stopping where it is not safe. See <a href="../guides/wrong-turn-on-driving-test.html">what to do after a wrong turn on test</a>.</p>
+<h2>You can ask</h2>
+<p>If you did not hear a direction or the screen was unclear, ask the examiner to confirm. That is allowed and is not marked.</p>
+<h2>How we practise it</h2>
+<ul><li>Sat nav drives on lessons, on roads you have not driven before.</li>
+<li>Sign-following drives, because one test in five uses them.</li>
+<li>Glancing at the screen only when it is safe, and listening to the voice the rest of the time.</li>
+<li>Mock tests on the routes around your test centre: see <a href="greater-manchester-driving-test-centres.html">every Greater Manchester test centre</a>.</li></ul>
+<h2>Phones and sat navs after you pass</h2>
+<p>It is illegal to hold and use a phone or sat nav while driving. A device used for directions must be hands-free and fixed where it does not block your view.</p>
+""",
+        "faqs": [("How long is the independent driving part of the test?", "About 20 minutes, roughly half of the driving."),
+                 ("Is it a fault to go the wrong way on a driving test?", "No. A wrong turn is not a fault in itself. You are only marked on how you drive."),
+                 ("Can I use my own sat nav on the test?", "No. The examiner provides the sat nav and sets it up.")],
+        "sources": [GOV_TEST, GOV_PHONE],
+        "related": ["why-learners-fail-the-driving-test", "greater-manchester-driving-test-centres", "taking-your-driving-test-in-your-own-car"],
+    },
+    {
+        "slug": "eyesight-and-medical-conditions-learner-drivers", "cat": "Learner life", "icon": "heart",
+        "title": "Eyesight, glasses and medical conditions: what learners must tell the DVLA",
+        "desc": "You must read a number plate from 20 metres, with glasses or contact lenses if you need them, and tell the DVLA about certain medical conditions. The rules in plain words.",
+        "takeaways": [
+            "You must be able to read a car number plate from 20 metres.",
+            "If you need glasses or contact lenses to do that, you must wear them every time you drive.",
+            "Fail the eyesight check at the start of the practical test and the test ends there.",
+            "Some medical conditions must be reported to the DVLA. Not telling them can mean a fine of up to £1,000.",
+        ],
+        "body": """
+<h2>The eyesight standard</h2>
+<p>To drive you must be able to read a car number plate made after 1 September 2001 from <b>20 metres</b>, with glasses or contact lenses if you need them. You must also meet the minimum standard of visual acuity (at least 6/12 on the Snellen scale, using both eyes together or one eye if you only have sight in one) and have an adequate field of vision. An optician can check all of this.</p>
+<h2>At the driving test</h2>
+<p>The practical test starts with the number plate check. If you cannot read it, the examiner measures the distance and tries again. If you still cannot read it, you fail and the test does not go ahead. The DVSA tells the DVLA and your licence is revoked. When you reapply you will be asked to have an eyesight test with the DVSA at a test centre.</p>
+<div class="callout">If you wear glasses or contact lenses for the check, you must wear them for the whole test and every time you drive.</div>
+<h2>Medical conditions</h2>
+<p>You must tell the DVLA if you have a 'notifiable' medical condition or disability, or if one you already have gets worse. GOV.UK lists them and they include epilepsy, diabetes treated with insulin, strokes, some heart conditions, sleep apnoea and some conditions affecting sight such as glaucoma. You can be fined up to <b>£1,000</b> for not telling the DVLA about a condition that affects your driving, and you may be prosecuted if you are in an accident as a result.</p>
+<p>Telling the DVLA does not usually mean losing your licence. Often it means a medical review, a shorter licence, or adaptations to the car.</p>
+<h2>Tell your instructor too</h2>
+<p>It helps us plan lessons that work for you: lesson length, time of day, breaks, or an automatic car. Related guides: <a href="learning-to-drive-with-dyslexia-adhd-or-anxiety.html">learning to drive with dyslexia, ADHD or anxiety</a> and <a href="../guides/provisional-licence.html">applying for a provisional licence</a>.</p>
+""",
+        "faqs": [("How far must you be able to read a number plate to drive?", "20 metres, with glasses or contact lenses if you need them."),
+                 ("What happens if you fail the eyesight check on your driving test?", "The test ends and counts as a fail. The DVSA tells the DVLA and your licence is revoked until you reapply and pass an eyesight test."),
+                 ("Do I have to tell the DVLA about a medical condition?", "Yes, if it is on the GOV.UK list of notifiable conditions or it affects your driving. You can be fined up to £1,000 if you do not.")],
+        "sources": [GOV_EYES, GOV_MEDICAL],
+        "related": ["learning-to-drive-with-dyslexia-adhd-or-anxiety", "how-many-driving-lessons-do-i-need", "why-learners-fail-the-driving-test"],
+    },
+    {
+        "slug": "new-driver-six-point-rule", "cat": "Learner life", "icon": "flag",
+        "title": "The six-point rule for new drivers",
+        "desc": "Get 6 or more penalty points within two years of passing your first driving test and your licence is cancelled. How it works and what counts.",
+        "takeaways": [
+            "For two years after passing your first test, the limit is 6 points, not 12.",
+            "Reach 6 and your licence is cancelled. You go back to a provisional and take both tests again.",
+            "Points you got as a learner still count if they are valid.",
+            "Using a hand-held phone while driving is 6 points and a £200 fine: one offence is enough.",
+        ],
+        "body": """
+<h2>The rule</h2>
+<p>Most drivers are disqualified at 12 penalty points. For the first <b>two years</b> after you pass your first driving test the limit is <b>6</b>. Reach 6 or more in that time and your licence is cancelled (revoked). To drive again you must apply and pay for a new provisional licence, then pass both the theory test and the practical test again.</p>
+<h2>Points from before you passed</h2>
+<p>Valid points on your provisional licence are carried over to your full licence. If you had 3 points as a learner, another 3 within two years of passing takes you to 6.</p>
+<h2>How quickly 6 points can happen</h2>
+<table class="table"><thead><tr><th>Offence</th><th>Typical points</th></tr></thead><tbody>
+<tr><td><b>Using a hand-held phone while driving</b></td><td>6 and a £200 fine</td></tr>
+<tr><td><b>Driving without insurance</b></td><td>6 to 8</td></tr>
+<tr><td><b>Speeding</b></td><td>3 to 6</td></tr>
+<tr><td><b>Going through a red light</b></td><td>3</td></tr></tbody></table>
+<p>Two speeding offences, or a single phone offence, is enough.</p>
+<h2>Staying clear of it</h2>
+<ul><li>Put the phone out of reach before you start the engine.</li>
+<li>Know the limit on every road. Manchester has many 20 mph streets and average-speed cameras: see <a href="../guides/20mph-zones-manchester.html">20 mph zones in Manchester</a>.</li>
+<li>Check your insurance is in force before every first drive in a different car.</li>
+<li>Consider a refresher or motorway lesson in your first months: see <a href="after-you-pass-new-driver-guide.html">the new driver guide</a>.</li></ul>
+""",
+        "faqs": [("How many points can a new driver get?", "Fewer than 6 in the first two years after passing. At 6 or more the licence is cancelled."),
+                 ("Do points from my provisional licence count?", "Yes. Valid points carry over to your full licence and count towards the 6."),
+                 ("What happens if a new driver gets 6 points?", "The licence is revoked. You must apply for a provisional licence and pass the theory and practical tests again.")],
+        "sources": [GOV_NEW_DRIVERS, GOV_PHONE],
+        "related": ["after-you-pass-new-driver-guide", "smart-motorways-m60-m62", "learner-driver-insurance"],
+    },
+    {
+        "slug": "how-to-change-driving-instructor", "cat": "Learner life", "icon": "users",
+        "title": "How to change driving instructor",
+        "desc": "Changing instructor is normal and you do not need to give a reason. When it makes sense, how to do it politely, and what to take with you.",
+        "takeaways": [
+            "You can change instructor at any time and you do not owe an explanation.",
+            "Ask about unused prepaid hours before you leave.",
+            "Take a record of what you have covered so the next instructor does not start again.",
+            "With SQ Driving School, message us and we arrange a different instructor.",
+        ],
+        "body": """
+<h2>Good reasons to change</h2>
+<ul><li>Lessons are often cancelled, cut short or start late.</li>
+<li>You are not told what you are working on or how you are doing.</li>
+<li>You feel shouted at, rushed or uncomfortable.</li>
+<li>The times no longer fit your work or college.</li>
+<li>You want to switch between manual and automatic.</li>
+<li>You have simply stopped improving and want a different way of explaining things.</li></ul>
+<p>None of these needs to be proved to anyone. Learning to drive is expensive, and it is your money and your licence.</p>
+<h2>How to do it</h2>
+<ol><li><b>Check what you have paid for.</b> If you bought a block of hours, ask how many are left and what happens to them. Get the answer in writing.</li>
+<li><b>Send a short, polite message.</b> "Thank you for the lessons. I have decided to carry on with someone else" is enough.</li>
+<li><b>Ask for your progress record</b>, or write down what you have covered: junctions, roundabouts, dual carriageways, each manoeuvre, independent driving.</li>
+<li><b>Tell the next instructor honestly</b> where you are and what you found hard. A first assessment drive usually settles the rest.</li></ol>
+<h2>If your test is already booked</h2>
+<p>The booking is yours, not the instructor's, so it stays. Tell your new instructor the date and centre straight away so they can confirm they are free and plan the lessons before it. See <a href="driving-test-booking-rules-2026.html">the 2026 booking rules</a>.</p>
+<h2>Changing instructor with SQ Driving School</h2>
+<p>Message us and say you would like a different instructor. We look for another who covers your postcode, your gearbox and your times, and you can ask for a <a href="../female-driving-instructor-manchester.html">female instructor</a> or one who <a href="../urdu-punjabi-speaking-driving-instructor-manchester.html">speaks Urdu or Punjabi</a>. Your progress is in the DriveSQ Student Portal, so the next instructor can see what you have done. More on <a href="choosing-a-driving-instructor.html">choosing a driving instructor</a>.</p>
+""",
+        "faqs": [("Can I change driving instructor part way through learning?", "Yes, at any time. You do not need to give a reason."),
+                 ("Will I lose my driving test if I change instructor?", "No. The test booking belongs to you. Tell your new instructor the date and centre."),
+                 ("What should I take to a new instructor?", "A record of what you have covered and what you found difficult. A first assessment drive covers the rest.")],
+        "sources": [("GOV.UK — Driving lessons and learning to drive", "https://www.gov.uk/driving-lessons-learning-to-drive")],
+        "related": ["choosing-a-driving-instructor", "how-many-driving-lessons-do-i-need", "driving-test-booking-rules-2026"],
+    },
+]
