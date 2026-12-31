@@ -98,6 +98,17 @@ import pages_roads as ROADS, pages_places as PLACES
 _new_places = PLACES.all_pages()
 assert not (set(_new_places) & set(pages)), set(_new_places) & set(pages)
 pages.update(ROADS.all_pages())
+import pages_road_data as ROADDATA
+_rd, ROAD_INDEX = ROADDATA.all_pages()
+assert not (set(_rd) & set(pages)), set(_rd) & set(pages)
+pages.update(_rd)
+def _road_data_links(html, root=""):
+    chips = "".join(f'<a class="chip" href="{root}{p}">{r}</a>' for p, r, _ in ROAD_INDEX)
+    block = ('<section class="section section--alt" id="road-data"><div class="container"><div class="section__head"><div class="eyebrow">Department for Transport data</div>'
+             f'<h2>Traffic and collision figures for {len(ROAD_INDEX)} numbered roads</h2><p class="lead">How busy each road is, its busiest sections, what uses it and what that means for a learner.</p></div>'
+             f'<div class="hero__badges">{chips}</div></div></section>')
+    return html if 'id="road-data"' in html else html.replace("</main>", block + "</main>", 1)
+pages["roads.html"] = _road_data_links(pages["roads.html"])
 pages.update(_new_places)
 # link the new pages from their hubs
 def _inject(path, marker, html):
