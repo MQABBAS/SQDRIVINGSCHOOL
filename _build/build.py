@@ -159,6 +159,16 @@ assert not (set(_wp) & set(pages)), set(_wp) & set(pages)
 pages.update(_wp)
 _WARDS_BLOCK = '<section class="section--tight" id="wards-link"><div class="container"><div class="rx-method" data-reveal="up"><h3>Know your council ward?</h3><p class="mb-0">Road guides to ' + str(len(WARD_INDEX)) + ' wards across the ten boroughs, each compared with its borough average. <a href="wards.html">Find your ward →</a></p></div></div></section>'
 pages["areas.html"] = pages["areas.html"].replace("</main>", _WARDS_BLOCK + "</main>", 1)
+import pages_road_boroughs as ROADBORO
+_rb, ROADBORO_INDEX = ROADBORO.all_pages(ROAD_INDEX, SECTION_INDEX, WARD_INDEX)
+assert not (set(_rb) & set(pages)), set(_rb) & set(pages)
+pages.update(_rb)
+for _r in sorted({r for _, r, _ in ROADBORO_INDEX}):
+    _blk = f'<h2 id="boroughs">The {_r} borough by borough</h2><p>How the {_r} compares in each borough it crosses.</p><div class="hero__badges">' + "".join(f'<a class="chip" href="{os.path.basename(p)}">{_r} in {c}</a>' for p, r, c in ROADBORO_INDEX if r == _r) + "</div>"
+    if _r in _road_paths:
+        _m = '<h2 id="sections">' if '<h2 id="sections">' in pages[_road_paths[_r]] else '<p class="mt-2"><a href="../roads.html">'
+        assert _m in pages[_road_paths[_r]], _r
+        pages[_road_paths[_r]] = pages[_road_paths[_r]].replace(_m, _blk + _m, 1)
 # link the new pages from their hubs
 def _inject(path, marker, html):
     assert marker in pages[path], (path, marker)
