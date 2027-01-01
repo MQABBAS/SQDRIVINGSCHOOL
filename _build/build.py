@@ -174,6 +174,11 @@ _dp, DEST_INDEX = DEST.all_pages(SECTOR_INDEX, {c[0] for c in CODES}, ROAD_INDEX
 assert not (set(_dp) & set(pages)), set(_dp) & set(pages)
 pages.update(_dp)
 pages["areas.html"] = pages["areas.html"].replace("</main>", '<section class="section--tight" id="destinations-link"><div class="container"><div class="rx-method" data-reveal="up"><h3>Metrolink stops, shopping centres, business parks and more</h3><p class="mb-0">' + str(len(DEST_INDEX)) + ' destination guides with the signals, crossings and roundabouts mapped nearby. <a href="destinations.html">See the destination guides →</a></p></div></div></section></main>', 1)
+import pages_streets as STREETS
+_st, STREET_INDEX = STREETS.all_pages(SECTOR_INDEX, {c[0] for c in CODES}, ROAD_INDEX, WARD_INDEX)
+assert not (set(_st) & set(pages)), set(_st) & set(pages)
+pages.update(_st)
+pages["roads.html"] = pages["roads.html"].replace("</main>", '<section class="section--tight" id="streets-link"><div class="container"><div class="rx-method" data-reveal="up"><h3>Looking for a street by name?</h3><p class="mb-0">' + str(len(STREET_INDEX)) + ' street guides with speed limits, crossings and collision records. <a href="streets.html">See the street guides →</a></p></div></div></section></main>', 1)
 import pages_junctions as JUNCTIONS
 _jp = JUNCTIONS.all_pages(ROAD_INDEX)
 assert not (set(_jp) & set(pages)), set(_jp) & set(pages)
