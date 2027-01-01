@@ -86,3 +86,23 @@ with open(os.path.join(OUT, "gm_stops.csv"), "w", newline="", encoding="utf-8") 
     for nm, v in sorted(stops.items()):
         w.writerow(["tram", nm, round(sum(x[0] for x in v) / len(v)), round(sum(x[1] for x in v) / len(v)), v[0][2]])
 print("bus stops", bus, "tram stops", len(stops), list(stops)[:12])
+
+# Motorway junctions: each exit node carries its junction number; the motorway comes from the carriageway the node is
+# on (mways.json: Overpass 'way[highway=motorway][ref]; out body'). Exits with the same motorway and number are joined.
+node_road = {}
+for wy in json.load(open(os.path.join(SRC, "mways.json")))["elements"]:
+    for nd in wy["nodes"]:
+        node_road.setdefault(nd, wy["tags"]["ref"].split(";")[0])
+mj = collections.defaultdict(list)
+for el in json.load(open(os.path.join(SRC, "signals.json")))["elements"]:
+    t = el.get("tags", {})
+    if t.get("highway") == "motorway_junction" and re.match(r"^\d+[A-Z]?$", t.get("ref", "")) and el["id"] in node_road:
+        e, n = T.transform(el["lon"], el["lat"])
+        if inside(e, n):
+            mj[(node_road[el["id"]], t["ref"])].append((e, n, t.get("name", "")))
+with open(os.path.join(OUT, "gm_motorway_junctions.csv"), "w", newline="", encoding="utf-8") as f:
+    w = csv.writer(f); w.writerow(["motorway", "junction", "name", "e", "n", "exits"])
+    for (road, ref), v in sorted(mj.items(), key=lambda kv: (kv[0][0], int(re.match(r"\d+", kv[0][1]).group()))):
+        ce, cn = sum(x[0] for x in v) / len(v), sum(x[1] for x in v) / len(v)
+        w.writerow([road, ref, next((x[2] for x in v if x[2]), ""), round(ce), round(cn), len(v)])
+print("motorway junctions", len(mj))

@@ -1,0 +1,59 @@
+motorway,junction,name,e,n,exits
+A627(M),1,Chadderton Roundabout,390575,406751,2
+A627(M),2,Slattocks Interchange,389625,408114,1
+A627(M),3,Thornham Interchange,389649,410042,2
+A627(M),4,,389053,411422,1
+M56,2,Sharston Interchange,383386,388780,1
+M56,3A,,382247,389205,2
+M56,3,,381991,388410,1
+M56,4,Wythenshawe,383342,388396,2
+M56,5,Airport,381369,386865,1
+M56,6,Hale Four Seasons,380230,384985,2
+M58,6,Orrell Interchange,353819,404542,2
+M6,24,Ashton Interchange,356636,399455,1
+M6,25,Bryn Interchange,356330,400777,1
+M6,26,Orrell Interchange,353815,404152,2
+M6,27,Shevington Interchange,354183,411006,1
+M60,1,Kingsway Interchange,387162,389918,3
+M60,2,Roscoe's,385842,389386,1
+M60,3,Kingsway Interchange,385609,389277,1
+M60,5,Princess Parkway Interchange,382538,390766,2
+M60,6,,380515,392249,2
+M60,8,Carrington Interchange,377551,394264,1
+M60,9,Lostock,377454,395692,2
+M60,10,Redclyffe,376775,396299,1
+M60,11,Peel Green Interchange,375388,397433,1
+M60,12,Eccles Interchange,375043,399035,2
+M60,13,Worsley Interchange,374621,399910,1
+M60,14,Wardley Interchange,376411,403116,1
+M60,15,Worsley Interchange,376209,402878,3
+M60,16,Clifton Junction,378340,403539,1
+M60,17,Whitefield Interchange,380916,404825,2
+M60,19,Rhodes Interchange,384410,404971,2
+M60,20,Alkrington Interchange,386163,404547,1
+M60,21,Broadway Interchange,389408,403147,2
+M60,22,Hollinwood Interchange,390575,402522,2
+M60,23,Snipe Interchange,392094,398336,2
+M60,24,Denton,391074,395087,1
+M60,25,Bredbury Interchange,391591,392042,2
+M60,26,Bredbury Scissors,391262,391547,1
+M60,27,Portwood Roundabout,389926,390943,1
+M602,1,Eccles Interchange,375431,399225,1
+M602,2,Gilda Brook Roundabout,378204,398811,2
+M602,3,Regent Road Roundabout,381177,398251,1
+M61,2,Worsley Braided Interchange,374425,404226,1
+M61,3,Kearsley Interchange,373777,404701,1
+M61,4,Watergate Lane Interchange,369881,405614,1
+M61,5,Hunger Hill Interchange,367632,406662,2
+M62,18,Simister Interchange,382718,405917,2
+M62,19,Heywood Interchange,386366,408884,2
+M62,20,Thornham Interchange,389610,410146,2
+M62,21,Milnrow Interchange,392701,411669,2
+M66,2,Heap Bridge Interchange,382098,410638,2
+M66,3,Pilsworth Interchange,382112,408800,1
+M66,18,Simister Interchange,383043,405622,1
+M67,1,,391158,395581,1
+M67,1A,,392146,395568,1
+M67,2,,393834,395478,1
+M67,3,,394870,395188,2
+M67,4,Mottram Roundabout,398395,395379,1

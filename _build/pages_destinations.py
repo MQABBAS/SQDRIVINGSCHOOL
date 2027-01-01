@@ -45,6 +45,9 @@ KINDS = collections.OrderedDict([
     ("roundabout", ("Named roundabouts and interchanges", "roundabout or interchange", "named roundabouts",
                     "On the approach: mirrors, signal, position, speed, look. Read the sign and pick your lane early. As a rule, use the left lane to turn left or go ahead and the right lane to turn right, unless signs or markings say otherwise, and signal left as you pass the exit before yours.",
                     "At the line, give way to traffic from the right, but keep moving if it is clear. Check the car in front has actually gone before you go: a driver who looks right and assumes is the classic roundabout bump. Highway Code rules 184 to 190 cover roundabouts.")),
+    ("mjunction", ("Motorway junctions", "motorway junction", "motorway junctions",
+                   "Joining: use the slip road to build speed to match the traffic in the left-hand lane, check your mirrors and blind spot, and merge into a gap without forcing anyone to brake. Do not stop at the end of a slip road unless there is no gap at all. Leaving: move to the left-hand lane in good time, signal at the 300-yard countdown marker, and do your slowing down on the slip road, not the motorway. Highway Code rules 259 and 270 to 272 cover joining and leaving.",
+                   "Check your speedometer on the exit slip road: after a long spell at 70 mph, 40 feels like walking pace. Learner drivers may use a motorway only with an approved driving instructor in a car fitted with dual controls, so this is a lesson to ask for once your dual carriageway driving is solid, or to book as a refresher after you pass.")),
 ])
 NAME_OK = {"retail": r"Retail|Shopping|Centre|Precinct|Arcade|Outlet|Arndale|Market|Square|Quays|Exchange|Middlebrook|Park$|Rock|Gate|Village",
            "work": r"Industrial|Trading|Business|Distribution|Trade|Commerce|Enterprise|Estate|Logistics|Technology|Science|Park$|Point$",
@@ -110,18 +113,23 @@ def _load(taken_xy):
                 groups.append([(x, y)])
         cands += [("roundabout", nm, sum(x for x, _ in g) / len(g), sum(y for _, y in g) / len(g)) for g in groups]
     cands.sort(key=lambda c: (0 if c[0] == "tram" else order[c[0]], c[1]))
+    for r in csv.DictReader(open(os.path.join(RD.HERE, "gm_motorway_junctions.csv"), encoding="utf-8")):
+        if not (r["motorway"] == "M66" and int(re.match(r"\d+", r["junction"]).group()) > 4):     # a mis-tagged exit
+            cands.append(("mjunction", f"{r['motorway']} Junction {r['junction']}", F(r["e"]), F(r["n"])))
     out, used = [], list(taken_xy)
     for k, nm, e, n in cands:
-        if any(math.hypot(x - e, y - n) <= (150 if k == "roundabout" else 300) for x, y in used) or any(o["norm"] == re.sub(r"^the ", "", nm.lower()) and o["kind"] == k and math.hypot(o["e"] - e, o["n"] - n) <= 1500 for o in out):
+        if (k != "mjunction" and any(math.hypot(x - e, y - n) <= (150 if k == "roundabout" else 300) for x, y in used)) or any(o["norm"] == re.sub(r"^the ", "", nm.lower()) and o["kind"] == k and math.hypot(o["e"] - e, o["n"] - n) <= 1500 for o in out):
             continue
         p = measure(nm, k, KINDS[k][1], KINDS[k][0], e, n, "", "", 250 if k == "roundabout" else 500)
         if p["council"] == "Greater Manchester" or not p["dist"]:
             continue
-        ok = (len(p["cols"]) >= 8 and len(p["streets"]) >= 3) if k == "roundabout" else (len(p["cols"]) >= (25 if k == "park" else 15) and len(p["streets"]) >= 8)
+        ok = len(p["cols"]) >= 10 if k == "mjunction" else (len(p["cols"]) >= 8 and len(p["streets"]) >= 3) if k == "roundabout" else (len(p["cols"]) >= (25 if k == "park" else 15) and len(p["streets"]) >= 8)
         if not ok:
             continue
         p["feat"] = count(e, n)
-        out.append(p); used.append((e, n))
+        out.append(p)
+        if k != "mjunction":
+            used.append((e, n))
     seen = collections.Counter((p["kind"] == "tram", p["slug"]) for p in out)
     for p in out:
         if seen[(p["kind"] == "tram", p["slug"])] > 1:
@@ -138,7 +146,7 @@ def _load(taken_xy):
 
 
 def path_of(p):
-    return {"tram": f"places/driving-lessons-near-{p['slug']}-metrolink-stop.html", "roundabout": f"junctions/{p['slug']}.html"}.get(p["kind"], f"places/driving-to-{p['slug']}.html")
+    return {"tram": f"places/driving-lessons-near-{p['slug']}-metrolink-stop.html", "roundabout": f"junctions/{p['slug']}.html", "mjunction": f"junctions/{p['slug']}.html"}.get(p["kind"], f"places/driving-to-{p['slug']}.html")
 
 
 def _feature_advice(ft):
@@ -165,7 +173,7 @@ def place_page(p, places, med, sector_paths, district_codes, road_pages, ward_pa
     rb = k == "roundabout"
     rng = "250 metres" if rb else "500 metres"
     full = f"{nm} Metrolink stop" if k == "tram" else nm
-    heading = {"tram": f"Driving lessons near {full}", "roundabout": f"{nm}: roads, traffic and collisions"}.get(k, f"Driving to {nm}")
+    heading = {"tram": f"Driving lessons near {full}", "roundabout": f"{nm}: roads, traffic and collisions", "mjunction": f"{nm}: joining, leaving and the roads around it"}.get(k, f"Driving to {nm}")
     yrs = sorted(f["cy"])
     centres = sorted(((RS.MILES((p["e"], p["n"]), (x["e"], x["n"])), c, x["name"]) for c, x in RS.CENTRES.items()))[:3]
     hoods = sorted(((RS.MILES((p["e"], p["n"]), (h["e"], h["n"])), c, h["name"]) for c, h in RS.HOODS.items()))[:4]
@@ -200,9 +208,9 @@ def place_page(p, places, med, sector_paths, district_codes, road_pages, ward_pa
 <p>OpenStreetMap and the national stop register show {tot_ft} mapped road feature{'' if tot_ft == 1 else 's'} and {ft['bus']} bus stops within 500 metres of {full}{f', most of them {busiest[1]}' if busiest[0] > tot_ft / 2 and tot_ft else ''}. The last column is the typical figure for the {len(same)} {plural} with a guide here.</p>
 <div style="overflow-x:auto" data-reveal="up"><table class="table"><thead><tr><th>Feature</th><th>Here</th><th>Typical</th></tr></thead><tbody>{ft_rows}</tbody></table></div>
 <p style="font-size:.9em">Mapped by volunteers, so a feature may be missing or out of date. Always drive to the signs and markings in front of you.</p>
-<h2>Streets within 400 metres</h2>
+{f"""<h2>Streets within 400 metres</h2>
 <p>Ordnance Survey lists {len(p['streets'])} named streets within 400 metres of {full}{', including:' if len(p['streets']) > 30 else ':'}</p>
-<p style="columns:2;column-gap:2em;font-size:.95em">{"<br>".join(p['streets'][:30])}</p>
+<p style="columns:2;column-gap:2em;font-size:.95em">{"<br>".join(p['streets'][:30])}</p>""" if p['streets'] else ''}
 {f'<h2>How busy the nearby roads are</h2><p>Department for Transport traffic counts within one kilometre, most recent year:</p><div style="overflow-x:auto" data-reveal="up"><table class="table"><thead><tr><th>Section</th><th>Vehicles a day</th></tr></thead><tbody>{pt_rows}</tbody></table></div>' if pt_rows else ''}
 <h2>Reported collisions within {rng}, {yrs[0]} to {yrs[-1]}</h2>
 <p>Police recorded <b>{f['n']}</b> injury collisions within {rng} of {full} in these years, {f['serious']} of them involving a death or serious injury. {f['dark']:.0f}% were in darkness, {f['wet']:.0f}% on a wet or damp road and {f['weekend']:.0f}% at a weekend. {stand} Busy places record more collisions because more people pass through, so read this as where to take care, not as a rating of the place.</p>
@@ -218,19 +226,22 @@ def place_page(p, places, med, sector_paths, district_codes, road_pages, ward_pa
 <ul>{"".join(f'<li><a href="../test-routes/{c}-driving-test-routes.html">{x}</a>: about {d:.1f} miles in a straight line</li>' for d, c, x in centres)}</ul>
 <h2>Lessons near {full}</h2>
 <p>We pick up from {'the stop' if k == 'tram' else 'any address nearby'}, for manual and automatic lessons at £35 an hour. Each skill you cover is marked in your free DriveSQ Student Portal.</p>
-<div class="hero__badges">{f'<a class="chip chip--red" href="../postcodes/{p["dist"].lower()}.html">Driving lessons in {p["dist"]}</a>' if p['dist'] in district_codes else ''}{"".join(f'<a class="chip" href="../driving-lessons/{c}.html">{h}</a>' for _, c, h in hoods)}{'<a class="chip" href="../knowledge/driving-with-trams-metrolink.html">Driving with trams</a>' if k == 'tram' else ''}{'<a class="chip" href="../research/greater-manchester-junction-collisions.html">Junction data</a>' if rb else ''}</div>
+<div class="hero__badges">{f'<a class="chip chip--red" href="../postcodes/{p["dist"].lower()}.html">Driving lessons in {p["dist"]}</a>' if p['dist'] in district_codes else ''}{"".join(f'<a class="chip" href="../driving-lessons/{c}.html">{h}</a>' for _, c, h in hoods)}{'<a class="chip" href="../knowledge/driving-with-trams-metrolink.html">Driving with trams</a>' if k == 'tram' else ''}{'<a class="chip" href="../research/greater-manchester-junction-collisions.html">Junction data</a>' if rb else ''}{'<a class="chip" href="../knowledge/m60-ring-road-guide.html">M60 ring road guide</a><a class="chip" href="../knowledge/smart-motorways-m60-m62.html">Smart motorways</a>' if k == 'mjunction' else ''}</div>
 {'<h3>Other guides nearby</h3><div class="hero__badges">' + "".join(f'<a class="chip" href="{rel(o)}">{o["name"] + (" Metrolink stop" if o["kind"] == "tram" else "")}</a>' for o in near_any) + '</div>' if near_any else ''}
 <p class="mt-2"><a href="../destinations.html">All destination guides →</a></p>"""
     faqs = [(f"What road features are near {full}?", f"Within 500 metres there are {ft['signals']} mapped traffic signal points, {ft['crossing_signals'] + ft['crossing_zebra']} signal or zebra crossings, {ft['mini_roundabout']} mini roundabouts, {ft['hump']} speed humps or tables and {ft['bus']} bus stops."),
             (f"Where are collisions recorded near {full}?", f"Police recorded {f['n']} injury collisions within {rng} between {yrs[0]} and {yrs[-1]}." + (f" The road with the most was the {top[0]}." if top else "")),
             (f"Which driving test centre is nearest to {full}?", f"{centres[0][2]}, about {centres[0][0]:.1f} miles away in a straight line, then {centres[1][2]}."),
-            (f"Can a driving lesson start near {full}?", "Yes. We pick up from any address nearby, at £35 an hour for manual or automatic.")]
+            ((f"Can a learner driver use {nm}?", "Only with an approved driving instructor in a car fitted with dual controls. Learners cannot drive on a motorway with family or friends.") if k == "mjunction" else
+             (f"Can a driving lesson start near {full}?", "Yes. We pick up from any address nearby, at £35 an hour for manual or automatic."))]
     stats = [(str(f["n"]), f"reported collisions within {rng}"), (str(ft["signals"]), "signal points within 500 m"), (str(ft["crossing_signals"] + ft["crossing_zebra"]), "crossings within 500 m"), ("£35", "per hour")]
     keys = [f"{full} is in {boro} ({p['dist']}).", f"{f['n']} reported collisions within {rng} in five years.", f"{tot_ft} mapped road features within 500 metres.", f"Nearest test centre: {centres[0][2]}."] + [t for t, _ in advice[:1]]
     desc = {"tram": f"Driving lessons near {full}, {boro}, from £35 an hour. The roads around the stop: signals, crossings, traffic counts and where collisions happen.",
+            "mjunction": f"{nm}, {boro}: the roads that meet there, traffic counts, collisions recorded within 500 metres, how to join and leave safely, and motorway lessons.",
             "roundabout": f"{nm}, {boro}: collisions recorded within 250 metres, the roads that meet there, nearby signals and crossings, the roundabout rules, and lessons from £35 an hour."}.get(
         k, f"Driving to {nm}, {boro}: the roads around it, signals and crossings nearby, traffic counts, where collisions happen, and driving lessons from £35 an hour.")
     cands = {"tram": [f"Driving Lessons near {nm} Metrolink Stop: Roads and Trams", f"Driving Lessons near {nm} Metrolink Stop"],
+             "mjunction": [f"{nm} ({boro}): Roads, Traffic and Collisions", f"{nm}: Roads, Traffic and Collisions"],
              "roundabout": [f"{nm}, {boro}: Roundabout Guide and Data", f"{nm}, {boro}: Roundabout Guide", f"{nm}: Roundabout Guide"]}.get(k, [f"Driving to {nm}, {boro}: Roads and Parking" if k in ("retail", "carpark") else f"Driving to {nm}, {boro}: Road Guide", f"Driving to {nm}, {boro}", f"Driving to {nm}"])
     title = next((t for t in cands if len(t) <= 62), cands[-1])
     return path, shell(path, title, KINDS[k][0], [("Destination guides", "destinations.html"), (full, path)], f"{heading}.", desc, stats, keys, body, faqs, SRC,
@@ -250,7 +261,7 @@ def all_pages(sector_index, district_codes, road_index, ward_index, taken_xy):
     med = {k: {key: statistics.median([o["feat"][key] for o in places if o["kind"] == k] or [0]) for key, _ in FEATS} for k in KINDS}
     out = dict(place_page(p, places, med, sector_paths, district_codes, road_pages, ward_paths) for p in places)
     groups = collections.OrderedDict((k, sorted((p for p in places if p["kind"] == k), key=lambda p: p["name"])) for k in KINDS)
-    body = f"""<p class="lead">{len(places)} guides to the roads around Greater Manchester's Metrolink stops, shopping centres, retail parks, business parks, venues, parks and named roundabouts. Each lists the signals, crossings, mini roundabouts and speed humps mapped nearby, with traffic counts and collision records.</p>
+    body = f"""<p class="lead">{len(places)} guides to the roads around Greater Manchester's Metrolink stops, shopping centres, retail parks, business parks, venues, parks, named roundabouts and motorway junctions. Each lists the signals, crossings, mini roundabouts and speed humps mapped nearby, with traffic counts and collision records.</p>
 {"".join(f'<h2>{KINDS[k][0]} ({len(ps)})</h2><div class="hero__badges">' + "".join(f'<a class="chip" href="{path_of(p)}">{p["name"]}</a>' for p in ps) + '</div>' for k, ps in groups.items() if ps)}
 <h2>How these are measured</h2>
 <p>Road features come from OpenStreetMap and bus and tram stops from the Department for Transport's national stop register, counted within 500 metres. Collisions are police-reported injury collisions from 2021 to 2025 in Department for Transport road safety data, within 500 metres (250 metres for a roundabout). Streets are from Ordnance Survey Open Names. A place needs at least 15 recorded collisions and 8 named streets to get a guide, and is left out when another guide already covers the same spot.</p>
