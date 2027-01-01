@@ -169,6 +169,11 @@ _dt, DTO_INDEX = DTO.all_pages(SECTOR_INDEX, {c[0] for c in CODES}, ROAD_INDEX, 
 assert not (set(_dt) & set(pages)), set(_dt) & set(pages)
 pages.update(_dt)
 pages["areas.html"] = pages["areas.html"].replace("</main>", '<section class="section--tight" id="driving-to-link"><div class="container"><div class="rx-method" data-reveal="up"><h3>Driving to a hospital, college, airport or test centre?</h3><p class="mb-0">' + str(len(DTO_INDEX)) + ' measured guides to the roads around them. <a href="driving-to.html">See the driving-to guides →</a></p></div></div></section></main>', 1)
+import pages_school_roads as SCHOOLS
+_sc, SCHOOL_INDEX = SCHOOLS.all_pages(SECTOR_INDEX, {c[0] for c in CODES}, ROAD_INDEX, WARD_INDEX, [(x[3], x[4]) for x in DTO_INDEX if x[2] == "college"])
+assert not (set(_sc) & set(pages)), set(_sc) & set(pages)
+pages.update(_sc)
+pages["areas.html"] = pages["areas.html"].replace("</main>", '<section class="section--tight" id="schools-link"><div class="container"><div class="rx-method" data-reveal="up"><h3>Driving past a school?</h3><p class="mb-0">School-run road guides for ' + str(len(SCHOOL_INDEX)) + ' secondary schools, with the rules for driving past one. <a href="schools.html">See the school road guides →</a></p></div></div></section></main>', 1)
 import pages_neighbourhoods as NHOOD
 _nh, NHOOD_INDEX = NHOOD.all_pages(SECTOR_INDEX, {c[0] for c in CODES}, ROAD_INDEX, WARD_INDEX)
 assert not (set(_nh) & set(pages)), set(_nh) & set(pages)

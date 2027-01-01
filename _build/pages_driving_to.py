@@ -181,4 +181,4 @@ def all_pages(sector_index, district_codes, road_index, ward_index):
                                    [f"{len(places)} guides, each measured from the place's own position.", "Sources: Ordnance Survey and the Department for Transport."], body, faqs, SRC,
                                    [("places.html", "Places", "Station guides", "Railway and bus stations."), ("roads.html", "Roads", "Road guides", "Every numbered road."), ("wards.html", "Wards", "Ward guides", "Road guides by council ward.")],
                                    side_title="Lessons near you", booking_heading="Book a lesson in 60 seconds", active="areas.html", side_html=SIDE)
-    return out, [(path_of(p), p["name"], p["kind"]) for p in places]
+    return out, [(path_of(p), p["name"], p["kind"], p["e"], p["n"]) for p in places]
