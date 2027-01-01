@@ -4810,5 +4810,135 @@
   "rule_src": "Highway Code · Rule 141",
   "duration": 30,
   "page_title": "A bus lane with times on the sign: when can you use it?"
+ },
+ {
+  "slug": "turning-right-across-a-dual",
+  "kind": "quiz",
+  "title": "Turning right. Across a dual carriageway. The gap in the middle is short.",
+  "tag": "Dual carriageways",
+  "caption": "",
+  "lines": [
+   "Turning right. Across a dual carriageway. The gap in the middle is short!",
+   "How do you cross?",
+   "Both halves at once!",
+   "Both halves in one go.",
+   "The middle is too short to protect your car.",
+   "Wait until both sides are clear.",
+   "A deep middle? Treat each half as its own road."
+  ],
+  "options": [
+   "Wait in the middle",
+   "Both halves at once",
+   "Go quickly"
+  ],
+  "answer": 1,
+  "rule": "Short gap: cross in one go",
+  "rule_src": "Highway Code · Rule 173",
+  "duration": 30,
+  "page_title": "Turning right across a dual carriageway: is the gap big enough?"
+ },
+ {
+  "slug": "joining-from-a-slip-road",
+  "kind": "quiz",
+  "title": "A slip road. Traffic on your right is doing sixty. The slip road is short.",
+  "tag": "Dual carriageways",
+  "caption": "",
+  "lines": [
+   "A slip road. Traffic on your right is doing sixty. The slip road is short!",
+   "What speed do you join at?",
+   "The speed of the traffic!",
+   "Match the traffic.",
+   "Use the slip road to build your speed.",
+   "Find a gap. Signal. Merge.",
+   "They have priority. Never force your way in."
+  ],
+  "options": [
+   "Slow, to be safe",
+   "The speed of the traffic",
+   "As fast as you can"
+  ],
+  "answer": 1,
+  "rule": "Match the speed, find a gap",
+  "rule_src": "Highway Code · Rule 259",
+  "duration": 30,
+  "page_title": "Joining from a short slip road: what speed?"
+ },
+ {
+  "slug": "leaving-a-dual-carriageway",
+  "kind": "quiz",
+  "title": "Your exit is coming up. You're doing sixty. Cars are behind you.",
+  "tag": "Dual carriageways",
+  "caption": "",
+  "lines": [
+   "Your exit is coming up. You're doing sixty. Cars are behind you!",
+   "When do you slow down?",
+   "On the slip road!",
+   "On the slip road.",
+   "Signal early. Keep your speed up.",
+   "Then brake once you are off.",
+   "Check your speedo. Fifty can feel like thirty."
+  ],
+  "options": [
+   "Before the slip road",
+   "On the slip road",
+   "After the junction"
+  ],
+  "answer": 1,
+  "rule": "Brake on the slip road",
+  "rule_src": "Highway Code · Rule 272",
+  "duration": 30,
+  "page_title": "Leaving a dual carriageway: when do you slow down?"
+ },
+ {
+  "slug": "countdown-markers",
+  "kind": "quiz",
+  "title": "A sign with three bars. Then two. Then one.",
+  "tag": "Dual carriageways",
+  "caption": "",
+  "lines": [
+   "A sign with three bars. Then two. Then one!",
+   "What are they counting?",
+   "Distance to the slip road!",
+   "The distance to the slip road.",
+   "Each bar is about a hundred yards.",
+   "Three. Two. One.",
+   "Mirrors and signal by the first one."
+  ],
+  "options": [
+   "Miles to the exit",
+   "Distance to the slip road",
+   "The speed limit"
+  ],
+  "answer": 1,
+  "rule": "Each bar = 100 yards",
+  "rule_src": "Highway Code · Traffic signs",
+  "duration": 30,
+  "page_title": "Three bars, two bars, one bar: what are they counting?"
+ },
+ {
+  "slug": "crawler-lane",
+  "kind": "quiz",
+  "title": "A long hill. An extra lane on the left. A lorry is struggling up it.",
+  "tag": "Dual carriageways",
+  "caption": "",
+  "lines": [
+   "A long hill. An extra lane on the left. A lorry is struggling up it!",
+   "Who is the lane for?",
+   "Slow vehicles!",
+   "Slow vehicles.",
+   "Use it if you are holding others up.",
+   "Watch for the signs. It ends at the top.",
+   "Expect them to merge back."
+  ],
+  "options": [
+   "Learners",
+   "Slow vehicles",
+   "Overtaking"
+  ],
+  "answer": 1,
+  "rule": "Crawler lane: slow vehicles",
+  "rule_src": "Highway Code · Rule 139",
+  "duration": 30,
+  "page_title": "A crawler lane on a hill: who is it for?"
  }
 ]
