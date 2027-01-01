@@ -4654,5 +4654,161 @@
   "rule_src": "Highway Code · Rule 244",
   "duration": 30,
   "page_title": "Two wheels on the pavement: is it allowed?"
+ },
+ {
+  "slug": "circle-triangle-rectangle",
+  "kind": "quiz",
+  "title": "Three signs. Three shapes. Each shape means something.",
+  "tag": "Road signs",
+  "caption": "",
+  "lines": [
+   "Three signs. Three shapes. Each shape means something!",
+   "Which shape gives an order?",
+   "Circle!",
+   "Circles give orders.",
+   "Triangles warn you.",
+   "Rectangles inform.",
+   "Know the shape before you can read the sign."
+  ],
+  "options": [
+   "Circle",
+   "Triangle",
+   "Rectangle"
+  ],
+  "answer": 0,
+  "rule": "Circles order. triangles warn.",
+  "rule_src": "Highway Code · Traffic signs",
+  "duration": 30,
+  "page_title": "Circle, triangle, rectangle: what does each shape tell you?"
+ },
+ {
+  "slug": "no-entry-or-no-vehicles",
+  "kind": "quiz",
+  "title": "Two red circles. One has a white bar. One is empty.",
+  "tag": "Road signs",
+  "caption": "",
+  "lines": [
+   "Two red circles. One has a white bar. One is empty!",
+   "Which one is no entry?",
+   "The white bar!",
+   "The white bar is no entry.",
+   "The empty circle means no vehicles.",
+   "Except a bicycle being pushed.",
+   "Either way, do not drive in."
+  ],
+  "options": [
+   "The white bar",
+   "The empty one",
+   "Both"
+  ],
+  "answer": 0,
+  "rule": "White bar = no entry",
+  "rule_src": "Highway Code · Traffic signs",
+  "duration": 30,
+  "page_title": "No entry or no vehicles: which sign is which?"
+ },
+ {
+  "slug": "clearway-sign",
+  "kind": "quiz",
+  "title": "A blue circle. A red cross. Your phone rings.",
+  "tag": "Road signs",
+  "caption": "",
+  "lines": [
+   "A blue circle. A red cross. Your phone rings!",
+   "Can you stop?",
+   "No!",
+   "No. It is a clearway.",
+   "No stopping on the main carriageway.",
+   "Not even to take a call.",
+   "Carry on to a safe place off the road."
+  ],
+  "options": [
+   "Yes, briefly",
+   "No",
+   "Only to park"
+  ],
+  "answer": 1,
+  "rule": "Clearway: no stopping",
+  "rule_src": "Highway Code · Rule 240",
+  "duration": 30,
+  "page_title": "The clearway sign: can you stop at all?"
+ },
+ {
+  "slug": "minimum-speed-sign",
+  "kind": "quiz",
+  "title": "A blue circle. A white number. It says thirty.",
+  "tag": "Road signs",
+  "caption": "",
+  "lines": [
+   "A blue circle. A white number. It says thirty!",
+   "What does it mean?",
+   "Minimum 30!",
+   "Minimum speed: 30.",
+   "Blue circles say what you must do.",
+   "Red rings say what you must not.",
+   "Slower only if it is not safe."
+  ],
+  "options": [
+   "Maximum 30",
+   "Minimum 30",
+   "Suggested 30"
+  ],
+  "answer": 1,
+  "rule": "Blue circle = minimum speed",
+  "rule_src": "Highway Code · Traffic signs",
+  "duration": 30,
+  "page_title": "A blue circle with a number: what does it mean?"
+ },
+ {
+  "slug": "priority-over-oncoming",
+  "kind": "quiz",
+  "title": "The road narrows. A sign with two arrows. A car is coming.",
+  "tag": "Road signs",
+  "caption": "",
+  "lines": [
+   "The road narrows. A sign with two arrows. A car is coming!",
+   "Who goes first?",
+   "The oncoming car!",
+   "They do.",
+   "The red ring is an order: give priority.",
+   "A blue rectangle version gives you priority.",
+   "Even then, check they are stopping."
+  ],
+  "options": [
+   "You",
+   "The oncoming car",
+   "Whoever is faster"
+  ],
+  "answer": 1,
+  "rule": "Red ring: give priority",
+  "rule_src": "Highway Code · Traffic signs",
+  "duration": 30,
+  "page_title": "Two arrows, one red: who has priority?"
+ },
+ {
+  "slug": "bus-lane-times",
+  "kind": "quiz",
+  "title": "A bus lane. The sign says Monday to Friday. It's Saturday.",
+  "tag": "Road signs",
+  "caption": "",
+  "lines": [
+   "A bus lane. The sign says Monday to Friday. It's Saturday!",
+   "Can you use it?",
+   "Yes!",
+   "Yes. Outside its hours, it is just a lane.",
+   "Inside the hours, keep out.",
+   "No times on the sign?",
+   "Then it runs all day."
+  ],
+  "options": [
+   "No, never",
+   "Yes",
+   "Only with passengers"
+  ],
+  "answer": 1,
+  "rule": "Check the times on the sign",
+  "rule_src": "Highway Code · Rule 141",
+  "duration": 30,
+  "page_title": "A bus lane with times on the sign: when can you use it?"
  }
 ]
