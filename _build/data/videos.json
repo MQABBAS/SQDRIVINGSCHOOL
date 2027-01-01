@@ -4498,5 +4498,161 @@
   "rule_src": "Highway Code · Animals",
   "duration": 30,
   "page_title": "One deer crosses the road: what do you expect next?"
+ },
+ {
+  "slug": "double-yellow-lines",
+  "kind": "quiz",
+  "title": "Double yellow lines. Your friend needs dropping off. Right here. Right now.",
+  "tag": "Parking",
+  "caption": "",
+  "lines": [
+   "Double yellow lines. Your friend needs dropping off. Right here. Right now!",
+   "Can you stop?",
+   "Yes, to drop off!",
+   "Yes. Just to let a passenger out.",
+   "Double yellows mean no waiting.",
+   "So no parking. Drop and go.",
+   "Not if kerb marks ban loading."
+  ],
+  "options": [
+   "No, never",
+   "Yes, to drop off",
+   "Yes, all day"
+  ],
+  "answer": 1,
+  "rule": "No waiting at any time",
+  "rule_src": "Highway Code · Rule 238",
+  "duration": 30,
+  "page_title": "Double yellow lines: can you stop to drop someone off?"
+ },
+ {
+  "slug": "single-yellow-line",
+  "kind": "quiz",
+  "title": "A single yellow line. A perfect parking space. It's Sunday afternoon.",
+  "tag": "Parking",
+  "caption": "",
+  "lines": [
+   "A single yellow line. A perfect parking space. It's Sunday afternoon!",
+   "Can you park?",
+   "Check the sign!",
+   "Check the sign.",
+   "The line only applies at the times shown.",
+   "Outside those times, you can park.",
+   "No sign nearby? Look for a zone sign."
+  ],
+  "options": [
+   "Never",
+   "Check the sign",
+   "Always"
+  ],
+  "answer": 1,
+  "rule": "The sign gives the times",
+  "rule_src": "Highway Code · Rule 238",
+  "duration": 30,
+  "page_title": "Single yellow line: when can you park?"
+ },
+ {
+  "slug": "parking-at-night",
+  "kind": "quiz",
+  "title": "Night time. A space on the other side. You pull in facing the traffic.",
+  "tag": "Parking",
+  "caption": "",
+  "lines": [
+   "Night time. A space on the other side. You pull in facing the traffic!",
+   "Is that allowed?",
+   "No!",
+   "No. Not on a road at night.",
+   "Park facing with the traffic.",
+   "Your rear reflectors then face drivers.",
+   "A marked parking bay is the exception."
+  ],
+  "options": [
+   "Yes",
+   "No",
+   "Only with lights on"
+  ],
+  "answer": 1,
+  "rule": "At night, face with traffic",
+  "rule_src": "Highway Code · Rule 248",
+  "duration": 30,
+  "page_title": "Parking at night: which way must the car face?"
+ },
+ {
+  "slug": "zigzag-lines",
+  "kind": "quiz",
+  "title": "Zigzag lines by a crossing. You only need ten seconds. Just to drop someone off.",
+  "tag": "Parking",
+  "caption": "",
+  "lines": [
+   "Zigzag lines by a crossing. You only need ten seconds. Just to drop someone off!",
+   "Can you stop?",
+   "No, never!",
+   "No. Not even for a second.",
+   "Your car hides people about to cross.",
+   "And hides you from them.",
+   "No overtaking on them either."
+  ],
+  "options": [
+   "Yes, briefly",
+   "No, never",
+   "Yes, with hazards on"
+  ],
+  "answer": 1,
+  "rule": "Never stop on zigzags",
+  "rule_src": "Highway Code · Rule 191",
+  "duration": 30,
+  "page_title": "Zigzag lines by a crossing: can you stop for a second?"
+ },
+ {
+  "slug": "dropped-kerb",
+  "kind": "quiz",
+  "title": "A dropped kerb. Outside someone's drive. You'll only be five minutes.",
+  "tag": "Parking",
+  "caption": "",
+  "lines": [
+   "A dropped kerb. Outside someone's drive. You'll only be five minutes!",
+   "Can you park across it?",
+   "No!",
+   "No.",
+   "You block their drive.",
+   "Some dropped kerbs are for wheelchair users.",
+   "Do not block those either."
+  ],
+  "options": [
+   "Yes, briefly",
+   "No",
+   "Only at night"
+  ],
+  "answer": 1,
+  "rule": "Do not block a dropped kerb",
+  "rule_src": "Highway Code · Rule 243",
+  "duration": 30,
+  "page_title": "A dropped kerb outside a house: can you park across it?"
+ },
+ {
+  "slug": "parking-on-the-pavement",
+  "kind": "quiz",
+  "title": "A narrow street. You park with two wheels on the pavement. Everyone does it.",
+  "tag": "Parking",
+  "caption": "",
+  "lines": [
+   "A narrow street. You park with two wheels on the pavement. Everyone does it!",
+   "Is it allowed?",
+   "Not unless signs say so!",
+   "Not unless signs allow it.",
+   "In London, it is against the law.",
+   "It blocks wheelchairs, prams and people.",
+   "Find a space on the road."
+  ],
+  "options": [
+   "Yes, always",
+   "Not unless signs say so",
+   "Only on Sundays"
+  ],
+  "answer": 1,
+  "rule": "Keep off the pavement",
+  "rule_src": "Highway Code · Rule 244",
+  "duration": 30,
+  "page_title": "Two wheels on the pavement: is it allowed?"
  }
 ]
