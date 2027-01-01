@@ -169,6 +169,11 @@ _dt, DTO_INDEX = DTO.all_pages(SECTOR_INDEX, {c[0] for c in CODES}, ROAD_INDEX, 
 assert not (set(_dt) & set(pages)), set(_dt) & set(pages)
 pages.update(_dt)
 pages["areas.html"] = pages["areas.html"].replace("</main>", '<section class="section--tight" id="driving-to-link"><div class="container"><div class="rx-method" data-reveal="up"><h3>Driving to a hospital, college, airport or test centre?</h3><p class="mb-0">' + str(len(DTO_INDEX)) + ' measured guides to the roads around them. <a href="driving-to.html">See the driving-to guides →</a></p></div></div></section></main>', 1)
+import pages_junctions as JUNCTIONS
+_jp = JUNCTIONS.all_pages(ROAD_INDEX)
+assert not (set(_jp) & set(pages)), set(_jp) & set(pages)
+pages.update(_jp)
+pages["roads.html"] = pages["roads.html"].replace("</main>", '<section class="section--tight" id="junctions-link"><div class="container"><div class="rx-method" data-reveal="up"><h3>Junctions and roundabouts</h3><p class="mb-0">Where collisions happen by junction type, and where numbered roads meet. <a href="research/greater-manchester-junction-collisions.html">See the junction data →</a></p></div></div></section></main>', 1)
 import pages_school_roads as SCHOOLS
 _sc, SCHOOL_INDEX = SCHOOLS.all_pages(SECTOR_INDEX, {c[0] for c in CODES}, ROAD_INDEX, WARD_INDEX, [(x[3], x[4]) for x in DTO_INDEX if x[2] == "college"])
 assert not (set(_sc) & set(pages)), set(_sc) & set(pages)
