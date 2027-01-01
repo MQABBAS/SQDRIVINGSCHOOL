@@ -1,0 +1,3177 @@
+{
+"abbey-hills-road-oldham": [
+"Abbey Hills Road",
+394397,
+403644
+],
+"ack-lane-east-stockport": [
+"Ack Lane East",
+388758,
+384864
+],
+"adswood-road-stockport": [
+"Adswood Road",
+388373,
+387816
+],
+"agecroft-road-salford": [
+"Agecroft Road",
+380026,
+401600
+],
+"ainsworth-road-bury-bl8": [
+"Ainsworth Road",
+378759,
+410654
+],
+"ainsworth-road-bury-m26": [
+"Ainsworth Road",
+377817,
+408182
+],
+"alan-turing-way-manchester": [
+"Alan Turing Way",
+387075,
+398400
+],
+"albert-road-bolton": [
+"Albert Road",
+373554,
+405667
+],
+"albert-road-manchester": [
+"Albert Road",
+387124,
+394145
+],
+"albert-royds-street-rochdale": [
+"Albert Royds Street",
+391197,
+414121
+],
+"albion-way-salford": [
+"Albion Way",
+381646,
+398461
+],
+"alexandra-road-manchester": [
+"Alexandra Road",
+383339,
+395683
+],
+"alexandra-road-south-manchester": [
+"Alexandra Road South",
+383369,
+394422
+],
+"altrincham-road-manchester": [
+"Altrincham Road",
+381838,
+389091
+],
+"angouleme-way-bury": [
+"Angouleme Way",
+380480,
+410541
+],
+"anson-road-manchester": [
+"Anson Road",
+385756,
+395537
+],
+"ardwick-green-south-manchester": [
+"Ardwick Green South",
+385167,
+397184
+],
+"argyle-street-rochdale": [
+"Argyle Street",
+384266,
+410268
+],
+"ashburton-road-west-trafford": [
+"Ashburton Road West",
+377708,
+397266
+],
+"ashley-road-trafford": [
+"Ashley Road",
+376973,
+386639
+],
+"ashton-new-road-manchester": [
+"Ashton New Road",
+387317,
+398403
+],
+"ashton-old-road-manchester": [
+"Ashton Old Road",
+387710,
+397474
+],
+"ashton-road-east-oldham": [
+"Ashton Road East",
+390537,
+401395
+],
+"ashton-road-oldham": [
+"Ashton Road",
+392702,
+403197
+],
+"ashton-road-stockport": [
+"Ashton Road",
+392093,
+392276
+],
+"ashton-road-tameside-m34": [
+"Ashton Road",
+392432,
+395847
+],
+"ashton-road-tameside-sk14": [
+"Ashton Road",
+395214,
+396017
+],
+"atherleigh-way-wigan": [
+"Atherleigh Way",
+365222,
+400382
+],
+"atherton-road-wigan": [
+"Atherton Road",
+362874,
+403613
+],
+"audenshaw-road-tameside": [
+"Audenshaw Road",
+391682,
+397453
+],
+"bamford-road-rochdale": [
+"Bamford Road",
+385420,
+411482
+],
+"barlow-moor-road-manchester": [
+"Barlow Moor Road",
+382685,
+392660
+],
+"barlow-road-manchester": [
+"Barlow Road",
+388270,
+394352
+],
+"barrington-road-trafford": [
+"Barrington Road",
+376886,
+388477
+],
+"barton-dock-road-trafford": [
+"Barton Dock Road",
+377603,
+396463
+],
+"barton-lane-salford": [
+"Barton Lane",
+377002,
+398004
+],
+"barton-road-salford": [
+"Barton Road",
+376494,
+397883
+],
+"barton-road-trafford-m32": [
+"Barton Road",
+378640,
+394971
+],
+"barton-road-trafford-m41": [
+"Barton Road",
+376351,
+396096
+],
+"beaumont-road-bolton": [
+"Beaumont Road",
+368105,
+408319
+],
+"beech-hill-avenue-wigan": [
+"Beech Hill Avenue",
+356778,
+407147
+],
+"bell-lane-bury": [
+"Bell Lane",
+381325,
+411223
+],
+"belmont-road-bolton": [
+"Belmont Road",
+371243,
+412117
+],
+"bentcliffe-way-salford": [
+"Bentcliffe Way",
+377880,
+398402
+],
+"bickershaw-lane-wigan": [
+"Bickershaw Lane",
+361846,
+402141
+],
+"billinge-road-wigan": [
+"Billinge Road",
+355763,
+404036
+],
+"birch-lane-tameside": [
+"Birch Lane",
+394841,
+397407
+],
+"birch-road-rochdale": [
+"Birch Road",
+391703,
+416137
+],
+"birchfields-road-manchester": [
+"Birchfields Road",
+386352,
+394414
+],
+"bird-hall-lane-stockport": [
+"Bird Hall Lane",
+387772,
+388683
+],
+"blackburn-road-bolton": [
+"Blackburn Road",
+371340,
+412435
+],
+"blackfriars-road-salford": [
+"Blackfriars Road",
+383234,
+398978
+],
+"blackley-new-road-manchester": [
+"Blackley New Road",
+384595,
+403065
+],
+"blackrod-bypass-road-bolton": [
+"Blackrod Bypass Road",
+362170,
+410497
+],
+"block-lane-oldham": [
+"Block Lane",
+390891,
+404265
+],
+"bolton-road-bolton": [
+"Bolton Road",
+374585,
+405217
+],
+"bolton-road-bury": [
+"Bolton Road",
+379237,
+410547
+],
+"bolton-road-bury-bl8": [
+"Bolton Road",
+376636,
+415015
+],
+"bolton-road-bury-m26": [
+"Bolton Road",
+377187,
+407441
+],
+"bolton-road-rochdale": [
+"Bolton Road",
+387893,
+411762
+],
+"bolton-road-salford": [
+"Bolton Road",
+379960,
+400222
+],
+"bolton-road-salford-m27": [
+"Bolton Road",
+378903,
+401625
+],
+"bolton-road-salford-m28": [
+"Bolton Road",
+373611,
+403474
+],
+"bolton-road-west-bury": [
+"Bolton Road West",
+378186,
+415551
+],
+"bolton-road-wigan": [
+"Bolton Road",
+358767,
+400166
+],
+"bolton-road-wigan-m46": [
+"Bolton Road",
+368253,
+403568
+],
+"bolton-street-bury": [
+"Bolton Street",
+379960,
+410901
+],
+"bolton-street-bury-bl0": [
+"Bolton Street",
+378958,
+416630
+],
+"boyds-walk-tameside": [
+"Boyds Walk",
+394543,
+397484
+],
+"bradford-road-bolton": [
+"Bradford Road",
+372229,
+406934
+],
+"bradford-road-manchester": [
+"Bradford Road",
+386360,
+399131
+],
+"bradford-street-bolton": [
+"Bradford Street",
+372435,
+408990
+],
+"bradshaw-road-bolton": [
+"Bradshaw Road",
+373737,
+413111
+],
+"bradshawgate-bolton": [
+"Bradshawgate",
+371913,
+409005
+],
+"bramhall-lane-south-stockport": [
+"Bramhall Lane South",
+389311,
+385582
+],
+"bramhall-lane-stockport": [
+"Bramhall Lane",
+389807,
+387782
+],
+"brandlesholme-road-bury": [
+"Brandlesholme Road",
+379321,
+412331
+],
+"bridgeman-street-bolton": [
+"Bridgeman Street",
+371269,
+408046
+],
+"bridgewater-road-salford": [
+"Bridgewater Road",
+373532,
+402813
+],
+"bridgewater-way-trafford": [
+"Bridgewater Way",
+381922,
+396646
+],
+"brinnington-road-stockport": [
+"Brinnington Road",
+391078,
+391971
+],
+"briscoe-lane-manchester": [
+"Briscoe Lane",
+387341,
+399717
+],
+"broad-road-trafford": [
+"Broad Road",
+379508,
+392050
+],
+"broad-street-salford": [
+"Broad Street",
+380976,
+399488
+],
+"broadstone-road-stockport": [
+"Broadstone Road",
+389054,
+393037
+],
+"broadway-oldham": [
+"Broadway",
+390111,
+404490
+],
+"broadway-salford": [
+"Broadway",
+380405,
+397654
+],
+"brooklands-road-trafford": [
+"Brooklands Road",
+378986,
+390291
+],
+"broom-lane-manchester": [
+"Broom Lane",
+387855,
+393896
+],
+"broughton-lane-salford": [
+"Broughton Lane",
+383193,
+399893
+],
+"brownley-road-manchester": [
+"Brownley Road",
+383049,
+387698
+],
+"brunswick-street-manchester": [
+"Brunswick Street",
+385054,
+396874
+],
+"bryn-road-wigan": [
+"Bryn Road",
+357711,
+400354
+],
+"buckley-lane-bolton": [
+"Buckley Lane",
+373304,
+405074
+],
+"burnley-lane-oldham": [
+"Burnley Lane",
+390492,
+406607
+],
+"burnley-lane-oldham-ol9": [
+"Burnley Lane",
+391058,
+406228
+],
+"burton-road-manchester": [
+"Burton Road",
+384323,
+392599
+],
+"bury-and-bolton-road-bury": [
+"Bury and Bolton Road",
+377643,
+409533
+],
+"bury-new-road-bolton": [
+"Bury New Road",
+372329,
+409370
+],
+"bury-new-road-bury": [
+"Bury New Road",
+381761,
+403184
+],
+"bury-new-road-bury-bl2": [
+"Bury New Road",
+375719,
+409099
+],
+"bury-new-road-rochdale": [
+"Bury New Road",
+383255,
+410682
+],
+"bury-old-road-bury": [
+"Bury Old Road",
+382392,
+403582
+],
+"bury-road-bolton": [
+"Bury Road",
+374198,
+409399
+],
+"bury-road-bury": [
+"Bury Road",
+378164,
+412435
+],
+"bury-road-rochdale": [
+"Bury Road",
+387690,
+412879
+],
+"buxton-road-stockport": [
+"Buxton Road",
+390905,
+388113
+],
+"buxton-road-stockport-sk6": [
+"Buxton Road",
+395172,
+385311
+],
+"cambridge-street-manchester": [
+"Cambridge Street",
+384007,
+397167
+],
+"camp-street-salford": [
+"Camp Street",
+382626,
+400132
+],
+"carrington-road-stockport": [
+"Carrington Road",
+390508,
+391029
+],
+"cavendish-street-tameside": [
+"Cavendish Street",
+393578,
+398817
+],
+"chadderton-way-oldham": [
+"Chadderton Way",
+391459,
+406092
+],
+"chamber-road-oldham": [
+"Chamber Road",
+391755,
+403603
+],
+"chapel-lane-manchester": [
+"Chapel Lane",
+385042,
+403276
+],
+"chapel-road-oldham": [
+"Chapel Road",
+391100,
+402968
+],
+"chapel-street-salford": [
+"Chapel Street",
+383164,
+398623
+],
+"chapel-street-wigan": [
+"Chapel Street",
+366549,
+399812
+],
+"chapeltown-road-bolton": [
+"Chapeltown Road",
+372913,
+413710
+],
+"chapman-street-manchester": [
+"Chapman Street",
+388855,
+396324
+],
+"charlestown-road-manchester": [
+"Charlestown Road",
+386770,
+402927
+],
+"cheadle-road-stockport": [
+"Cheadle Road",
+386651,
+387246
+],
+"cheetham-hill-road-manchester": [
+"Cheetham Hill Road",
+384247,
+400293
+],
+"cheetham-hill-road-tameside": [
+"Cheetham Hill Road",
+395247,
+397218
+],
+"chequerbent-roundabout-bolton": [
+"Chequerbent Roundabout",
+367116,
+406179
+],
+"chester-road-stockport": [
+"Chester Road",
+389626,
+383104
+],
+"chester-road-trafford": [
+"Chester Road",
+380880,
+395558
+],
+"chorley-new-road-bolton": [
+"Chorley New Road",
+366741,
+409968
+],
+"chorley-old-road-bolton": [
+"Chorley Old Road",
+369341,
+410306
+],
+"chorley-old-road-bolton-bl6": [
+"Chorley Old Road",
+365451,
+411413
+],
+"chorley-road-bolton": [
+"Chorley Road",
+360754,
+411907
+],
+"chorley-road-bolton-bl5": [
+"Chorley Road",
+363968,
+408167
+],
+"chorley-road-salford": [
+"Chorley Road",
+377550,
+401758
+],
+"chorley-road-wigan": [
+"Chorley Road",
+357894,
+409904
+],
+"chorlton-road-manchester": [
+"Chorlton Road",
+382975,
+396706
+],
+"church-lane-wigan": [
+"Church Lane",
+362020,
+397133
+],
+"church-road-stockport": [
+"Church Road",
+384324,
+388342
+],
+"church-road-trafford": [
+"Church Road",
+375558,
+394151
+],
+"church-street-bolton": [
+"Church Street",
+374995,
+407344
+],
+"church-street-bolton-bl5": [
+"Church Street",
+365352,
+406533
+],
+"church-street-rochdale": [
+"Church Street",
+393742,
+416344
+],
+"city-road-wigan": [
+"City Road",
+354876,
+405654
+],
+"clark-way-tameside": [
+"Clark Way",
+394796,
+395176
+],
+"clayton-lane-manchester": [
+"Clayton Lane",
+387782,
+398068
+],
+"cleggs-lane-salford": [
+"Cleggs Lane",
+372433,
+404377
+],
+"compstall-road-stockport": [
+"Compstall Road",
+395306,
+390954
+],
+"copster-hill-road-oldham": [
+"Copster Hill Road",
+392412,
+403574
+],
+"corporation-road-tameside": [
+"Corporation Road",
+391971,
+396487
+],
+"councillor-lane-stockport": [
+"Councillor Lane",
+387159,
+388260
+],
+"crescent-road-manchester": [
+"Crescent Road",
+384494,
+401764
+],
+"crescent-road-tameside": [
+"Crescent Road",
+394145,
+398309
+],
+"crescent-salford": [
+"Crescent",
+382159,
+398613
+],
+"cricketers-way-bolton": [
+"Cricketers Way",
+365524,
+405715
+],
+"crofts-bank-road-trafford": [
+"Crofts Bank Road",
+376533,
+395184
+],
+"crompton-way-bolton": [
+"Crompton Way",
+372720,
+410923
+],
+"crompton-way-oldham": [
+"Crompton Way",
+393752,
+408893
+],
+"cromwell-road-salford": [
+"Cromwell Road",
+381835,
+400137
+],
+"crookilley-way-stockport": [
+"Crookilley Way",
+391016,
+391482
+],
+"cross-lane-salford": [
+"Cross Lane",
+381618,
+398674
+],
+"cross-street-trafford": [
+"Cross Street",
+378685,
+392435
+],
+"crown-lane-bolton": [
+"Crown Lane",
+363054,
+411328
+],
+"dane-road-trafford": [
+"Dane Road",
+379726,
+392448
+],
+"darlington-street-east-wigan": [
+"Darlington Street East",
+359074,
+405434
+],
+"darnton-road-tameside": [
+"Darnton Road",
+395395,
+399351
+],
+"darwen-road-bolton": [
+"Darwen Road",
+372006,
+413534
+],
+"de-havilland-way-bolton": [
+"De Havilland Way",
+364947,
+409431
+],
+"deane-church-lane-bolton": [
+"Deane Church Lane",
+369697,
+407727
+],
+"deane-road-bolton": [
+"Deane Road",
+370786,
+408592
+],
+"deansgate-manchester": [
+"Deansgate",
+383571,
+398069
+],
+"delaunays-road-manchester": [
+"Delaunays Road",
+384684,
+402498
+],
+"denton-lane-oldham": [
+"Denton Lane",
+390444,
+404474
+],
+"derby-street-bolton": [
+"Derby Street",
+371045,
+408288
+],
+"derby-street-manchester": [
+"Derby Street",
+383661,
+399980
+],
+"devonshire-street-north-manchester": [
+"Devonshire Street North",
+385770,
+397125
+],
+"dialstone-lane-stockport": [
+"Dialstone Lane",
+391328,
+388264
+],
+"dickenson-road-manchester": [
+"Dickenson Road",
+386078,
+395274
+],
+"didsbury-road-stockport": [
+"Didsbury Road",
+387281,
+390567
+],
+"dooley-lane-stockport": [
+"Dooley Lane",
+393699,
+389160
+],
+"dowson-road-tameside": [
+"Dowson Road",
+395032,
+394014
+],
+"drake-street-rochdale": [
+"Drake Street",
+389740,
+413022
+],
+"droylsden-road-manchester": [
+"Droylsden Road",
+388516,
+400359
+],
+"droylsden-road-tameside": [
+"Droylsden Road",
+391061,
+398011
+],
+"dukinfield-road-tameside": [
+"Dukinfield Road",
+394320,
+395712
+],
+"dumers-lane-bury": [
+"Dumers Lane",
+380081,
+408192
+],
+"dunham-road-trafford": [
+"Dunham Road",
+375575,
+387361
+],
+"dunham-road-trafford-wa13": [
+"Dunham Road",
+371676,
+388968
+],
+"east-lancashire-road-wigan": [
+"East Lancashire Road",
+370698,
+399896
+],
+"eccles-new-road-salford": [
+"Eccles New Road",
+379847,
+398393
+],
+"eccles-old-road-salford": [
+"Eccles Old Road",
+379906,
+399426
+],
+"edenfield-road-rochdale": [
+"Edenfield Road",
+386427,
+414420
+],
+"edge-lane-trafford": [
+"Edge Lane",
+380397,
+394197
+],
+"edgeley-road-stockport": [
+"Edgeley Road",
+387782,
+389238
+],
+"edinburgh-way-rochdale": [
+"Edinburgh Way",
+388890,
+411700
+],
+"edward-street-oldham": [
+"Edward Street",
+391282,
+404449
+],
+"elizabeth-street-manchester": [
+"Elizabeth Street",
+384073,
+400369
+],
+"ellenbrook-road-salford": [
+"Ellenbrook Road",
+372852,
+400937
+],
+"enfield-street-wigan": [
+"Enfield Street",
+355472,
+404276
+],
+"entwisle-road-rochdale": [
+"Entwisle Road",
+390442,
+413739
+],
+"eskrick-street-bolton": [
+"Eskrick Street",
+370739,
+410607
+],
+"fairfield-road-tameside": [
+"Fairfield Road",
+389696,
+397624
+],
+"fairfield-street-manchester": [
+"Fairfield Street",
+385286,
+397691
+],
+"featherstall-road-north-oldham": [
+"Featherstall Road North",
+391769,
+405679
+],
+"featherstall-road-south-oldham": [
+"Featherstall Road South",
+391506,
+404715
+],
+"fifth-avenue-trafford": [
+"Fifth Avenue",
+379360,
+396578
+],
+"finney-lane-stockport": [
+"Finney Lane",
+384804,
+386028
+],
+"firs-lane-wigan": [
+"Firs Lane",
+364407,
+400257
+],
+"firs-road-trafford": [
+"Firs Road",
+376966,
+392142
+],
+"firsway-trafford": [
+"Firsway",
+376200,
+391287
+],
+"fleet-street-wigan": [
+"Fleet Street",
+354715,
+404872
+],
+"fletcher-street-bolton": [
+"Fletcher Street",
+371397,
+408336
+],
+"flixton-road-trafford": [
+"Flixton Road",
+375267,
+394573
+],
+"floatshall-road-manchester": [
+"Floatshall Road",
+381017,
+388871
+],
+"folds-road-bolton": [
+"Folds Road",
+372174,
+409760
+],
+"foxdenton-lane-oldham": [
+"Foxdenton Lane",
+389631,
+404523
+],
+"frederick-road-salford": [
+"Frederick Road",
+381772,
+399450
+],
+"frederick-street-oldham": [
+"Frederick Street",
+391811,
+403711
+],
+"frog-lane-wigan": [
+"Frog Lane",
+357588,
+405906
+],
+"garners-lane-stockport": [
+"Garners Lane",
+389507,
+388222
+],
+"gatley-road-stockport": [
+"Gatley Road",
+385050,
+388418
+],
+"george-lane-stockport": [
+"George Lane",
+393360,
+391512
+],
+"george-richards-way-trafford": [
+"George Richards Way",
+376024,
+389143
+],
+"gidlow-lane-wigan": [
+"Gidlow Lane",
+357480,
+406426
+],
+"gilda-brook-road-salford": [
+"Gilda Brook Road",
+378148,
+398546
+],
+"glodwick-road-oldham": [
+"Glodwick Road",
+393708,
+404770
+],
+"golborne-road-wigan": [
+"Golborne Road",
+359039,
+399591
+],
+"gorton-road-stockport": [
+"Gorton Road",
+389608,
+394345
+],
+"grafton-street-manchester": [
+"Grafton Street",
+385037,
+396390
+],
+"great-ancoats-street-manchester": [
+"Great Ancoats Street",
+385148,
+398270
+],
+"great-bridgewater-street-manchester": [
+"Great Bridgewater Street",
+383719,
+397630
+],
+"great-cheetham-street-east-salford": [
+"Great Cheetham Street East",
+383177,
+400722
+],
+"great-cheetham-street-west-salford": [
+"Great Cheetham Street West",
+382673,
+400505
+],
+"great-clowes-street-salford": [
+"Great Clowes Street",
+382741,
+400306
+],
+"great-ducie-street-manchester": [
+"Great Ducie Street",
+383754,
+399186
+],
+"great-portwood-street-stockport": [
+"Great Portwood Street",
+389995,
+390856
+],
+"great-stone-road-trafford": [
+"Great Stone Road",
+380926,
+395296
+],
+"green-lane-bolton": [
+"Green Lane",
+372630,
+407095
+],
+"greenacres-road-oldham": [
+"Greenacres Road",
+394455,
+405452
+],
+"greengate-manchester": [
+"Greengate",
+388476,
+403921
+],
+"greenheys-lane-west-manchester": [
+"Greenheys Lane West",
+383659,
+396246
+],
+"greenside-lane-tameside": [
+"Greenside Lane",
+390300,
+398450
+],
+"greenside-street-manchester": [
+"Greenside Street",
+388059,
+397847
+],
+"greenwood-road-manchester": [
+"Greenwood Road",
+382135,
+388229
+],
+"grimshaw-lane-rochdale": [
+"Grimshaw Lane",
+388292,
+405199
+],
+"guide-lane-tameside": [
+"Guide Lane",
+392572,
+397112
+],
+"hale-road-trafford": [
+"Hale Road",
+378550,
+386349
+],
+"half-edge-lane-salford": [
+"Half Edge Lane",
+377916,
+399149
+],
+"halifax-road-rochdale": [
+"Halifax Road",
+391202,
+415036
+],
+"hall-lane-wigan": [
+"Hall Lane",
+361932,
+406519
+],
+"hall-street-stockport": [
+"Hall Street",
+390503,
+390025
+],
+"halliwell-road-bolton": [
+"Halliwell Road",
+370951,
+410789
+],
+"hart-road-manchester": [
+"Hart Road",
+384622,
+394377
+],
+"hathersage-road-manchester": [
+"Hathersage Road",
+385509,
+395899
+],
+"hattersley-road-west-tameside": [
+"Hattersley Road West",
+397477,
+394581
+],
+"hayeswater-road-trafford": [
+"Hayeswater Road",
+376235,
+395523
+],
+"heaton-moor-road-stockport": [
+"Heaton Moor Road",
+388011,
+391882
+],
+"hempshaw-lane-stockport": [
+"Hempshaw Lane",
+390496,
+389454
+],
+"heron-street-oldham": [
+"Heron Street",
+391524,
+403336
+],
+"heyside-oldham": [
+"Heyside",
+393307,
+407457
+],
+"heywood-old-road-rochdale": [
+"Heywood Old Road",
+384898,
+407041
+],
+"heywood-street-bury": [
+"Heywood Street",
+381117,
+410495
+],
+"higginshaw-lane-oldham": [
+"Higginshaw Lane",
+393201,
+406875
+],
+"high-barn-street-oldham": [
+"High Barn Street",
+392243,
+407788
+],
+"high-lane-manchester": [
+"High Lane",
+381602,
+393728
+],
+"high-street-oldham": [
+"High Street",
+399673,
+405840
+],
+"high-street-wigan": [
+"High Street",
+360487,
+397893
+],
+"higher-ardwick-manchester": [
+"Higher Ardwick",
+385455,
+397184
+],
+"higher-bridge-street-bolton": [
+"Higher Bridge Street",
+371669,
+409896
+],
+"higher-cambridge-street-manchester": [
+"Higher Cambridge Street",
+384245,
+396724
+],
+"higher-lane-bury": [
+"Higher Lane",
+380408,
+405604
+],
+"highfield-road-bolton": [
+"Highfield Road",
+371642,
+405716
+],
+"hilton-lane-bury": [
+"Hilton Lane",
+381351,
+402661
+],
+"hilton-lane-salford": [
+"Hilton Lane",
+372908,
+402864
+],
+"holden-road-wigan": [
+"Holden Road",
+366502,
+400349
+],
+"hollin-lane-rochdale": [
+"Hollin Lane",
+386701,
+407390
+],
+"hollins-road-oldham": [
+"Hollins Road",
+391622,
+402873
+],
+"hollinwood-avenue-oldham": [
+"Hollinwood Avenue",
+389447,
+402892
+],
+"hollyhedge-road-manchester": [
+"Hollyhedge Road",
+382202,
+388153
+],
+"huddersfield-road-oldham": [
+"Huddersfield Road",
+395122,
+405649
+],
+"huddersfield-road-oldham-ol3": [
+"Huddersfield Road",
+400717,
+408649
+],
+"huddersfield-road-rochdale": [
+"Huddersfield Road",
+394854,
+411704
+],
+"huddersfield-road-tameside": [
+"Huddersfield Road",
+398008,
+400769
+],
+"hulme-hall-lane-manchester": [
+"Hulme Hall Lane",
+386365,
+399600
+],
+"hulton-lane-bolton": [
+"Hulton Lane",
+369315,
+407371
+],
+"hyde-road-manchester": [
+"Hyde Road",
+387913,
+396257
+],
+"hyde-road-stockport": [
+"Hyde Road",
+393794,
+392412
+],
+"hyde-road-tameside": [
+"Hyde Road",
+393037,
+395490
+],
+"ince-green-lane-wigan": [
+"Ince Green Lane",
+359563,
+404908
+],
+"irlam-road-trafford": [
+"Irlam Road",
+373753,
+394587
+],
+"jubilee-way-bury": [
+"Jubilee Way",
+380076,
+410650
+],
+"kenyon-lane-manchester": [
+"Kenyon Lane",
+387191,
+401632
+],
+"king-s-road-tameside": [
+"King's Road",
+394664,
+400209
+],
+"king-street-oldham": [
+"King Street",
+392351,
+404754
+],
+"king-street-tameside": [
+"King Street",
+393922,
+397865
+],
+"kings-road-trafford": [
+"Kings Road",
+381367,
+395162
+],
+"kingsway-manchester": [
+"Kingsway",
+385785,
+391076
+],
+"kingsway-rochdale": [
+"Kingsway",
+391056,
+412482
+],
+"kirkhall-lane-wigan": [
+"Kirkhall Lane",
+365464,
+401036
+],
+"kirkmanshulme-lane-manchester": [
+"Kirkmanshulme Lane",
+387489,
+396057
+],
+"ladies-lane-wigan": [
+"Ladies Lane",
+361911,
+404880
+],
+"ladybridge-road-stockport": [
+"Ladybridge Road",
+387856,
+387281
+],
+"lancashire-hill-stockport": [
+"Lancashire Hill",
+389474,
+391042
+],
+"lancaster-road-salford": [
+"Lancaster Road",
+378802,
+399815
+],
+"lancaster-road-wigan": [
+"Lancaster Road",
+362551,
+404442
+],
+"langworthy-road-salford": [
+"Langworthy Road",
+380526,
+398973
+],
+"lansdowne-road-oldham": [
+"Lansdowne Road",
+391128,
+404912
+],
+"lee-lane-bolton": [
+"Lee Lane",
+363809,
+411706
+],
+"lees-road-oldham": [
+"Lees Road",
+393912,
+404961
+],
+"leicester-road-salford": [
+"Leicester Road",
+383338,
+401349
+],
+"leigh-road-salford": [
+"Leigh Road",
+373066,
+400740
+],
+"leigh-road-wigan": [
+"Leigh Road",
+366051,
+401578
+],
+"leigh-road-wigan-wn2": [
+"Leigh Road",
+363942,
+402380
+],
+"lever-edge-lane-bolton": [
+"Lever Edge Lane",
+371071,
+407014
+],
+"lever-street-bolton": [
+"Lever Street",
+371797,
+408051
+],
+"lightbowne-road-manchester": [
+"Lightbowne Road",
+387887,
+402119
+],
+"lily-lane-wigan": [
+"Lily Lane",
+360074,
+401859
+],
+"lisburne-lane-stockport": [
+"Lisburne Lane",
+391782,
+388686
+],
+"littleton-road-salford": [
+"Littleton Road",
+381446,
+400849
+],
+"liverpool-road-manchester": [
+"Liverpool Road",
+383177,
+397785
+],
+"liverpool-road-salford-m30": [
+"Liverpool Road",
+375720,
+397876
+],
+"liverpool-road-salford-m44": [
+"Liverpool Road",
+372224,
+394173
+],
+"liverpool-road-wigan": [
+"Liverpool Road",
+360940,
+403472
+],
+"liverpool-street-salford": [
+"Liverpool Street",
+381160,
+398447
+],
+"lloyd-street-north-manchester": [
+"Lloyd Street North",
+384453,
+396121
+],
+"lloyd-street-south-manchester": [
+"Lloyd Street South",
+384253,
+394791
+],
+"london-road-manchester": [
+"London Road",
+384745,
+397772
+],
+"london-road-stockport": [
+"London Road",
+392055,
+387021
+],
+"long-street-rochdale": [
+"Long Street",
+387028,
+406065
+],
+"longcauseway-bolton": [
+"Longcauseway",
+373894,
+405342
+],
+"longford-road-west-stockport": [
+"Longford Road West",
+389113,
+394306
+],
+"longley-lane-manchester": [
+"Longley Lane",
+383260,
+389362
+],
+"lord-sheldon-way-tameside": [
+"Lord Sheldon Way",
+392432,
+398813
+],
+"lostock-road-trafford": [
+"Lostock Road",
+377006,
+395712
+],
+"lovers-lane-wigan": [
+"Lovers Lane",
+366115,
+402631
+],
+"loxham-street-bolton": [
+"Loxham Street",
+373582,
+406828
+],
+"macclesfield-road-stockport": [
+"Macclesfield Road",
+392528,
+385740
+],
+"manchester-airport-eastern-link-road-manchester": [
+"Manchester Airport Eastern Link Road",
+383635,
+385164
+],
+"manchester-airport-eastern-link-road-stockport": [
+"Manchester Airport Eastern Link Road",
+387756,
+384048
+],
+"manchester-new-road-rochdale": [
+"Manchester New Road",
+386470,
+404341
+],
+"manchester-old-road-rochdale": [
+"Manchester Old Road",
+385407,
+405296
+],
+"manchester-road-bolton-bl3": [
+"Manchester Road",
+372705,
+407770
+],
+"manchester-road-bolton-bl4": [
+"Manchester Road",
+376960,
+403757
+],
+"manchester-road-bolton-bl5": [
+"Manchester Road",
+366326,
+406578
+],
+"manchester-road-bolton-bl6": [
+"Manchester Road",
+362356,
+409793
+],
+"manchester-road-bury": [
+"Manchester Road",
+380441,
+409090
+],
+"manchester-road-east-salford": [
+"Manchester Road East",
+372772,
+403488
+],
+"manchester-road-manchester": [
+"Manchester Road",
+381739,
+394555
+],
+"manchester-road-oldham": [
+"Manchester Road",
+390959,
+403312
+],
+"manchester-road-oldham-ol3": [
+"Manchester Road",
+398363,
+403179
+],
+"manchester-road-rochdale-ol10": [
+"Manchester Road",
+385902,
+409302
+],
+"manchester-road-rochdale-ol11": [
+"Manchester Road",
+388703,
+411681
+],
+"manchester-road-salford-m27": [
+"Manchester Road",
+378889,
+400974
+],
+"manchester-road-salford-m28": [
+"Manchester Road",
+374951,
+402824
+],
+"manchester-road-stockport": [
+"Manchester Road",
+388791,
+392011
+],
+"manchester-road-tameside": [
+"Manchester Road",
+390535,
+395635
+],
+"manchester-road-tameside-m34": [
+"Manchester Road",
+391842,
+398083
+],
+"manchester-road-tameside-m43": [
+"Manchester Road",
+389683,
+398177
+],
+"manchester-road-tameside-sk14": [
+"Manchester Road",
+394319,
+395154
+],
+"manchester-road-trafford": [
+"Manchester Road",
+376731,
+389208
+],
+"manchester-road-trafford-m31": [
+"Manchester Road",
+373092,
+392505
+],
+"manchester-road-west-salford": [
+"Manchester Road West",
+371406,
+404221
+],
+"manchester-road-wigan-m29": [
+"Manchester Road",
+369992,
+402002
+],
+"manchester-road-wigan-wn2": [
+"Manchester Road",
+360106,
+405271
+],
+"manchester-road-wigan-wn7": [
+"Manchester Road",
+368931,
+400130
+],
+"manchester-street-oldham": [
+"Manchester Street",
+391950,
+404750
+],
+"mancunian-way-manchester": [
+"Mancunian Way",
+385445,
+397574
+],
+"manor-avenue-trafford": [
+"Manor Avenue",
+376638,
+391596
+],
+"mansell-way-bolton": [
+"Mansell Way",
+364873,
+409812
+],
+"market-street-bolton": [
+"Market Street",
+373925,
+405974
+],
+"market-street-bury": [
+"Market Street",
+377570,
+413015
+],
+"market-street-tameside": [
+"Market Street",
+390526,
+398249
+],
+"market-street-tameside-sk14": [
+"Market Street",
+395000,
+394689
+],
+"market-street-wigan": [
+"Market Street",
+361757,
+404460
+],
+"marple-road-stockport": [
+"Marple Road",
+392772,
+388873
+],
+"marsland-road-trafford": [
+"Marsland Road",
+378925,
+391293
+],
+"matthews-lane-manchester": [
+"Matthews Lane",
+387774,
+394775
+],
+"mauldeth-road-manchester": [
+"Mauldeth Road",
+385795,
+393113
+],
+"mauldeth-road-west-manchester": [
+"Mauldeth Road West",
+383153,
+393429
+],
+"mealhouse-lane-wigan": [
+"Mealhouse Lane",
+367368,
+403189
+],
+"mellor-street-rochdale": [
+"Mellor Street",
+388803,
+413372
+],
+"middleton-road-manchester": [
+"Middleton Road",
+383841,
+403696
+],
+"middleton-road-oldham": [
+"Middleton Road",
+390460,
+405527
+],
+"middleton-road-oldham-ol2": [
+"Middleton Road",
+391338,
+407430
+],
+"middleton-road-rochdale": [
+"Middleton Road",
+386341,
+409310
+],
+"milnrow-road-rochdale": [
+"Milnrow Road",
+390699,
+413097
+],
+"molesworth-street-rochdale": [
+"Molesworth Street",
+390156,
+413335
+],
+"monton-road-salford": [
+"Monton Road",
+376885,
+399339
+],
+"montrose-avenue-wigan": [
+"Montrose Avenue",
+355678,
+405473
+],
+"moor-lane-bolton": [
+"Moor Lane",
+371333,
+408899
+],
+"moor-road-wigan": [
+"Moor Road",
+353147,
+404644
+],
+"moorside-road-salford": [
+"Moorside Road",
+376587,
+401493
+],
+"moorside-road-trafford": [
+"Moorside Road",
+375339,
+395133
+],
+"morris-green-lane-bolton": [
+"Morris Green Lane",
+370179,
+407069
+],
+"moseley-road-manchester": [
+"Moseley Road",
+386161,
+393956
+],
+"mosley-common-road-wigan": [
+"Mosley Common Road",
+371644,
+401385
+],
+"mosley-road-trafford": [
+"Mosley Road",
+379021,
+396388
+],
+"moss-bank-way-bolton": [
+"Moss Bank Way",
+369596,
+411036
+],
+"moss-lane-east-manchester": [
+"Moss Lane East",
+384102,
+395810
+],
+"moss-lane-trafford": [
+"Moss Lane",
+377235,
+391568
+],
+"moss-lane-trafford-wa15": [
+"Moss Lane",
+377608,
+387512
+],
+"moss-lane-west-manchester": [
+"Moss Lane West",
+383133,
+395895
+],
+"mossley-road-oldham": [
+"Mossley Road",
+397999,
+404168
+],
+"mossley-road-tameside": [
+"Mossley Road",
+395202,
+399792
+],
+"moston-lane-east-manchester": [
+"Moston Lane East",
+389213,
+402481
+],
+"moston-lane-manchester": [
+"Moston Lane",
+387330,
+402280
+],
+"mottram-moor-tameside": [
+"Mottram Moor",
+399762,
+395839
+],
+"mottram-road-tameside-sk14": [
+"Mottram Road",
+396871,
+395124
+],
+"mottram-road-tameside-sk15": [
+"Mottram Road",
+397415,
+397613
+],
+"mount-road-manchester": [
+"Mount Road",
+388082,
+395504
+],
+"nangreave-road-stockport": [
+"Nangreave Road",
+390522,
+388871
+],
+"nel-pan-lane-wigan": [
+"Nel Pan Lane",
+364688,
+401790
+],
+"nell-lane-manchester": [
+"Nell Lane",
+382941,
+392793
+],
+"newbridge-lane-stockport": [
+"Newbridge Lane",
+390484,
+390741
+],
+"newbrook-road-bolton": [
+"Newbrook Road",
+368866,
+404993
+],
+"newearth-road-salford": [
+"Newearth Road",
+372886,
+401752
+],
+"newmarket-road-tameside": [
+"Newmarket Road",
+392664,
+400338
+],
+"newton-road-wigan": [
+"Newton Road",
+362442,
+397028
+],
+"norris-road-trafford": [
+"Norris Road",
+379759,
+390852
+],
+"north-road-manchester": [
+"North Road",
+388273,
+398708
+],
+"northampton-road-manchester": [
+"Northampton Road",
+386825,
+400724
+],
+"northenden-road-trafford": [
+"Northenden Road",
+380056,
+391520
+],
+"northmoor-road-manchester": [
+"Northmoor Road",
+387251,
+395557
+],
+"northumberland-street-salford": [
+"Northumberland Street",
+382992,
+401341
+],
+"offerton-lane-stockport": [
+"Offerton Lane",
+391139,
+389603
+],
+"ogden-lane-manchester": [
+"Ogden Lane",
+389015,
+397213
+],
+"old-church-street-manchester": [
+"Old Church Street",
+388020,
+400561
+],
+"old-hall-road-trafford": [
+"Old Hall Road",
+380378,
+391926
+],
+"old-market-street-manchester": [
+"Old Market Street",
+385488,
+402932
+],
+"old-mill-street-manchester": [
+"Old Mill Street",
+385396,
+398408
+],
+"oldfield-road-salford": [
+"Oldfield Road",
+382350,
+398021
+],
+"oldham-road-manchester": [
+"Oldham Road",
+387316,
+400385
+],
+"oldham-road-oldham-ol2": [
+"Oldham Road",
+392122,
+407150
+],
+"oldham-road-oldham-ol4": [
+"Oldham Road",
+397727,
+404665
+],
+"oldham-road-rochdale-m24": [
+"Oldham Road",
+387639,
+405869
+],
+"oldham-road-rochdale-ol11": [
+"Oldham Road",
+390393,
+411850
+],
+"oldham-road-tameside": [
+"Oldham Road",
+393372,
+399823
+],
+"oldham-way-oldham": [
+"Oldham Way",
+392540,
+404937
+],
+"ordsall-lane-salford": [
+"Ordsall Lane",
+382128,
+397425
+],
+"ormskirk-road-wigan": [
+"Ormskirk Road",
+355892,
+404707
+],
+"orrell-road-wigan": [
+"Orrell Road",
+353648,
+404946
+],
+"outwood-road-stockport": [
+"Outwood Road",
+385204,
+385247
+],
+"oxford-road-manchester": [
+"Oxford Road",
+384572,
+396679
+],
+"oxford-street-manchester": [
+"Oxford Street",
+384004,
+397729
+],
+"paddock-lane-trafford": [
+"Paddock Lane",
+370369,
+389423
+],
+"palatine-road-manchester": [
+"Palatine Road",
+383781,
+391347
+],
+"park-parade-tameside": [
+"Park Parade",
+393901,
+398837
+],
+"park-road-bolton": [
+"Park Road",
+366353,
+405861
+],
+"park-road-oldham": [
+"Park Road",
+393065,
+404369
+],
+"park-road-tameside": [
+"Park Road",
+394792,
+398253
+],
+"park-road-trafford": [
+"Park Road",
+378181,
+389471
+],
+"park-road-trafford-m32": [
+"Park Road",
+379115,
+395079
+],
+"parkhills-road-bury": [
+"Parkhills Road",
+380619,
+409828
+],
+"parrin-lane-salford": [
+"Parrin Lane",
+376156,
+399481
+],
+"parrs-wood-road-manchester": [
+"Parrs Wood Road",
+385524,
+391550
+],
+"partington-lane-salford": [
+"Partington Lane",
+377463,
+401559
+],
+"peel-green-road-salford": [
+"Peel Green Road",
+376039,
+397702
+],
+"peel-way-bury": [
+"Peel Way",
+380350,
+411010
+],
+"peter-street-manchester": [
+"Peter Street",
+383776,
+397926
+],
+"phoebe-street-salford": [
+"Phoebe Street",
+381558,
+397597
+],
+"pilkington-way-bury": [
+"Pilkington Way",
+378501,
+406892
+],
+"pilsworth-road-rochdale": [
+"Pilsworth Road",
+384802,
+410116
+],
+"platt-lane-manchester": [
+"Platt Lane",
+384601,
+394651
+],
+"plodder-lane-bolton": [
+"Plodder Lane",
+371637,
+405918
+],
+"plymouth-grove-manchester": [
+"Plymouth Grove",
+385669,
+396248
+],
+"poolstock-lane-wigan": [
+"Poolstock Lane",
+357254,
+403640
+],
+"portland-street-manchester": [
+"Portland Street",
+384292,
+398033
+],
+"pottery-lane-manchester": [
+"Pottery Lane",
+387104,
+396731
+],
+"preston-road-wigan": [
+"Preston Road",
+355809,
+410731
+],
+"princess-parkway-manchester": [
+"Princess Parkway",
+382420,
+390416
+],
+"princess-road-manchester": [
+"Princess Road",
+383613,
+394243
+],
+"princess-street-manchester": [
+"Princess Street",
+384132,
+397857
+],
+"quay-street-manchester": [
+"Quay Street",
+383352,
+398037
+],
+"queens-road-manchester": [
+"Queens Road",
+385297,
+400371
+],
+"queens-road-tameside": [
+"Queens Road",
+394927,
+400153
+],
+"queensway-rochdale": [
+"Queensway",
+389589,
+411495
+],
+"radcliffe-new-road-bury": [
+"Radcliffe New Road",
+379475,
+406624
+],
+"radcliffe-road-bolton": [
+"Radcliffe Road",
+373863,
+408249
+],
+"radcliffe-road-bury": [
+"Radcliffe Road",
+380057,
+409429
+],
+"reddish-road-stockport": [
+"Reddish Road",
+389661,
+392646
+],
+"regent-road-salford": [
+"Regent Road",
+382214,
+397815
+],
+"ringley-road-bury": [
+"Ringley Road",
+379756,
+405671
+],
+"ringley-road-west-bury": [
+"Ringley Road West",
+377812,
+405700
+],
+"ringway-road-west-manchester": [
+"Ringway Road West",
+382328,
+385557
+],
+"ripponden-road-oldham": [
+"Ripponden Road",
+394704,
+406654
+],
+"rishton-lane-bolton": [
+"Rishton Lane",
+371730,
+407404
+],
+"riverway-wigan": [
+"Riverway",
+358502,
+405723
+],
+"robin-park-road-wigan": [
+"Robin Park Road",
+356703,
+405418
+],
+"roch-valley-way-rochdale": [
+"Roch Valley Way",
+388342,
+412338
+],
+"rochdale-old-road-bury": [
+"Rochdale Old Road",
+382728,
+411571
+],
+"rochdale-road-bury": [
+"Rochdale Road",
+381505,
+410699
+],
+"rochdale-road-east-rochdale": [
+"Rochdale Road East",
+386529,
+410997
+],
+"rochdale-road-manchester": [
+"Rochdale Road",
+385516,
+401135
+],
+"rochdale-road-oldham": [
+"Rochdale Road",
+393179,
+409406
+],
+"rochdale-road-oldham-ol1": [
+"Rochdale Road",
+392156,
+405756
+],
+"rochdale-road-oldham-ol2": [
+"Rochdale Road",
+391632,
+408438
+],
+"rochdale-road-rochdale": [
+"Rochdale Road",
+387913,
+407715
+],
+"roundthorn-road-oldham": [
+"Roundthorn Road",
+394197,
+404220
+],
+"royce-road-manchester": [
+"Royce Road",
+383230,
+396815
+],
+"sale-road-manchester": [
+"Sale Road",
+381410,
+390660
+],
+"salford-road-bolton": [
+"Salford Road",
+370014,
+405276
+],
+"sandy-lane-rochdale": [
+"Sandy Lane",
+388142,
+413587
+],
+"scholes-lane-bury": [
+"Scholes Lane",
+382192,
+403136
+],
+"scholes-wigan": [
+"Scholes",
+358841,
+405792
+],
+"school-lane-manchester": [
+"School Lane",
+385129,
+391121
+],
+"schools-hill-stockport": [
+"Schools Hill",
+385666,
+387303
+],
+"scot-lane-bolton": [
+"Scot Lane",
+361935,
+408726
+],
+"scot-lane-wigan": [
+"Scot Lane",
+356105,
+406435
+],
+"seymour-grove-trafford": [
+"Seymour Grove",
+381849,
+395602
+],
+"shaftesbury-avenue-trafford": [
+"Shaftesbury Avenue",
+379163,
+388781
+],
+"sharston-road-manchester": [
+"Sharston Road",
+383040,
+389056
+],
+"shaw-heath-stockport": [
+"Shaw Heath",
+389362,
+389472
+],
+"shaw-road-oldham": [
+"Shaw Road",
+393387,
+405729
+],
+"shaw-road-oldham-ol2": [
+"Shaw Road",
+392550,
+407573
+],
+"sheepfoot-lane-bury": [
+"Sheepfoot Lane",
+383094,
+403372
+],
+"shepley-road-tameside": [
+"Shepley Road",
+392802,
+396784
+],
+"shudehill-manchester": [
+"Shudehill",
+384318,
+398760
+],
+"simonsway-manchester": [
+"Simonsway",
+382422,
+386868
+],
+"sir-isaac-newton-way-rochdale": [
+"Sir Isaac Newton Way",
+392005,
+411884
+],
+"slade-lane-manchester": [
+"Slade Lane",
+386913,
+394433
+],
+"slag-lane-wigan": [
+"Slag Lane",
+362238,
+398527
+],
+"south-langworthy-road-salford": [
+"South Langworthy Road",
+380477,
+397964
+],
+"southmoor-road-manchester": [
+"Southmoor Road",
+380622,
+389005
+],
+"spa-road-bolton": [
+"Spa Road",
+370966,
+409070
+],
+"spinning-jenny-way-wigan": [
+"Spinning Jenny Way",
+365894,
+399935
+],
+"spotland-road-rochdale": [
+"Spotland Road",
+388982,
+413731
+],
+"spring-lane-bury": [
+"Spring Lane",
+378713,
+407441
+],
+"st-georges-road-bolton": [
+"St Georges Road",
+371290,
+409542
+],
+"st-helens-road-bolton": [
+"St Helens Road",
+369565,
+406863
+],
+"st-helens-road-wigan": [
+"St Helens Road",
+364902,
+398817
+],
+"st-mary-s-gate-rochdale": [
+"St. Mary's Gate",
+389609,
+413612
+],
+"st-mary-s-way-oldham": [
+"St Mary's Way",
+392573,
+405245
+],
+"st-marys-way-stockport": [
+"St. Marys Way",
+390261,
+390426
+],
+"st-peter-s-way-bolton": [
+"St. Peter's Way",
+373152,
+407705
+],
+"stamford-new-road-trafford": [
+"Stamford New Road",
+376935,
+387923
+],
+"stamford-square-tameside": [
+"Stamford Square",
+394989,
+398881
+],
+"stamford-street-tameside": [
+"Stamford Street",
+396057,
+398708
+],
+"stamford-street-tameside-ol5": [
+"Stamford Street",
+396931,
+402346
+],
+"stand-lane-bury": [
+"Stand Lane",
+378922,
+406560
+],
+"stanley-grove-manchester": [
+"Stanley Grove",
+387299,
+395735
+],
+"station-road-bolton": [
+"Station Road",
+362407,
+410491
+],
+"station-road-salford": [
+"Station Road",
+377728,
+402109
+],
+"station-road-stockport": [
+"Station Road",
+387630,
+386523
+],
+"stockport-road-east-stockport": [
+"Stockport Road East",
+392800,
+391873
+],
+"stockport-road-manchester": [
+"Stockport Road",
+386738,
+395324
+],
+"stockport-road-stockport-sk3": [
+"Stockport Road",
+386914,
+389134
+],
+"stockport-road-stockport-sk6": [
+"Stockport Road",
+395109,
+388776
+],
+"stockport-road-tameside": [
+"Stockport Road",
+395183,
+393574
+],
+"stockport-road-tameside-m34": [
+"Stockport Road",
+392568,
+394505
+],
+"stockport-road-tameside-ol5": [
+"Stockport Road",
+397396,
+402917
+],
+"stockport-road-tameside-ol7": [
+"Stockport Road",
+392865,
+398130
+],
+"stockport-road-tameside-sk14": [
+"Stockport Road",
+398390,
+394701
+],
+"stockport-road-trafford": [
+"Stockport Road",
+378084,
+388541
+],
+"stockport-road-west-stockport": [
+"Stockport Road West",
+391944,
+391526
+],
+"stopes-road-bury": [
+"Stopes Road",
+376388,
+407447
+],
+"store-street-manchester": [
+"Store Street",
+384964,
+398090
+],
+"stretford-road-manchester": [
+"Stretford Road",
+382727,
+396503
+],
+"stretford-road-trafford": [
+"Stretford Road",
+377461,
+394426
+],
+"styal-road-stockport": [
+"Styal Road",
+384038,
+386022
+],
+"talbot-road-tameside": [
+"Talbot Road",
+395897,
+396325
+],
+"talbot-road-trafford": [
+"Talbot Road",
+380991,
+395710
+],
+"thatch-leach-lane-bury": [
+"Thatch Leach Lane",
+381345,
+405276
+],
+"the-quays-salford": [
+"The Quays",
+380711,
+397358
+],
+"thicketford-road-bolton": [
+"Thicketford Road",
+373225,
+410405
+],
+"thorley-lane-trafford": [
+"Thorley Lane",
+378983,
+388266
+],
+"thynne-street-bolton": [
+"Thynne Street",
+371871,
+408501
+],
+"tiviot-way-stockport": [
+"Tiviot Way",
+389964,
+391270
+],
+"tonge-moor-road-bolton": [
+"Tonge Moor Road",
+372798,
+410646
+],
+"topp-way-bolton": [
+"Topp Way",
+371597,
+409712
+],
+"tottington-road-bury": [
+"Tottington Road",
+379100,
+411639
+],
+"townley-street-rochdale": [
+"Townley Street",
+387334,
+405859
+],
+"trafford-boulevard-trafford": [
+"Trafford Boulevard",
+376594,
+396820
+],
+"trafford-road-salford": [
+"Trafford Road",
+381305,
+397162
+],
+"trinity-street-bolton": [
+"Trinity Street",
+371701,
+408705
+],
+"trinity-way-salford": [
+"Trinity Way",
+383156,
+398487
+],
+"turton-road-bolton": [
+"Turton Road",
+373078,
+412473
+],
+"turves-road-stockport": [
+"Turves Road",
+386618,
+386401
+],
+"tweedale-street-rochdale": [
+"Tweedale Street",
+389367,
+412528
+],
+"twist-lane-wigan": [
+"Twist Lane",
+365117,
+400118
+],
+"tyldesley-road-wigan": [
+"Tyldesley Road",
+368175,
+402610
+],
+"underwood-road-tameside": [
+"Underwood Road",
+398042,
+394977
+],
+"university-way-bolton": [
+"University Way",
+371065,
+408625
+],
+"upper-brook-street-manchester": [
+"Upper Brook Street",
+385007,
+396532
+],
+"upper-chorlton-road-manchester": [
+"Upper Chorlton Road",
+382484,
+395357
+],
+"upper-lloyd-street-manchester": [
+"Upper Lloyd Street",
+384416,
+395462
+],
+"urmston-lane-trafford": [
+"Urmston Lane",
+378826,
+394341
+],
+"victoria-avenue-manchester": [
+"Victoria Avenue",
+385031,
+404116
+],
+"victoria-street-oldham": [
+"Victoria Street",
+391086,
+405711
+],
+"village-way-trafford": [
+"Village Way",
+379192,
+396791
+],
+"wakefield-road-tameside": [
+"Wakefield Road",
+396768,
+399282
+],
+"walkden-road-salford": [
+"Walkden Road",
+374122,
+401852
+],
+"wallgate-wigan": [
+"Wallgate",
+357764,
+405348
+],
+"walmersley-road-bury": [
+"Walmersley Road",
+380756,
+412410
+],
+"warburton-lane-trafford": [
+"Warburton Lane",
+371429,
+390907
+],
+"wardle-road-rochdale": [
+"Wardle Road",
+391167,
+415668
+],
+"warrington-road-wigan": [
+"Warrington Road",
+356796,
+403605
+],
+"warrington-road-wigan-wn3": [
+"Warrington Road",
+359636,
+403562
+],
+"warrington-road-wigan-wn7": [
+"Warrington Road",
+366915,
+398817
+],
+"wash-lane-bury": [
+"Wash Lane",
+381473,
+410927
+],
+"washway-road-trafford": [
+"Washway Road",
+377901,
+391282
+],
+"water-street-bury": [
+"Water Street",
+378057,
+407457
+],
+"waterloo-road-manchester": [
+"Waterloo Road",
+383695,
+400311
+],
+"wellington-road-bury": [
+"Wellington Road",
+380612,
+410004
+],
+"wellington-road-north-stockport": [
+"Wellington Road North",
+388597,
+391648
+],
+"wellington-road-south-stockport": [
+"Wellington Road South",
+389593,
+389716
+],
+"wellington-road-tameside": [
+"Wellington Road",
+393702,
+399301
+],
+"westinghouse-road-trafford": [
+"Westinghouse Road",
+378948,
+396458
+],
+"westleigh-lane-wigan": [
+"Westleigh Lane",
+365074,
+402018
+],
+"wharfside-way-trafford": [
+"Wharfside Way",
+380558,
+396562
+],
+"whelley-wigan": [
+"Whelley",
+359342,
+406498
+],
+"whitworth-road-rochdale": [
+"Whitworth Road",
+389419,
+414827
+],
+"whitworth-street-manchester": [
+"Whitworth Street",
+384409,
+397735
+],
+"whitworth-street-west-manchester": [
+"Whitworth Street West",
+383725,
+397534
+],
+"wigan-lane-wigan": [
+"Wigan Lane",
+358276,
+407453
+],
+"wigan-road-bolton-bl3": [
+"Wigan Road",
+369024,
+407684
+],
+"wigan-road-bolton-bl5": [
+"Wigan Road",
+364034,
+405281
+],
+"wigan-road-wigan": [
+"Wigan Road",
+360618,
+407569
+],
+"wigan-road-wigan-m46": [
+"Wigan Road",
+366564,
+403133
+],
+"wigan-road-wigan-wn2": [
+"Wigan Road",
+361364,
+404479
+],
+"wigan-road-wigan-wn4": [
+"Wigan Road",
+357267,
+400435
+],
+"wigan-road-wigan-wn7": [
+"Wigan Road",
+364535,
+401076
+],
+"wilbraham-road-manchester": [
+"Wilbraham Road",
+383433,
+394064
+],
+"wilmslow-road-manchester": [
+"Wilmslow Road",
+385150,
+392752
+],
+"wilmslow-road-manchester-wa15": [
+"Wilmslow Road",
+380709,
+384602
+],
+"wilmslow-road-stockport": [
+"Wilmslow Road",
+385626,
+385816
+],
+"wilmslow-road-stockport-sk8": [
+"Wilmslow Road",
+385835,
+388028
+],
+"withington-road-manchester": [
+"Withington Road",
+382976,
+394628
+],
+"woodford-road-stockport": [
+"Woodford Road",
+389259,
+383767
+],
+"woodhouse-drive-wigan": [
+"Woodhouse Drive",
+356216,
+407029
+],
+"woodlands-road-trafford": [
+"Woodlands Road",
+377056,
+388298
+],
+"worsley-road-salford": [
+"Worsley Road",
+373585,
+404740
+],
+"worsley-road-salford-m27": [
+"Worsley Road",
+376366,
+400814
+],
+"worsley-road-salford-m30": [
+"Worsley Road",
+375744,
+399011
+],
+"wythenshawe-road-manchester": [
+"Wythenshawe Road",
+381119,
+389982
+],
+"yew-tree-road-manchester": [
+"Yew Tree Road",
+384731,
+393721
+],
+"york-street-rochdale": [
+"York Street",
+385801,
+410778
+],
+"yorkshire-street-rochdale": [
+"Yorkshire Street",
+390124,
+413849
+]
+}

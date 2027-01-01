@@ -5,7 +5,7 @@ usage: python3 -B _build/osm_streets.py <folder with streets1.json ... (Overpass
 Ways with the same name are joined into one street when they touch or come within 120 m, so Chester Road in Stretford
 and Chester Road in Hazel Grove stay separate. For each street: length, speed limits by length, one-way share, lit
 share, road number, class, and the ids of police-reported collisions within 20 m of its centre line, plus the road
-features and bus stops along it. Only streets with at least 8 collisions are written.
+features and bus stops along it. Only streets with at least 5 collisions are written.
 Data: (c) OpenStreetMap contributors, Open Database Licence.
 """
 import sys, os, csv, json, re, glob, math, collections
@@ -93,7 +93,7 @@ for r in csv.DictReader(open(os.path.join(OUT, "gm_stops.csv"), encoding="utf-8"
 
 out = []
 for si, (name, ws) in enumerate(streets):
-    if len(cols[si]) < 8:
+    if len(cols[si]) < 5:
         continue
     L = lambda pts: sum(math.hypot(b[0] - a[0], b[1] - a[1]) for a, b in zip(pts, pts[1:]))
     tot = sum(L(p) for _, _, p in ws)

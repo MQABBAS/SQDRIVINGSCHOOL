@@ -43,7 +43,9 @@ def _load():
         m["box"] = [min(m["box"][0], s["box"][0]), min(m["box"][1], s["box"][1]), max(m["box"][2], s["box"][2]), max(m["box"][3], s["box"][3])]
     out = []
     for s in merged:
-        if len(s["cols"]) < MIN or s["length"] < 300 or not re.match(r"^[A-Za-z0-9 .,'&\-]+$", s["name"]):
+        known = 1 - s["limits"].get("unknown", 0) / (sum(s["limits"].values()) or 1)
+        second = len(s["cols"]) >= 5 and s["length"] >= 500 and known >= 0.8 and sum(s["feat"].values()) >= 5    # fewer collisions, but the limit and features are well mapped
+        if (len(s["cols"]) < MIN and not second) or s["length"] < 300 or not re.match(r"^[A-Za-z0-9 .,'&\-]+$", s["name"]):
             continue
         s["cols"] = [byid[i] for i in s["cols"]]
         w = [where["c:" + c["collision_index"]] for c in s["cols"] if "c:" + c["collision_index"] in where]
@@ -59,11 +61,35 @@ def _load():
         s["km"] = s["length"] / 1000
         s["rate"] = len(s["cols"]) / s["km"]
         out.append(s)
-    seen = collections.Counter((s["name"], s["council"]) for s in out)
+    # Addresses already published must not move. street_slugs.json records every published slug with the street's
+    # name and centre at the time; a street whose line still covers that point keeps the slug, whatever has since been
+    # merged into it. New streets are named by the rule below and never take a published slug.
+    reg_path = os.path.join(os.path.dirname(RD.HERE), "street_slugs.json")
+    reg = json.load(open(reg_path)) if os.path.exists(reg_path) else {}
+    out.sort(key=lambda s: -len(s["cols"]))
+    for slug, (name, e, n) in sorted(reg.items()):
+        c = [s for s in out if s["name"] == name and "slug" not in s and s["box"][0] - 150 <= e <= s["box"][2] + 150 and s["box"][1] - 150 <= n <= s["box"][3] + 150]
+        if c:
+            min(c, key=lambda s: math.hypot(s["e"] - e, s["n"] - n))["slug"] = slug
+    taken = set(reg)
     for s in out:
-        dup = seen[(s["name"], s["council"])] > 1 and s["dists"]
-        s["slug"] = slugify(f"{s['name']} {s['council']}") + ("-" + s["dists"][0].lower() if dup else "")
-        s["label"] = f"{s['name']} ({s['dists'][0]})" if dup else s["name"]
+        if "slug" not in s:
+            base = slugify(f"{s['name']} {s['council']}")
+            s["slug"] = base if base not in taken else f"{base}-{s['dists'][0].lower()}" if s["dists"] else base + "-2"
+            taken.add(s["slug"]) if s["slug"] not in taken else s.__setitem__("slug", None)
+    out = [s for s in out if s["slug"]]
+    names = collections.Counter((s["name"], s["council"]) for s in out)
+    for s in out:
+        s["label"] = f"{s['name']} ({s['dists'][0]})" if names[(s["name"], s["council"])] > 1 and s["dists"] else s["name"]
+    labels = collections.Counter((s["label"], s["council"]) for s in out)
+    for s in out:                                       # same name, same district: tell them apart by postcode sector
+        if labels[(s["label"], s["council"])] > 1 and s["sectors"]:
+            s["label"] = f"{s['name']} ({s['sectors'].most_common(1)[0][0]})"
+    last, uniq = set(), []
+    for s in out:                                       # still the same: keep the one with more collisions
+        if (s["label"], s["council"]) not in last:
+            last.add((s["label"], s["council"])); uniq.append(s)
+    out = uniq
     keep, got = [], set()
     for s in sorted(out, key=lambda s: -len(s["cols"])):
         if s["slug"] not in got:
@@ -118,7 +144,7 @@ def street_page(s, streets, med, sector_paths, district_codes, road_pages, ward_
         advice.append(("Speed cameras", f"{ft['speed_camera']} speed camera{'s are' if ft['speed_camera'] > 1 else ' is'} mapped on {nm}. Drive to the limit for the whole street, not just past the camera: braking hard at one is a hazard to the driver behind."))
     if ft["hump"] >= 5:
         advice.append(("Speed humps", f"{ft['hump']} speed humps, cushions or raised tables are mapped along {nm}. Hold a steady low speed instead of racing between them and braking."))
-    advice = advice[:3] + [(t, x.replace(f"in {nm} ", f"along {nm} ")) for t, x in PS._advice(nm, f) if t not in ("The main roads carry the risk", "Side streets, not main roads")][:3]
+    advice = advice[:3] + ([(t, x.replace(f"in {nm} ", f"along {nm} ")) for t, x in PS._advice(nm, f) if t not in ("The main roads carry the risk", "Side streets, not main roads")][:3] if f["n"] >= MIN else [])
     if s["oneway"] >= 40 and s["length"] > 1500:
         advice.insert(0, ("Dual carriageway sections", f"About {s['oneway']}% of {nm} is mapped as one-way carriageway, which on a road this long means dual carriageway. Keep left unless overtaking, check mirrors before every lane change, and watch for side roads and gaps in the central reservation where traffic crosses."))
     elif s["oneway"] >= 40:
@@ -148,8 +174,9 @@ def street_page(s, streets, med, sector_paths, district_codes, road_pages, ward_
 <p>Of the {f['n']} injury collisions recorded within 20 metres of the street, {f['serious']} involved a death or serious injury. {f['dark']:.0f}% were in darkness, {f['wet']:.0f}% on a wet or damp road and {f['weekend']:.0f}% at a weekend{f", and {f['junc']:.0f}% were at or near a junction" if f['junc'] is not None else ''}. That is {s['rate']:.1f} per kilometre over five years, which puts {nm} {_ord(rank)} of the {len(streets)} streets measured here, in the {third} third. Busy streets record more collisions because more people use them.</p>
 {PS._bars(yrs, [f['cy'][y] for y in yrs], f"Reported injury collisions along {full} by year", f"Reported injury collisions along {full} by year. Source: Department for Transport road safety data.")}
 {f'<h3>Which wards</h3><div style="overflow-x:auto" data-reveal="up"><table class="table"><thead><tr><th>Ward</th><th>Council</th><th>Collisions</th></tr></thead><tbody>{ward_rows}</tbody></table></div>' if ward_rows else ''}
-{f'<h3>Time of day</h3><div style="overflow-x:auto" data-reveal="up"><table class="table"><thead><tr><th>Time</th><th>Collisions</th><th>Share</th></tr></thead><tbody>{band_rows}</tbody></table></div>' if band_rows else ''}
-{f'<h3>Speed limit where each collision happened</h3><div style="overflow-x:auto" data-reveal="up"><table class="table"><thead><tr><th>Limit</th><th>Collisions</th><th>Share</th></tr></thead><tbody>{climit_rows}</tbody></table></div>' if climit_rows else ''}
+{f'<h3>Time of day</h3><div style="overflow-x:auto" data-reveal="up"><table class="table"><thead><tr><th>Time</th><th>Collisions</th><th>Share</th></tr></thead><tbody>{band_rows}</tbody></table></div>' if band_rows and f['n'] >= MIN else ''}
+{f'<h3>Speed limit where each collision happened</h3><div style="overflow-x:auto" data-reveal="up"><table class="table"><thead><tr><th>Limit</th><th>Collisions</th><th>Share</th></tr></thead><tbody>{climit_rows}</tbody></table></div>' if climit_rows and f['n'] >= MIN else ''}
+{'<p>With fewer than ten collisions in five years, the numbers are too small to break down by time of day.</p>' if f['n'] < MIN else ''}
 <h2>Driving {nm} as a learner</h2>
 {"".join(f"<h3>{t}</h3><p>{x}</p>" for t, x in advice) or '<p>Nothing in the figures marks this street out. Plan ahead, keep a safe gap and read every sign.</p>'}
 <h2>Compared with nearby streets</h2>
@@ -188,9 +215,9 @@ def all_pages(sector_index, district_codes, road_index, ward_index):
     body = f"""<p class="lead">{len(streets)} street guides for Greater Manchester's main named streets. Each gives the speed limits along the street, its length, the signals and crossings on it, and the collisions police recorded along it in five years.</p>
 {"".join(f'<h2>{g}</h2><div style="overflow-x:auto" data-reveal="up"><table class="table"><thead><tr><th>Street</th><th>Length</th><th>Main limit</th><th>Collisions</th><th>Per km</th></tr></thead><tbody>' + "".join(f'<tr><td><b><a href="{path_of(s)}">{s["label"]}</a></b></td><td>{s["km"]:.1f} km</td><td>{lim(s)}</td><td>{len(s["cols"])}</td><td>{s["rate"]:.1f}</td></tr>' for s in ss) + '</tbody></table></div>' for g, ss in sorted(groups.items()))}
 <h2>How these are measured</h2>
-<p>A street is the named road as drawn in OpenStreetMap, joined where its pieces touch, and clipped to Greater Manchester. Speed limits, one-way sections and lanes are as mapped there. Collisions are police-reported injury collisions from 2021 to 2025 in Department for Transport road safety data that fall within 20 metres of the street's line, so a collision at a junction counts for both streets. A street needs at least {MIN} to get a guide. Streets are listed under the council where most of those collisions were recorded.</p>
+<p>A street is the named road as drawn in OpenStreetMap, joined where its pieces touch, and clipped to Greater Manchester. Speed limits, one-way sections and lanes are as mapped there. Collisions are police-reported injury collisions from 2021 to 2025 in Department for Transport road safety data that fall within 20 metres of the street's line, so a collision at a junction counts for both streets. A street gets a guide with at least {MIN}, or with 5 to 9 when its speed limit is mapped for at least 80% of its length and at least five road features are mapped along it. Streets are listed under the council where most of those collisions were recorded.</p>
 <p><a href="roads.html">Road guides by number →</a> · <a href="destinations.html">Destination guides →</a> · <a href="neighbourhoods.html">Local road guides →</a></p>"""
-    faqs = [("Why is my street missing?", f"Only main named streets with at least {MIN} recorded injury collisions along them in five years have a guide. Quiet residential streets do not have enough recorded to say anything reliable."),
+    faqs = [("Why is my street missing?", f"Only main named streets with at least 5 recorded injury collisions along them in five years, and well-mapped speed limits, have a guide. Quiet residential streets do not have enough recorded to say anything reliable."),
             ("Are the speed limits official?", "No. They are as mapped by OpenStreetMap volunteers, which is generally accurate but can be out of date. The signs on the road are what count.")]
     out["streets.html"] = shell("streets.html", "Street Guides: Speed Limits and Collisions, Greater Manchester", "Street guide", [("Street guides", "streets.html")], "Street guides for Greater Manchester.",
                                 f"{len(streets)} guides to Greater Manchester's main streets: speed limits, length, signals and crossings, and five years of collision records for each.",

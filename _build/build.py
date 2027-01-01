@@ -179,6 +179,11 @@ _st, STREET_INDEX = STREETS.all_pages(SECTOR_INDEX, {c[0] for c in CODES}, ROAD_
 assert not (set(_st) & set(pages)), set(_st) & set(pages)
 pages.update(_st)
 pages["roads.html"] = pages["roads.html"].replace("</main>", '<section class="section--tight" id="streets-link"><div class="container"><div class="rx-method" data-reveal="up"><h3>Looking for a street by name?</h3><p class="mb-0">' + str(len(STREET_INDEX)) + ' street guides with speed limits, crossings and collision records. <a href="streets.html">See the street guides →</a></p></div></div></section></main>', 1)
+import pages_speed_limits as SPEED
+_sl = SPEED.all_pages({x[0] for x in STREET_INDEX})
+assert not (set(_sl) & set(pages)), set(_sl) & set(pages)
+pages.update(_sl)
+pages["streets.html"] = pages["streets.html"].replace("</main>", '<section class="section--tight" id="speed-link"><div class="container"><div class="rx-method" data-reveal="up"><h3>Speed limits by borough</h3><p class="mb-0">How much of each borough is 20, 30 or 40 mph, and where collisions happen by limit. <a href="research/speed-limits-greater-manchester.html">See the speed limit data →</a></p></div></div></section></main>', 1)
 import pages_junctions as JUNCTIONS
 _jp = JUNCTIONS.all_pages(ROAD_INDEX)
 assert not (set(_jp) & set(pages)), set(_jp) & set(pages)
