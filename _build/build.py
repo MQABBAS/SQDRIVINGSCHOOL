@@ -169,6 +169,11 @@ _dt, DTO_INDEX = DTO.all_pages(SECTOR_INDEX, {c[0] for c in CODES}, ROAD_INDEX, 
 assert not (set(_dt) & set(pages)), set(_dt) & set(pages)
 pages.update(_dt)
 pages["areas.html"] = pages["areas.html"].replace("</main>", '<section class="section--tight" id="driving-to-link"><div class="container"><div class="rx-method" data-reveal="up"><h3>Driving to a hospital, college, airport or test centre?</h3><p class="mb-0">' + str(len(DTO_INDEX)) + ' measured guides to the roads around them. <a href="driving-to.html">See the driving-to guides →</a></p></div></div></section></main>', 1)
+import pages_destinations as DEST
+_dp, DEST_INDEX = DEST.all_pages(SECTOR_INDEX, {c[0] for c in CODES}, ROAD_INDEX, WARD_INDEX, [(x[3], x[4]) for x in DTO_INDEX] + [(x["e"], x["n"]) for x in PLACE_LIST])
+assert not (set(_dp) & set(pages)), set(_dp) & set(pages)
+pages.update(_dp)
+pages["areas.html"] = pages["areas.html"].replace("</main>", '<section class="section--tight" id="destinations-link"><div class="container"><div class="rx-method" data-reveal="up"><h3>Metrolink stops, shopping centres, business parks and more</h3><p class="mb-0">' + str(len(DEST_INDEX)) + ' destination guides with the signals, crossings and roundabouts mapped nearby. <a href="destinations.html">See the destination guides →</a></p></div></div></section></main>', 1)
 import pages_junctions as JUNCTIONS
 _jp = JUNCTIONS.all_pages(ROAD_INDEX)
 assert not (set(_jp) & set(pages)), set(_jp) & set(pages)

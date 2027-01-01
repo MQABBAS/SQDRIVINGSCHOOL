@@ -1,0 +1,2863 @@
+kind,name,e,n,osm_type
+attraction,Aerial Extreme,376657,396551,node
+attraction,Alconbury Flashes,384835,404524,node
+attraction,Avro Vulcan,389975,382060,way
+attraction,Band Stand,381285,403595,way
+attraction,Blue Peter Garden,380385,397326,way
+attraction,Breakout Manchester,383772,398145,node
+attraction,Bridge Warehouse,357777,405267,way
+attraction,Brookside Miniature Railway,392556,385314,node
+attraction,Challenge 4 Change,379656,396812,way
+attraction,Chinatown Arch,384181,397987,way
+attraction,Coronation Street Experience,380109,397054,way
+attraction,Dukinfield Swimming Pool,394863,397428,node
+attraction,Dunham Massey Brewery,374095,387628,way
+attraction,Gateway & lodges to Haigh Hall Park,358495,407166,relation
+attraction,Levenshenge,387391,393472,way
+attraction,Multisol,371938,393250,node
+attraction,Museum of Illusions,384041,398451,node
+attraction,Ordsall Hall,381668,396998,way
+attraction,Pope John Paul II (31st May 1982),382759,403640,node
+attraction,Redhouse Farm,373646,389548,way
+attraction,Smithills Hall,369947,411871,way
+attraction,"St Paul's Church, Oldham",392614,403802,way
+attraction,"St. Thomas Church, Werneth",391951,404237,way
+attraction,Staircase House,389700,390545,node
+attraction,The Orwell at Wigan Pier,357695,405243,way
+attraction,Trencherfield Mill,357834,405135,way
+attraction,Victoria Baths,385730,395971,way
+attraction,WomenZone,384422,401681,node
+cinema,Cineworld,372137,411320,way
+cinema,Cineworld,385550,390340,way
+cinema,Cineworld Ashton,392804,399193,way
+cinema,Cultplex,384312,399461,node
+cinema,Everyman Altrincham,376723,387803,node
+cinema,Everyman Manchester St. John's,383313,397991,node
+cinema,Flix,383738,398609,node
+cinema,HOME Cinema,383753,397467,node
+cinema,Leigh Film Factory,367325,399720,node
+cinema,Northern Light Cinema Stretford,379542,394372,node
+cinema,ODEON Manchester Great Northern,383527,397771,node
+cinema,ODEON Oldham,392720,405015,node
+cinema,Odeon,389220,411837,node
+cinema,Odeon Manchester Trafford Centre,376994,396634,node
+cinema,Omniplex Cinema,356499,405690,node
+cinema,Reel Cinema Rochdale,389788,413489,node
+cinema,Regent,395986,388656,node
+cinema,Route 66,379101,397202,way
+cinema,The Light,371641,409471,node
+cinema,The Light Stockport,389375,390619,way
+cinema,The Northern Light,378652,391963,node
+cinema,The Savoy Cinema,387594,391315,way
+cinema,Vue,364802,409619,way
+cinema,Vue,380662,397120,node
+cinema,Vue,380796,410891,node
+cinema,Vue,384147,398754,node
+cinema,Vue Altrincham,376895,387604,node
+industrial,A1 German Breakers,390768,403278,node
+industrial,AFJ Limited,388365,400861,node
+industrial,Abbey Cross,374069,393580,way
+industrial,Acru Works Industrial Estate,386896,388000,way
+industrial,Agecroft Commerce Park,380172,400966,way
+industrial,Airport City,380559,384717,way
+industrial,Albany Road Trading Estate,381809,394195,way
+industrial,Albert Close Trading Estate,381180,405846,way
+industrial,Albert Colliery Site,362841,401519,way
+industrial,Albert Works,378278,407573,way
+industrial,Albion Park,367392,396990,way
+industrial,Alexandra Park Eco-Centre,393173,403872,way
+industrial,Algeco Wigan,360915,405347,way
+industrial,Allied Bakeries Stockport,392021,393047,way
+industrial,Amey,385796,402046,way
+industrial,Armoury Bank,357778,399349,way
+industrial,Asda Warehouse,356429,402439,way
+industrial,Astley Business Park,370845,401197,way
+industrial,Astley Industrial Estate,370839,400786,relation
+industrial,Astley Park Estate,370644,400977,way
+industrial,Atherton Industrial Centre,367989,403551,way
+industrial,Atlantic Business Centre,376200,389070,way
+industrial,Atlantic Point,376083,388980,way
+industrial,Atlantic Timber,376361,389095,way
+industrial,Atlas Point,376274,389080,way
+industrial,Aurora Business Park,387561,389792,way
+industrial,Avondale Industrial Estate,387822,389436,way
+industrial,Axis Point,384941,409686,way
+industrial,BARR Soft Drinks,388567,403196,way
+industrial,Bamford Business Park,389326,392095,way
+industrial,Bankhill Industrial Estate,393997,405130,way
+industrial,Bankside Business Park,389348,391634,way
+industrial,Barcrest/IGT,393284,398267,way
+industrial,Barton Moss,373875,396885,way
+industrial,Barton Moss Fracking Site,373571,397489,way
+industrial,Blackrod Industrial Estate,362445,409065,way
+industrial,Blue Chip Business Park,376062,389131,way
+industrial,Boiler Room,387420,403474,way
+industrial,Bolton TRF,373071,407898,way
+industrial,Bond Mark Industrial Estate,388346,396703,way
+industrial,Boundary Industrial Estate,375269,409381,way
+industrial,Bradford Road Gas Works,386612,399133,way
+industrial,Bradley Fold Trading Estate,376151,408531,way
+industrial,Bradley Hall Trading Estate,357080,410973,way
+industrial,Bradshaw Works,373258,412890,way
+industrial,Bramhall Moor Industrial Park,390800,386739,way
+industrial,Bredbury Park Industrial Estate,392230,392667,way
+industrial,Breedon Northenden Concrete Plant,383159,389090,way
+industrial,Breightmet Industrial Estate,375024,409559,way
+industrial,Brinksway Trading Estate,388395,389949,way
+industrial,British Cables Company,384774,402954,way
+industrial,Broadfield Business Park,385036,409976,way
+industrial,Broadway Industrial Estate,393837,396363,relation
+industrial,Brookfield Business Park,386487,388066,way
+industrial,Brooks Street Industrial Estate,389978,389380,way
+industrial,Bulkeley Business Centre,386573,388118,way
+industrial,Bulldog Metals,385520,399472,node
+industrial,Burnden Business Park,372814,408101,way
+industrial,Bury South Business Park,380347,408314,way
+industrial,CEMEX Salford Asphalt Plant,382150,398384,way
+industrial,Canal Wharf,390839,403166,way
+industrial,Carrington Gateway,372733,392461,way
+industrial,Carrington Storage,372615,393015,way
+industrial,Cemex,376242,389177,way
+industrial,Central Park Trading Estate,378850,396537,way
+industrial,Chadderton Generation,389169,403569,way
+industrial,Chamberhall Business Park,380096,411381,way
+industrial,Chanters Industrial Estate,368490,402741,way
+industrial,Charlestown Industrial Estate,393668,399633,way
+industrial,Choir Street Industrial Estate,383130,399991,way
+industrial,Christie Street Industrial Estate,390345,389346,way
+industrial,Clayton Industrial Estate,388564,398041,way
+industrial,Cleggs Lane Industrial Site,372864,404343,way
+industrial,Coal Board Treatment works,356192,403376,way
+industrial,Collier Brook Bolt Works Industrial Estate,367159,403478,way
+industrial,Collyhurst Depot,385576,399640,way
+industrial,Compstall Mills,396572,390784,way
+industrial,Coppice Industrial Estate,391619,404354,way
+industrial,Coronation Point,389274,391720,way
+industrial,Creamline - Stockport Depot,389103,388758,way
+industrial,Crossley Park,387679,392909,relation
+industrial,Crown Business Centre,389702,401852,way
+industrial,Crown Business Park,389140,410666,way
+industrial,Crown Industrial Estate,385141,398941,way
+industrial,Crown Point South Industrial Park,392727,395270,way
+industrial,Crown Royal Industrial Park,390007,389705,way
+industrial,Crows Nest Business Park,354630,401643,way
+industrial,DP Firth,390752,404953,node
+industrial,Dale Industrial Estate,378297,406737,way
+industrial,Dane Road Industrial Estate,379292,392556,way
+industrial,Darwen Business Centre,382072,396415,way
+industrial,Deliveroo Hop,385478,397497,node
+industrial,Demmings Road Industrial Estate,386694,388129,way
+industrial,Denton Depot,391278,395144,way
+industrial,Discovery Park,387636,392851,way
+industrial,Dodd Lane Industrial Estate,364049,407808,way
+industrial,Downing Street Industrial Estate,384955,397404,way
+industrial,Dunscar Business Park,371240,413495,way
+industrial,EMR Ltd,377512,397968,way
+industrial,Eagle Technology Park,390134,411658,way
+industrial,East Tame Business Park,396506,396596,way
+industrial,Egertons Recovery Group,382811,389377,way
+industrial,Electricity North West Borron Street Depot,390417,390939,way
+industrial,Electricity North West Whitegate Depot,389287,403684,node
+industrial,Elton Gasworks,379418,410763,way
+industrial,Elton Gasworks,379482,410920,way
+industrial,Eton Business Park,379484,408488,way
+industrial,Europa Trading Estate,375619,405289,way
+industrial,Excelsior Works,360087,404973,way
+industrial,Express Trading Estate,373881,404847,way
+industrial,Fairhills Industrial Park,371818,393532,way
+industrial,Fieldhouse Industrial Estate,389802,414733,way
+industrial,Firgrove Business Park,391837,413985,way
+industrial,Firwood Industrial Estate,373469,411006,way
+industrial,Fishbrook Industrial Estate,375042,405120,way
+industrial,Fisher Logistics,390380,404086,node
+industrial,Garden Lane Industrial Estate,372197,400853,way
+industrial,Gas facility,379986,393724,way
+industrial,Gibfield Works,366534,403633,way
+industrial,Globe Park,390881,412594,way
+industrial,Globe Trading Estate,382892,396251,way
+industrial,Golborne Industrial Park,360482,398258,way
+industrial,Green Lane Business Centre,376519,398931,way
+industrial,Greenside Industrial Estate,390367,398412,node
+industrial,Greenvale Business Park,394200,416819,way
+industrial,Guinness Road Trading Estate,377970,397789,way
+industrial,HMG Paints Ltd,384945,399956,way
+industrial,HPL Motors Preparation Facility,390633,403083,node
+industrial,HTF Transport,390469,404118,node
+industrial,Halfpenny Bridge Industrial Estate,390168,412654,way
+industrial,Hallam Business Centrre,390005,388760,way
+industrial,Harp Trading Estate,378117,397803,way
+industrial,Hart's,370412,401900,way
+industrial,Haslemere Industrial Estate,357172,401850,way
+industrial,Hattersley Industrial Estate,398026,394129,way
+industrial,Hawkley Brook Trading Estate,356501,402652,way
+industrial,Hawksley Industrial Estate,391216,403395,way
+industrial,Heapriding Business Park,388660,390179,way
+industrial,Heaton Mersey Industrial Estate,386498,390187,way
+industrial,Heidelberg Materials UK,360033,399657,way
+industrial,Heineken Manchester,383983,395988,way
+industrial,Hempshaw Business Park,390811,389473,way
+industrial,Hewitt Business Park,353374,403867,way
+industrial,Heybottom Mill,399455,404181,way
+industrial,Heywood Distribution Park,384066,409586,way
+industrial,Highfield Industrial Estate,371711,404390,way
+industrial,Hillgate Trade Centre,389919,389958,node
+industrial,Hindley Business Centre,361763,404222,way
+industrial,Holcim Readymix Concrete,382876,389164,way
+industrial,Hooper Street Depot,385992,397436,way
+industrial,Hoyle Street Industrial Estate,385330,397487,way
+industrial,Huws Gray Build Base,377268,400784,way
+industrial,Hyde BESS,395737,395466,way
+industrial,ICON,380453,384445,way
+industrial,Ironsides Lubricants Ltd,389123,389896,way
+industrial,Irwell Industrial Estate,379859,411227,way
+industrial,Isotank,377291,397659,way
+industrial,Italia Park Estate,376149,389047,way
+industrial,J Davidson Scrap Metal,376234,389373,node
+industrial,J. W. Lees & Co.,388615,405072,way
+industrial,James Jones Pallets & Packaging,360028,398209,way
+industrial,Jubilee Park,387591,406255,way
+industrial,Kayley Industrial Estate,392884,399040,way
+industrial,Kellogg's Factory,379062,395541,relation
+industrial,Kirkless Industrial Estate,360666,406370,way
+industrial,Kirkless Power,361017,406029,way
+industrial,Kosher Poultry,384580,399750,node
+industrial,Kratos Analytical,380771,396685,way
+industrial,L'Oréal,381519,409082,way
+industrial,Lamberhead Industrial Estate,355016,404229,way
+industrial,Landgate Farm,357044,401324,way
+industrial,Landgate Industrial Estate,357193,401768,way
+industrial,Langley Mill Business Park,380686,400829,way
+industrial,Lascar Works Battery Storage,380409,411051,way
+industrial,Leigh Business Park,366554,399062,way
+industrial,Leyland Mills,358486,407624,way
+industrial,Link 25,356761,401578,way
+industrial,Linnyshaw Industrial Estate,374353,403582,way
+industrial,Lodge Bank Industrial Estate,362660,411006,way
+industrial,Logistics North,369934,404794,way
+industrial,Logistics North,370567,404187,way
+industrial,Longford Trading Estate,379865,395408,way
+industrial,Lowton Business Park,363324,397645,way
+industrial,Lyon Road Industrial Estate,374337,404498,way
+industrial,MBS Salvage,383327,399531,way
+industrial,Majestic Mill,395287,405667,way
+industrial,Manchester Civic Quarter power station,383678,397668,way
+industrial,Manchester Container Terminal,379876,395755,relation
+industrial,Manchester Fuels Depot,379338,397532,way
+industrial,Mather Brothers Ltd,389150,389976,node
+industrial,McBride,386630,405544,way
+industrial,Metro Salvage,371942,410171,way
+industrial,Metroline Manchester Hyde Road Depot,385861,396992,way
+industrial,Metroline Manchester Sharston Depot,383411,389053,way
+industrial,Metroline Manchester Wythenshawe depot,380158,388871,way
+industrial,Metroplex Business Park,379754,397727,way
+industrial,Miliken & Company,357502,407522,way
+industrial,Millingford Industrial Estate,360487,397504,way
+industrial,Mills Hill Industrial Estate,388836,405831,way
+industrial,Missguided,380641,396715,way
+industrial,Monton St Trading Estate,384385,395634,way
+industrial,Moorhey Street Depot,393756,404842,way
+industrial,Morrel's Woodfinishes,393327,392639,way
+industrial,Moss Industrial Estate,363860,398211,way
+industrial,Mossley STW,397403,400404,way
+industrial,Mountheath Trading Estate,381995,402328,way
+industrial,Multiabbey Trading Ltd,393572,405706,node
+industrial,Multiwood,381638,409254,way
+industrial,NEP Connect Teleport,379841,397254,way
+industrial,National Grid Warburton,372043,388524,way
+industrial,Navigation Trading Estate,386893,400047,way
+industrial,Newby Road Industrial Estate,391253,386914,way
+industrial,Newlands Road Trading Estate,365509,399418,way
+industrial,Newton Business Park,396343,396308,way
+industrial,North Quays Business Park,375733,388851,way
+industrial,Northwest Breakdown Recovery,393319,405464,node
+industrial,Oakhill Trading Estate,373282,404595,way
+industrial,Oldham Salvage,391157,405089,node
+industrial,One Murphy Hub,360855,399099,way
+industrial,Orion Business Park,387957,388337,way
+industrial,P.P. O'Connor,383243,389137,way
+industrial,PPS Pipeline Systems,370785,400723,way
+industrial,Panattoni Park Bolton,364992,407081,way
+industrial,Paragon Industrial Estate,392819,415432,way
+industrial,Park Parade Industrial Estate,393309,398558,way
+industrial,Park Seveteen Industrial Estate,380934,406046,way
+industrial,Park Side Industrial Estate,392338,407621,way
+industrial,Parkdale Contracts Ltd,385597,397175,node
+industrial,Partington,372651,391703,way
+industrial,Partington,372737,391762,way
+industrial,Peaks Place Business Park,370861,411140,way
+industrial,Peel Mills Industrial Estate,380280,411565,way
+industrial,Pennine Business Park,384746,409628,way
+industrial,Piccadilly Trading Estate,385448,397911,way
+industrial,Pilgrim's Food Masters,396830,394807,way
+industrial,Pilot Industrial Estate,372788,407648,way
+industrial,Pilsworth Industrial Estate,381440,408758,way
+industrial,Pilsworth Trading Park,381752,409143,node
+industrial,Plantation Industrial Estate,394520,398624,way
+industrial,Poland Street Industrial Estate,385200,398847,way
+industrial,Polish Village Bakery,380031,396408,node
+industrial,Premier Park,379266,397116,way
+industrial,Prestwich Industrial Estate,366730,403503,way
+industrial,Prince of Wales Industrial Units,394222,405978,way
+industrial,Raikes Lane Industrial Estate,373001,407739,way
+industrial,Rake Lane Power Station,379209,403337,way
+industrial,Rasburn Fencing,362941,399857,way
+industrial,Redburn Utilities,383464,388841,way
+industrial,Redgate,386598,396642,way
+industrial,Reliance Street Mechanical Biological Treatment Facility,388206,400996,relation
+industrial,Renton Scrap Metal Processors,390030,389879,node
+industrial,Ro82 Business Park,355886,410390,way
+industrial,Robert Scott,399465,403995,way
+industrial,Robert Wiseman Dairies,379283,397721,way
+industrial,Royton Breakers,393326,406663,way
+industrial,Rule Business Park,387796,405596,way
+industrial,S Taylor & Sons,389620,394120,way
+industrial,Safestore,389538,393165,way
+industrial,Sandbrook Business Park,389551,412019,way
+industrial,Satellite Park,388628,403704,way
+industrial,School Street Industrial Estate,392231,386612,way
+industrial,Seamark,389253,397870,way
+industrial,Sedgley Park Trading Estate,382003,402392,way
+industrial,Selwyn's Travel,382782,389281,way
+industrial,Sharrocks,354130,411267,way
+industrial,Sharston Industrial Area,383134,389224,way
+industrial,Shaw Road Trading Estate,393328,405766,way
+industrial,Shepherd Cross Street Industrial Estate,370558,410563,way
+industrial,Shepley Industrial Estate,393060,396978,way
+industrial,Site of Abram UDC Sewage Works,361916,399821,way
+industrial,South Lancashire Industrial Estate,357901,400647,way
+industrial,South Manchester Resource Recovery Centre,383667,389064,way
+industrial,Southern Industrial Estate,373756,404368,way
+industrial,Southgate Industrial Park,386391,410319,way
+industrial,Southmoor Industrial Estate,380463,388963,way
+industrial,Sovereign Enterprise Park,381202,397514,way
+industrial,Spark Stockport,390411,391388,way
+industrial,Springfield Business Park,383387,399230,way
+industrial,St Marys Industrial Park,396209,396519,way
+industrial,Stag Industrial Estate,375919,388913,way
+industrial,Stakehill Industrial Estate,388964,407741,way
+industrial,Standish Engineering Ltd,356488,410768,way
+industrial,Stanley Green Trading Estate,386376,384149,way
+industrial,Steptoe & Son,391092,391071,way
+industrial,Stock Lane Power Station,390668,405111,way
+industrial,Stockport STW,386786,389699,way
+industrial,Stockport Trading Estate,387684,390007,way
+industrial,Stubbins Mill,379080,417859,way
+industrial,Sudell Street Industrial Estate,384824,399157,way
+industrial,T Robinson & Sons Ltd,371941,410954,way
+industrial,Tameside Council Environmental Services Yard,394817,395440,way
+industrial,Tavistock Industrial Estate,388497,396873,way
+industrial,Thames Industrial Estate,385660,397314,way
+industrial,Thames Trading Centre,371716,393424,way
+industrial,Tonge Bridge Industrial Estate,372654,409595,way
+industrial,Trafford Park Euroterminal,380183,396217,relation
+industrial,Trafford Point,376947,397571,way
+industrial,Transpennine Trading Estate,388744,411267,way
+industrial,Undershore Business Park,373631,409733,way
+industrial,Unicorn Brewery,389790,390355,way
+industrial,United Utilities,384170,415264,way
+industrial,Urban Park,391899,411876,way
+industrial,VOSA Checkpoint,389683,409934,way
+industrial,Valley Gate Industrial Estate,358575,407571,way
+industrial,Vanguard Business Park,393571,405084,way
+industrial,Vauxhall Industrial Estate,389398,392965,way
+industrial,Victoria Street Industrial Estate,365243,401015,way
+industrial,Victoria Trading Estate,390702,403026,way
+industrial,Victoria Works,389961,389412,way
+industrial,Vulcan Business Park,394051,405817,way
+industrial,Vulcan Point,394122,405928,way
+industrial,Walmersley Dye Works (derelict),380883,413413,way
+industrial,Wardley Industrial Estate,376385,401925,way
+industrial,Waterloo Park Industrial Estate,390039,390164,way
+industrial,Waters,380320,387870,way
+industrial,Waters Edge Business Park,381690,396818,way
+industrial,Waters Edge Business Park - Lapwing Centre,381496,396779,way
+industrial,Waterside Industrial Park,373517,407485,way
+industrial,Waybridge Industrial Estate,379653,397921,way
+industrial,Welslot Fencing,372676,392277,way
+industrial,West Didsbury Battery Storage,381503,391429,way
+industrial,Westwood Industrial Estate,391392,405054,way
+industrial,Wheatlea Industrial Estate,356517,402455,way
+industrial,Whispering Smith,387409,399668,way
+industrial,Whitehill Industrial Estate,389215,392281,way
+industrial,Willan Trading Estate,379148,392560,way
+industrial,Wilsons Park,386438,400341,way
+industrial,Windmill Lane Industrial Estate,391300,395021,way
+industrial,Wingates Industrial Estate,364960,406949,way
+industrial,Worsley Treatment Works,372026,402743,way
+industrial,Wybersley Water Treatment Works,395983,385506,way
+industrial,Yelloway Coaches,390664,405015,node
+museum,Astley Cheetham Art Gallery,396374,398496,node
+museum,Avro Heritage Museum,389956,382024,way
+museum,"Bolton Art Gallery, Library & Museum",371534,409056,way
+museum,Bury Transport Museum,380198,410930,way
+museum,Clayton Hall,388143,398565,way
+museum,Didsbury Parsonage Trust,384694,390445,node
+museum,Elizabeth Gaskell's House,385409,396336,way
+museum,Ellenroad Steam Museum,393038,411652,node
+museum,Greater Manchester Police Museum & Archives,384675,398434,node
+museum,Hall i' th' Wood Museum,372367,411626,way
+museum,Hat Works,389327,390211,node
+museum,Horwich Heritage Centre,364080,411693,way
+museum,Imperial War Museum North,380244,397043,way
+museum,International Anthony Burgess Foundation,383944,397328,node
+museum,Lancashire Mining Museum,370464,399918,way
+museum,Leigh Spinners Mill Heritage Centre,367328,399703,node
+museum,Leigh Town Hall Archives,365654,400195,node
+museum,Manchester Jewish Museum,384300,399917,node
+museum,Manchester United Museum,380768,396400,node
+museum,Museum of Transport Greater Manchester,384623,400717,way
+museum,Museum of Wigan Life,358366,405462,way
+museum,Museum of the Manchester Regiment,393905,399230,node
+museum,National Football Museum,384021,398810,way
+museum,North West Computer Museum,367331,399736,node
+museum,North West Computer Museum,367336,399759,node
+museum,Ordsall Hall,381677,396999,node
+museum,Pankhurst Centre,384997,396291,way
+museum,People's History Museum,383298,398322,relation
+museum,Platt Hall,385334,394881,way
+museum,Portland Basin Museum,393471,398485,node
+museum,RNCM Collection of Historic Musical Instruments,384406,396898,node
+museum,Rochdale Pioneers Museum,389553,413577,relation
+museum,Saddleworth Museum,399591,405585,way
+museum,Salford Museum and Art Gallery,382060,398754,way
+museum,Science and Industry Museum,383074,397857,relation
+museum,Science and Industry Museum,383074,397857,way
+museum,Science and Industry Museum,383193,397867,node
+museum,Special Collections Museum,384168,397341,node
+museum,Stockport Air Raid Shelters,389491,390403,node
+museum,Stockport Museum,389712,390541,node
+museum,The Bolton Steam Museum,369987,409898,way
+museum,The Fusilier Museum,380351,410671,way
+museum,The Manchester Museum,384547,396655,node
+museum,Touchstones,389375,413186,way
+museum,Winding House,370460,399975,way
+park,Abbotsfield Park,375651,394598,way
+park,Abney Hall Park,386235,389147,way
+park,Abram Park,360933,401959,way
+park,Acorn Close Park,386557,393703,way
+park,Adswood Park,387816,387975,way
+park,Agnes-Robinson Pocket Park,390886,404572,way
+park,Alan Gilbert Square,384542,396443,way
+park,Albert Park,382605,400344,way
+park,Alderman Rogers Park,381494,388103,way
+park,Alexandra Park,356454,404422,way
+park,Alexandra Park,383589,395053,way
+park,Alexandra Park,388749,389158,relation
+park,Alexandra Park,393195,404103,way
+park,All Saints Park,384274,397100,way
+park,Ancoats Green,385217,398943,relation
+park,Andrew Lane Park,371598,412663,way
+park,Angel Meadow,384485,399204,way
+park,Angel Square,384310,399017,way
+park,Annie Lees Playing Fields,387935,395807,way
+park,Ardwick Green,385196,397207,way
+park,Ashfield Park,357049,409370,way
+park,Ashton Heath,358423,398667,way
+park,Ashton Park,377835,392704,way
+park,Ashton Town Green Community Park,358223,399498,way
+park,Ashtons Field,373040,404471,way
+park,Astley Bridge Park,371158,411763,way
+park,Astley Street Park,369226,401741,way
+park,Baguley Park,381341,388653,way
+park,Balderstone Park,390267,411255,way
+park,Ball Street Gardens,390093,413725,way
+park,Bank Top Park,374766,405323,way
+park,Barlow Park,370543,411892,way
+park,Barnfield Park,381783,402890,way
+park,Barrack Street Park,382715,396905,way
+park,Basket Ball Court,366745,401021,node
+park,Becket Meadows,393995,404839,way
+park,Bedford Field,373487,401927,way
+park,Beech Farm,377019,401743,way
+park,Beech Road Park,381655,393543,way
+park,Berrisfield Park,391286,405682,way
+park,Besom Hill Country Park,395826,408154,way
+park,Birchfields Park,385990,394993,relation
+park,Bishops Park,396498,408148,way
+park,Blackfriars Park,382938,399089,way
+park,Blackleach Country Park,374003,404051,way
+park,Blackley Recreational Ground,385638,404250,way
+park,Blackley Vale,384327,403019,way
+park,Boarshaw Clough,387722,407007,way
+park,Boggart Hole Clough,386902,402632,way
+park,Boisko,383994,410181,node
+park,Bolton Road Playing Fields,380368,400114,way
+park,Bonar Park,388072,389699,way
+park,Boothby Street Park,391319,388019,way
+park,Bowerfold Openspace,388509,390784,way
+park,Bowlee Community Park,385119,406891,way
+park,Brabyns Park,396065,389807,way
+park,Bradford Park,373176,408602,way
+park,Bradford Park,386753,397962,way
+park,Braithwaite Park,362043,397842,way
+park,Braithwaite Park,362285,397975,way
+park,Bramhall Park,389091,386413,way
+park,Brassey Recreation Ground,387444,406716,way
+park,Bredbury Recreation Ground,392932,391841,way
+park,Bridge Street Gardens,379353,416904,way
+park,Bridgewater Park,372371,400268,way
+park,Brinnington Park,390849,392336,way
+park,Broadfield Park,389466,413051,way
+park,Broadhurst Park,387820,401699,way
+park,Broadwalk Park,381359,398976,way
+park,Brocstedes Park,356012,400814,way
+park,Brookdale Park,389055,400252,way
+park,Brookfield Park,386048,387931,way
+park,Brooklyn Crescent Park,385833,388446,way
+park,Brookside Park,395562,384710,way
+park,Broomwood Park,379699,388372,way
+park,Brunswick Park,384720,396622,way
+park,Bruntwood Park,386079,386843,way
+park,Buile Hill Park,379921,399298,way
+park,Bunny Woods,356247,409629,way
+park,Burrs Country Park,379889,412677,way
+park,Butts Park,367216,399710,way
+park,Cale Green Park,389793,388458,way
+park,Canal Terrace,359494,405360,way
+park,Carrs Road Park,387184,388915,way
+park,Castle Irwell Park,381904,400388,way
+park,Castlefield Viaduct Urban Park,383028,397598,way
+park,Cathedral Gardens,383999,398816,way
+park,Cavendish Road Park,383976,392563,way
+park,Cedar Park,394828,400167,way
+park,Central Park,365678,406131,way
+park,Central Park,367162,402900,way
+park,Chadderton Hall Park,389585,406454,way
+park,Chapel Street Park,387844,394179,way
+park,Cheadle Green,385989,388782,way
+park,Cheadle Heath Park,387697,389758,way
+park,Cheetham Park,383949,400322,way
+park,Cheetham Park,396806,397962,way
+park,Chesham Park,388632,409495,way
+park,Chesterton Road Play Area,379848,389499,way
+park,Chorlton Park,382201,393158,way
+park,Clarence Park,381135,412177,way
+park,Clarendon Park,381159,398669,way
+park,Clayton Park,388082,398577,way
+park,Clayton Vale,388289,399292,way
+park,Clifton Country Park,377526,404060,way
+park,Close Park,379917,407581,way
+park,Clowes Park,383015,401917,way
+park,Coalshaw Green Park,390452,403539,way
+park,Cob Moor Park,352892,402416,way
+park,Coldhurst Community Park,392172,406024,way
+park,Collyhurst Park,385641,400114,way
+park,Coppice Park,392114,404306,way
+park,Copster Park,392232,402994,way
+park,Coronation Park,379019,406846,way
+park,Cotton Field Park,385220,398470,way
+park,Cow Field Park,374958,388528,way
+park,Crankwood Park,362599,399962,way
+park,Crescent Meadow,382326,398775,way
+park,Crescent Park,388127,390543,way
+park,Cringle Park,387433,393364,way
+park,Cromwell Gardens,381639,400010,way
+park,Cross Lane Park,372001,390859,way
+park,Crossford Bridge,379168,393000,way
+park,Crowcroft Park,387284,395078,way
+park,Crumpsall Park,384593,402155,way
+park,Culmere Park,382768,386059,way
+park,Dainewell Park,376280,392212,way
+park,Dam Head Park,386043,403193,way
+park,David Lewis Recreation Ground,382105,399531,way
+park,Davyhulme Park,376638,395273,way
+park,Davyhulme Rest Garden,375806,395604,way
+park,Dawsons Field,396552,405753,way
+park,De Quincey Park,376854,390120,way
+park,Debdale Park,389752,395954,way
+park,Delamere Park,389690,397221,way
+park,Denehurst Park,387882,413787,way
+park,Derbyshire Park,372254,410126,way
+park,Devisdale,375713,387429,way
+park,Devonshire Park,392622,385955,way
+park,Diamond Jubilee Park,386387,388604,way
+park,Didsbury Community Orchard,384573,390524,node
+park,Didsbury Park,384914,390884,way
+park,Diggle Park,400261,407701,way
+park,Dog Walking Field,379210,408589,node
+park,Dogford Park,391724,408414,way
+park,Dora Turner Gardens,385695,386040,way
+park,Downall Croft,355787,400265,way
+park,Downs Estate Park,387855,404606,way
+park,Drinkwater Park,380383,402683,way
+park,Dukinfield Park,394124,397780,way
+park,Dunham Massey Park,373803,387163,way
+park,Dunwood Park,394138,410356,way
+park,East Avenue Park,385467,385887,way
+park,Eatock Lodge Nature Reserve,364960,404630,way
+park,Eden Park,386501,385343,way
+park,Edlin Close Play Area,386390,396390,way
+park,Edmund Collins Park,356822,401186,way
+park,Egerton Park,371036,414828,way
+park,Elizabeth Park,371511,408962,way
+park,Ellesmere Park,372956,405811,way
+park,Ellesmere Street Park,370532,400152,way
+park,Elton Vale,378270,410910,way
+park,Etherow Country Park,396779,390802,way
+park,Etherow Lodge Park,401061,396420,way
+park,Fairfield View Play Park,383354,410114,node
+park,Falinge Park,389165,414134,way
+park,Farnworth Park,373600,406081,way
+park,Festival Gardens,378907,407390,way
+park,Field of Os Pocket Park,381546,394396,way
+park,Firs Park,364498,400505,way
+park,Fitton Park,390886,406369,way
+park,Fletcher Moss Gardens,384535,390304,way
+park,Flixton Park,374811,394441,relation
+park,Fog Lane Park,385307,391916,way
+park,Foxdenton Park,389378,404636,way
+park,Fusiliers Memorial Meadow,381492,405465,way
+park,Gallipoli Gardens,380328,410677,way
+park,Gardner Mount,380783,403676,way
+park,Gartside Gardens,384786,397061,way
+park,Gatley Hill,384105,388108,way
+park,Gatley Memorial Park,384415,388425,way
+park,Gatley Recreation Ground,384321,388434,way
+park,Glazebrook Green,369935,392277,way
+park,Godfrey Ermen Playing Fields,389998,396918,way
+park,Golborne Park,360298,398566,way
+park,Golden Hill Park,376500,395012,way
+park,Gorse Hall,396162,397960,way
+park,Gorse Hill Community Garden,380701,395912,way
+park,Gorse Hill Park,380515,395445,way
+park,Gorton Park,387642,396525,way
+park,Grafton Street Play Area,388984,391391,way
+park,Granada Park,389977,395022,way
+park,Great Lever Park,372302,407119,way
+park,Great Moor Park,390973,387683,way
+park,Green Grosvenor Park,382717,399724,way
+park,Greenbank Park,388085,394676,way
+park,Greenbank Playing Fields,387951,394443,way
+park,Greengate Park,383516,398890,way
+park,Grove Park,378329,387305,way
+park,Guide Dogs Park,366254,403914,way
+park,Halbury Park,371834,410992,way
+park,Halecroft Park,378865,386254,way
+park,Hall Street Green,385513,388694,way
+park,Hallam Coronation Garden,389985,388692,way
+park,Hamilton Road Park,380471,405897,way
+park,Harpurhey Ponds,385558,401730,way
+park,Harpurhey Reservoirs,385446,401505,way
+park,Harrier Close Park,365402,409479,way
+park,Harvey Lane community park,359834,398060,way
+park,Haslam Park,369824,408339,way
+park,Haughton Green Park,393213,393915,node
+park,Hawk Green,396025,387280,way
+park,Heathbank Park,387077,386023,way
+park,Heaton Mersey Park,386693,390500,way
+park,Heaton Moor Park,387779,392147,way
+park,Heaton Norris Park,389203,390749,way
+park,Helicopter Park,378845,389155,way
+park,Hendham Vale,385176,400813,way
+park,Herristone Road Park,384403,402741,way
+park,Hesketh Park,387413,386250,way
+park,Heywood Memeorial Gardens,385618,410700,way
+park,Heywood Park,360832,398281,way
+park,Heywood Park,371388,407983,way
+park,High Crompton Park,392666,409887,way
+park,High Lane Park,395060,385506,way
+park,Higher Folds Park,367940,400878,way
+park,Higher Memorial Park,390089,401747,way
+park,Highfield Country Park,388340,393610,way
+park,Highfield Park,386953,386170,way
+park,Hollyhedge Park,383620,388248,way
+park,Hollywood Park,388783,389887,way
+park,Hope Park,368521,402095,way
+park,Hope Square,381784,403078,way
+park,Hopwood Park,386214,409563,way
+park,Houldsworth Park,389066,393496,way
+park,Hoyles Park,381787,411476,way
+park,Hullard Park,382292,396158,way
+park,Hulme Park,383350,396915,relation
+park,Humphrey Park,378224,395053,way
+park,Hyde Park,395037,395648,way
+park,Incline Park,390990,402797,way
+park,Irlam Linear Park,371817,393374,way
+park,Irlam Linear Park,372098,393472,way
+park,Irlam Linear Park,372130,393497,way
+park,Iron Waters,389884,416108,node
+park,Islington Park,382922,398471,way
+park,James Grigor Square,383747,397341,way
+park,John Leigh Park,376433,388392,way
+park,Jubilee Park,357586,399610,way
+park,Jubilee Park,387135,406306,way
+park,Jubilee Playing Fields,359968,412776,way
+park,Kay Gardens,380429,410634,way
+park,Kearsley Park,374904,404895,relation
+park,Kelsall Street Park,378491,391705,way
+park,King George Fields,397577,401624,way
+park,King George V Park,388890,396735,way
+park,King George V Playing Fields,357818,399419,way
+park,King George V Playing Fields,394179,399819,way
+park,King George V Playing Fields,399651,405741,way
+park,Kingsway Park,376799,395859,way
+park,Kingswood Park,386004,393591,way
+park,Kipling Park,357124,403547,way
+park,Kirkup Gardens,381988,387044,way
+park,Kitchen Wood,386668,405381,node
+park,LIVIA,378519,403133,way
+park,LIVIA,378691,402225,way
+park,Ladybarn Park,385987,392864,way
+park,Laithwaite Park,356420,405248,way
+park,Langley Hall Road Open Space,381587,404570,way
+park,Langworthy Park,380577,398667,node
+park,Langworthy Park,380665,398654,way
+park,Lees Park,395519,405354,way
+park,Lees Street Recreation Ground,389092,397085,way
+park,Leverhulme Park,373653,408876,relation
+park,Leyland Park,362008,403222,way
+park,Library Gardens,380275,410655,way
+park,Light Bourne Green,377937,401123,way
+park,Lightoaks Park,379287,400210,way
+park,Lily Lane park,387051,401558,node
+park,Limefield Park,386277,405676,way
+park,Limehurst Millenium Green,391474,401785,way
+park,Limeside Park,391655,402543,way
+park,Little Shakerley Common,369355,402298,way
+park,Liverpool Road Community Garden,357569,399041,way
+park,Longford Park,380807,394630,relation
+park,Longsight Park,373535,411852,way
+park,Lord Street Park,370587,392028,way
+park,Lostock Park,378197,395770,way
+park,Lower Memorial Park,388740,401652,way
+park,Lumb Lane Park,389384,384439,way
+park,Manchester Road Park,380322,410022,way
+park,Manchester Road Park,388858,392045,way
+park,Mandale Park,388900,412531,way
+park,Mandley Park,383416,401355,way
+park,Manley Park,382251,394678,way
+park,Manor Gardens,376693,394404,way
+park,Maple Avenue Park,386910,386712,way
+park,Marie Louise Gardens,383905,391287,way
+park,Marple Memorial Park,396071,388848,way
+park,Marylebone Park,358393,407315,way
+park,Maunders Field,387689,390735,way
+park,Mayfield Park,385133,397584,way
+park,Mellor Green,387505,386282,way
+park,Memorial Gardens,389500,413329,way
+park,Memorial Gardens,392077,386918,way
+park,Memorial Gardens,393737,408787,way
+park,Memorial Park,393359,411906,way
+park,Mersey Vale Nature Park,386483,389944,way
+park,Mersey Vale Nature Park,387265,390130,way
+park,Merseybank Park,383207,391618,way
+park,Mesnes Park,357897,406397,way
+park,Middleton Cons Crown Green Bowls Club,387000,406126,way
+park,Milky Button Park,381264,387699,way
+park,Millennium Park,394727,394719,way
+park,Mirrlees Fields,390915,387327,way
+park,Moat Walk Park,391416,393011,way
+park,Monmouth Park,381528,396897,way
+park,Monton Green,376545,399577,way
+park,Monton Green,376660,399616,way
+park,Moor Nook Park,379772,391024,way
+park,Moorside Park,376972,401577,way
+park,Morris Green Park,370236,406925,way
+park,Moses Gate Country Park,374307,406998,way
+park,Moss Bank Park,369205,411165,way
+park,Moss Park,378767,394785,way
+park,Moss Side Community Park,384063,395620,way
+park,Moss Side Millennium Green,383605,395618,way
+park,Mossley Park,397208,402052,way
+park,Moston Vale,386561,401177,way
+park,Mytham Park,375492,407037,way
+park,Nansen Park,380245,395796,way
+park,Navigation Park,377133,389014,way
+park,Neild Street Park,392550,403654,way
+park,New Alder Park,374836,399806,way
+park,Newcroft Park,378050,394247,way
+park,Newton Park,377360,390079,way
+park,Noddy's Playing Fields,390266,406294,way
+park,North Reddish Park,389407,394462,way
+park,Northenden Village Green,383165,390058,way
+park,Nuthurst Road Park,389159,402301,way
+park,Nutsford Vale,387864,395025,way
+park,Nuttall Park,379479,416280,way
+park,Oak Meadow,387428,386664,way
+park,Oakwood Park,378972,400605,way
+park,Oasis Outdoor Rest Area,391106,387632,way
+park,Offerton Parish Park,392312,388746,way
+park,Old Moat Park,384821,393405,way
+park,Old Station Park,363974,411363,way
+park,Openshaw Park,381627,410582,way
+park,Openshaw Park,388196,397654,way
+park,Ordsall Park,381579,397270,way
+park,Orford Road Playing Fields,388151,400022,way
+park,Orion Place,382395,399576,way
+park,Orrell Water Park,353200,403430,way
+park,Ostrich Lane Park,382244,403288,way
+park,Outwood Country Park,377921,406190,way
+park,Outwood Road Playing Fields,384637,385553,way
+park,Painswick Park,381766,386220,way
+park,Parkstone Park,389576,396507,way
+park,Parr Fold Park,373634,402358,way
+park,Parsonage Gardens,383607,398457,way
+park,Parsonage Pocket Park,385074,393034,way
+park,Patricroft Recreation Ground,376183,398014,way
+park,Peel Hall Park,383754,386808,way
+park,Peel Moat Open Space,387697,392507,way
+park,Peel Park,371618,403838,way
+park,Peel Park,382103,399043,way
+park,Penine Park,394265,392601,way
+park,Pennington Hall Park,365248,399024,way
+park,Penrhyn Park,387536,405126,way
+park,Peregrine Park,393034,387756,way
+park,Philips Park,380138,404106,way
+park,Philips Park,387175,399063,way
+park,Pickering Lodge Park,377956,389140,way
+park,Pier Quarter Garden,357673,405188,way
+park,Pigeon Triangle,384941,397729,way
+park,Platt Bridge Community Green,360479,402759,way
+park,Platt Fields Park,385201,394534,relation
+park,Platt Lane Play Area,359300,406066,way
+park,Pocket Park,376639,397676,way
+park,Poise Brook Park,392919,388408,way
+park,Prince's Park,372116,394066,way
+park,Princess Park,389229,403370,way
+park,Priory Gardens,379842,392692,way
+park,Public Toilets,366634,401012,node
+park,Purbeck Park,379102,413043,way
+park,Q Gardens,389226,411290,node
+park,Queen's Park,370724,409258,way
+park,Queen's Park,385410,400922,way
+park,Queen's Park,385991,411573,way
+park,Rabbit Hills Playing Fields,379545,401194,way
+park,Range Road Community Park,383274,395213,way
+park,Redvales Playing Fields,380280,409408,way
+park,Redwood Park,354258,404593,way
+park,Regent Square,381951,397752,way
+park,Ridgmont Park,365471,411366,way
+park,Roman Gardens,383256,397702,way
+park,Roman Road Dog Park,391207,402410,way
+park,Romiley Park,394543,390924,way
+park,Ronald Johnson Playing Fields,388026,402069,way
+park,Rose Vale Park,384609,386624,way
+park,Royle Basin,385683,398984,node
+park,Royton Park,391990,408013,way
+park,Rumworth Park,369948,407847,way
+park,Ryebank Fields,381083,394581,way
+park,Sackville Gardens,384432,397806,way
+park,Sand Street,385010,399810,way
+park,Sandhills,385271,400069,way
+park,Sandywell Millennium Green,388867,397733,way
+park,Saxon Saint Park,386309,399255,way
+park,Scholes Park,384375,387840,way
+park,School Field,370872,392702,way
+park,Seven Acres Country Park,373606,409955,way
+park,Seymour Park,381971,395902,way
+park,Sharples Park,371822,412393,way
+park,Shaw Heath Recreation Ground,389295,389036,way
+park,Sholver Millennium Green,394952,407949,way
+park,Sibley Park,358477,399738,way
+park,Siddington Avenue Park,388722,388544,way
+park,Slade Lane Community Garden,386976,395325,way
+park,Smedley Dip,385243,400499,way
+park,Smithy Bridge park,393086,415159,way
+park,South Park,387226,384483,way
+park,South Reddish Park,389414,391895,way
+park,Springbank Park,376606,387006,way
+park,Springs Community Green,381089,409979,way
+park,St Andrew's Field,387653,391810,way
+park,St Catherine's Wood,384756,399659,way
+park,St John's Garden,380830,411032,way
+park,St John's Gardens,383311,397941,way
+park,St Margaret's Garden of Remembrance,375960,387759,way
+park,St Mary's Park,373280,404003,way
+park,St Mary's Park,381621,403547,way
+park,St Michael's Flags,384402,399141,way
+park,St. Thomas' Recreation Ground,390507,389611,way
+park,Stalybridge Country Park,398124,399224,way
+park,Stamford Park,377386,387540,way
+park,Stamford Park,395523,399388,way
+park,Stanley Hall Park,386181,384294,way
+park,Stanney Brook Park,392105,412099,way
+park,Stoneleigh Park,393700,406454,way
+park,Strinesdale,395651,406580,way
+park,Stubshaw Cross Heritage Garden,358590,399909,way
+park,Stubshaw Park,358927,399914,way
+park,Sunny Bank Wood,381476,406978,way
+park,Sunny Brow Park,388591,395862,way
+park,Sunny Days Play Area,380413,391032,way
+park,Sunnybank Park,389420,398668,way
+park,Sunnyside Park,370763,407186,way
+park,Sunset Hill viewpoint,379254,408605,node
+park,Swan Meadow Play Area,398224,407929,way
+park,Swinton Grove Park,385443,396245,way
+park,Symphony Park,384274,397381,way
+park,Tamworth Street Park,391298,404391,way
+park,Tayfield Road Park,382542,386565,way
+park,The Brian Kidd Recreational Facility,385282,399157,way
+park,The Common,371834,401350,way
+park,The Common,371996,401368,way
+park,The Green,375119,401700,way
+park,The Green,380377,397335,relation
+park,The Tip,400450,407956,way
+park,The Triangle,393353,395962,way
+park,The water mill gardens,380949,401853,way
+park,Thomasson Park,371060,410128,way
+park,Thorn Grove Park,387614,385118,relation
+park,Thornfield Park,387224,391170,way
+park,Thornley Park,390047,395605,way
+park,Three Sisters,377603,399692,way
+park,Timperley Green,379304,389009,way
+park,Tonge Park,373125,410217,way
+park,Top Field,371095,412851,way
+park,Top Mill Park,380106,417544,way
+park,Torkington Park,392642,386653,way
+park,Town Meadow Park,377680,413012,way
+park,Trafford Ecology Park,379212,397435,way
+park,Trinity Park,382820,398835,way
+park,Truffet Park,385440,406261,way
+park,Unity Park Play Area,389769,392862,way
+park,University Green,384383,396720,way
+park,Vale Common,390026,394021,way
+park,Vernon Park,390819,390725,way
+park,Viaduct Park,389242,390214,relation
+park,Vicars Hall Lane Village Green,371979,400425,way
+park,Victoria Mill Park,385812,399196,way
+park,Victoria Park,378401,401420,way
+park,Victoria Park,379375,394705,way
+park,Victoria Park,392421,395329,way
+park,Victoria Park (Besses),380851,405513,way
+park,Victoria Street Community Garden,379937,397162,way
+park,Village Green,370361,399975,way
+park,Village Green,397447,386369,way
+park,Vimto Park,384566,397675,way
+park,Vincent Park,396199,395007,way
+park,Vine Street Park,389407,396726,way
+park,Viridor Wood,359781,400567,way
+park,Walkden Gardens,379337,391327,way
+park,Walmesley Park,360542,404888,way
+park,Walton Park,378078,390873,way
+park,Waterhead Park,394800,406006,way
+park,Wellacre Country Park,373813,394282,node
+park,Wellfield Lane Park,379223,387351,way
+park,Wellington Barracks Playing Fields,378617,410410,way
+park,Werneth Park,391462,404041,way
+park,West End Park,393000,398513,way
+park,West Gorton Community Park,386676,396858,way
+park,West Gorton Community Park,386716,396792,way
+park,West Point Gardens,386888,394304,way
+park,Westleigh Park,364879,401305,way
+park,Westminster Road Park,390717,401625,way
+park,Westwood Park,375648,399583,way
+park,Whitefield Park,380673,406117,way
+park,Whitehead Gardens,377477,413326,way
+park,Whitehead Gardens,380183,410306,way
+park,Whitehead Park,379150,410854,way
+park,Whittaker Lane Grass Patch,382061,403578,way
+park,Whitworth Park,384820,395837,way
+park,Wince Brook Fields,387929,405107,way
+park,Wingates,365020,407240,way
+park,Winton Park,375538,398892,way
+park,Wonderland Park,386217,396508,way
+park,Woodheys Park,376474,390392,way
+park,Woodlands Park,391627,389772,way
+park,Woodnook Park,353319,409751,way
+park,Woodsend Park,373897,394889,way
+park,Woodstock Park,375924,389589,way
+park,Woodview Community and Nature Area,398841,400869,way
+park,Worthington Park,379513,391967,way
+park,Yasmin Gardens Park,391648,405976,way
+park,`The Poacher' Park,362666,409342,way
+park,the bonk park,392656,414843,way
+parking,22 Rochdale Road Car Park,384935,399262,way
+parking,247Hotel.com Car Park,391600,404405,way
+parking,75 Dale Street,384753,398214,relation
+parking,75 Dale Street,384753,398214,way
+parking,A&E Drop Off Only,358457,407025,way
+parking,A580 Wardley Park and Ride Car Park 1,375669,401875,way
+parking,A580 Wardley Park and Ride Car Park 2,375509,401953,way
+parking,A580 Wardley Park and Ride Car Park 3,375477,402027,way
+parking,APH (Sharston),382910,389462,way
+parking,APH (Sharston),383043,389377,way
+parking,Abbey Lakes Car Park,352616,405036,node
+parking,Ableworld,358052,405269,way
+parking,Acton Square Car Park,381952,398567,way
+parking,Ahmadiyya Muslim Community Centre Car Park,363731,411843,way
+parking,Alexandra Park Car Park,393045,403948,way
+parking,Ancoats Mobility Hub,385164,398899,way
+parking,Andrew Street Car Park,396472,390787,way
+parking,Aquatics Centre Car Park,384673,396935,way
+parking,Armoury Street Car Park,389328,389699,way
+parking,Arndale Centre,384209,398594,way
+parking,Arnold's Yard,376749,388127,way
+parking,Arundel Street Car Park,382825,397372,way
+parking,Ascroft Street Car Park,392638,404917,way
+parking,Asda Car Park,390776,405519,way
+parking,Ashbrooks,378411,392113,way
+parking,Ashton Moss Park and Ride,392080,398720,way
+parking,Ashton on Mersey Golf Club,377184,393088,way
+parking,Ashton on Mersey Golf Club,377224,393079,way
+parking,Astley Street,369059,401874,way
+parking,Atkinson Road (East) Car Park,376779,394516,way
+parking,Aytoun Street,384544,397953,way
+parking,BT,378322,392069,way
+parking,BT,378350,392089,way
+parking,BT,378355,392044,way
+parking,BT,383597,398690,way
+parking,Back Cheapside 2 Car Park,371720,409039,way
+parking,Back Cheapside Car Park,371714,409060,way
+parking,Bamford Street Car Park,389807,389974,way
+parking,Barrow Bridge Car Park,368754,411769,way
+parking,Beach Hotel Carpark,393300,414937,way
+parking,Birley Multi-Storey Car Park,383758,396555,way
+parking,Blackrod Station,362393,410571,way
+parking,Bloom Street,384425,397948,way
+parking,Bloom Street Car Park,384356,397920,way
+parking,Blue Car Park G,386786,399052,way
+parking,Blue Car Park H,386589,399021,way
+parking,Blue Car Park J,386510,398847,way
+parking,Blue Car Park K,386587,398864,way
+parking,Blue Car Park L,386671,398888,way
+parking,Bolton Shopping Park Parking,371635,408599,way
+parking,Bow Street Car Park,393022,405024,relation
+parking,Brabyns Brow Car Park,396445,389377,way
+parking,Bradshaw Street Car Park,392853,405156,way
+parking,Bramall Hall Car Park,388802,386300,way
+parking,Bramhall Precinct Car Park,389033,384665,way
+parking,Brewery Visitors Car Park,389840,390360,way
+parking,Bridge Car Park,371626,406155,way
+parking,Bridge Street Car Park,383380,398365,way
+parking,Bridgefield Street Car Park,389432,390665,way
+parking,Bridgewater Hall Pay-On-Arrival Car Park,383555,397410,way
+parking,Bridgewater Hotel car park,374844,400249,relation
+parking,Broadbottom P&R,399057,393805,way
+parking,Brooklands Metrolink Car Park,378352,391043,way
+parking,Browncross Street Car Park,383262,398508,way
+parking,Browncross Street Car Park,383292,398529,way
+parking,Buckingham Row NHS Staff Car Park,358353,406108,way
+parking,Bull's Head,392393,386777,way
+parking,Bulls Head Car Park,378524,392171,way
+parking,Bury Interchange P&R,380364,410508,way
+parking,Bus Park,386244,394556,way
+parking,Bus Parking,381007,386047,way
+parking,Byron Street Car Park,392066,407798,way
+parking,CCP Parking Gould Street,384659,399257,relation
+parking,Cable Street Car Park,384675,398773,way
+parking,Capital Quay,381274,397100,way
+parking,Car Park,379218,395486,way
+parking,Car Park,379604,407717,way
+parking,Car Park 1,371720,390805,way
+parking,Car Park 1,381056,395718,way
+parking,Car Park 1,381452,396608,way
+parking,Car Park 2,371630,390862,way
+parking,Car Park 2,380977,395674,way
+parking,Car Park 2,381426,396707,way
+parking,Car Park 3,380872,395496,way
+parking,Car Park A (staff parking),385185,392433,way
+parking,Car Park C (multi-storey),384772,392703,way
+parking,Car Park D,384333,396632,way
+parking,Car Park E,384510,396222,way
+parking,Car Park F,384741,396258,way
+parking,Car Park G,384843,396501,way
+parking,Car Park G,384963,396475,way
+parking,Car Park No 1,369916,400772,way
+parking,"Car Park for St Vincent de Paul RC Church, School and Parish Centre",387067,414105,way
+parking,Cargo 1 staff,380777,385158,way
+parking,Cargo 2 staff,380972,384971,way
+parking,Carl Park D,384928,392253,way
+parking,Cars,384883,407937,way
+parking,Castle Clough Car Park,398827,401071,relation
+parking,Castleton Manchester P&R,388312,410618,way
+parking,Cemetery parking,393455,409270,way
+parking,Chadwick Car Park,371642,406340,way
+parking,Chapel Lane car park,358454,405268,way
+parking,Cheetham Street central parking,389729,413689,way
+parking,Chester Street Car Park,384161,397334,node
+parking,Chorlton Street,384335,397923,way
+parking,Church Road/Woods Lane Car Park,387581,385484,way
+parking,Church Street,384402,398529,way
+parking,Church Street Car Park,385679,388685,way
+parking,Churchgate Car Park,389826,390455,way
+parking,CitiPark AO Arena,384020,399143,way
+parking,CitiPark Tariff Street,384886,398280,way
+parking,Civic Buildings Car Park,389578,389999,way
+parking,Civic Centre Car Park,392319,405163,way
+parking,Clarity Car Group,391128,390913,way
+parking,Clarity Car Group,391179,390944,way
+parking,Coach Park,377067,396312,way
+parking,Coaches,384697,408041,way
+parking,Colleague / Visitor,391355,411210,way
+parking,Cooper Car Park,371527,406093,way
+parking,Corrie School Car park,392694,394197,way
+parking,Crossley Playing Fields (Folds Green),390272,404859,way
+parking,Crossley Playing Fields (Petworth Road),390684,404823,way
+parking,Cutacre Country Park car park,369792,405431,way
+parking,Dantzic Street Car Park,384325,399179,way
+parking,Darley Street Car Park,374049,405963,way
+parking,Deane Road,371160,408855,way
+parking,Delaney Car Park,381873,399203,way
+parking,Derby Street Car Park,369118,402075,way
+parking,Derker Metrolink P&R,393413,405891,way
+parking,Deva Court,382259,396459,way
+parking,Disabled Car Park,364186,411479,way
+parking,Disabled Parking,385202,395928,way
+parking,Doctor's Nook,365728,400240,way
+parking,Doffcocker Lodge Car Park,368725,410448,way
+parking,Drop & Go,382418,385246,way
+parking,Drop-off and disabled parking,385101,396045,way
+parking,Duckworth Arms Carpark,380045,418274,way
+parking,Dukes Drive Car Park,376343,399653,way
+parking,E1 / E2 - Old Trafford,381034,396333,way
+parking,E3 - Old Trafford,380957,396464,way
+parking,East Didbury Metrolink P&R,385642,390561,way
+parking,East View Car Park,386836,405916,way
+parking,Eccles Station,377908,398817,way
+parking,Education Centre Car Park,371807,406192,way
+parking,Edward Street Car Park,389785,390023,way
+parking,Edwards,358359,406184,way
+parking,Elton Reservoir Car Park,379026,409791,way
+parking,Empress Street Car Park,382175,396619,way
+parking,Ernsting Car Park,371542,406194,way
+parking,Etherow Country Park Car Park,396550,390853,way
+parking,Euro Car Parks Rochdale Road,384529,398912,relation
+parking,Event Parking,370521,400014,way
+parking,Exchange Tenant Car Park,389406,389859,way
+parking,Farnworth Leisure Centre Parking,373699,405715,way
+parking,Faulkner Street,384173,398023,way
+parking,Fire & Rescue Service Training Centre: Car Park,384905,398995,way
+parking,Fleet Street,393753,398813,way
+parking,Flixton Road Pay & Display Car Park,374636,394226,way
+parking,Forum Car Park,382398,387069,way
+parking,Foxdenton Hall Car Park,389505,404787,way
+parking,Freckleton Street NHS Multistorey Car Park,358411,406711,way
+parking,Free Drop Off,381567,385973,way
+parking,Glenmay Court resident's parking,379271,394934,way
+parking,Golden Hill Park Car Park,376385,395030,way
+parking,Goulden Street Carpark,384673,398926,way
+parking,Grafton Street Car Park,394780,395262,way
+parking,Great Northern,383563,397800,node
+parking,Greengate,383604,398937,way
+parking,Greenheys Community Car Park,384648,396080,way
+parking,Grey Car Park C,386925,398388,way
+parking,Grey Car Park D,387002,398362,way
+parking,Guests Car Park,389891,384629,way
+parking,Gun Street Car Park,384785,398658,way
+parking,HGVs,384738,408074,way
+parking,HGVs and Coaches,384830,407836,way
+parking,Hare and Hounds Car Park,399728,405716,way
+parking,Harrogate Street Car Park,358474,405410,way
+parking,Hathersage Road Multistorey Car Park,385397,395902,way
+parking,Hazel Grove Park and Ride,392647,386362,way
+parking,Hazel Grove Rail P&R,391980,386771,way
+parking,Health Centre Parking,389264,384802,way
+parking,Heaton Park Metrolink P&R,382433,403778,way
+parking,Heyrod Village Hall Carpark,397232,400104,way
+parking,Highbarn Street Long Stay Car Park,392052,407697,way
+parking,Higher Folds Sports and Social Club car park,368141,400933,way
+parking,Hilti Car Park,381017,396569,way
+parking,Hinton Street Car Park,384767,399164,way
+parking,Hobson Street Car Park,392644,404703,way
+parking,Holiday Inn Express parking,380963,397074,way
+parking,Hollinwood ARLFC Private Car Park,390449,403959,way
+parking,Hollinwood Metrolink Park & Ride,390279,402493,way
+parking,Holts Arms Car Park,352644,402665,way
+parking,Horwich Parkway Station Parking,364244,409269,way
+parking,Horwich Parkway Station Parking,364419,409176,way
+parking,Horwich Saint Mary's Football Club,363209,412011,way
+parking,Hulme High Street Retail Park,383738,396130,way
+parking,Hulme Street Car Park,383932,397251,way
+parking,Hunter's Lane parking,389765,413695,way
+parking,Hunters Manchester Airport Parking,385634,384841,way
+parking,IKEA Click and Collect Parking,393347,399379,way
+parking,Imperial War Museum North,380184,397057,way
+parking,Incom,380485,396733,way
+parking,Irwell Carpark,382143,398467,way
+parking,JetParks 1,381678,385928,way
+parking,JetParks Ringway,383645,385666,way
+parking,John Lewis Customer Collections,377219,396410,way
+parking,Jolly Carter car park,375880,398832,way
+parking,Junction Inn,397440,410657,way
+parking,Kent Street Car Park,389699,412611,way
+parking,Kidz Corner Childcare parking,382182,397413,way
+parking,King George V Playing Fields Car Park,399679,405743,relation
+parking,King William Pub Car Park,372951,414517,way
+parking,Kitchener Car Park,371702,406183,way
+parking,L Block Car Park,371821,406371,way
+parking,Lacy Street Car Park,379711,394333,way
+parking,Ladybird Fitness Club for Women,356723,404995,way
+parking,Lake Car Park,383258,403684,way
+parking,Leigh Town Hall Parking,365595,400208,way
+parking,Leisure Centre (Staff Parking),377125,387945,way
+parking,Leisure Centre car park,377070,387881,way
+parking,Leverhulme Athletics Stadium Parking,373879,408535,way
+parking,Library & Sure Start,356273,410109,way
+parking,Library Street,365579,405999,way
+parking,Library and Health Centre Car Park,389210,384822,way
+parking,Lidl,355304,404436,way
+parking,Lidl,355933,410491,way
+parking,Life Church car park,384931,385311,way
+parking,Limbert Multistorey Car Park,385084,402415,way
+parking,Little Lever Working Mens Club Car Parking,375667,407425,way
+parking,Loonies Court,389529,390004,way
+parking,Lord Street,365965,400111,way
+parking,Lord Street 1,389511,390052,way
+parking,Lord Street 2,389503,390085,way
+parking,Lord Street Car Park,363720,411862,way
+parking,Lowry,380617,397244,way
+parking,Major Street Car Park,384467,398061,way
+parking,Mallet Car Park,371387,406374,way
+parking,Manchester Boundary Lane,384143,396694,way
+parking,Manchester Golf Club Car Park,388243,408591,way
+parking,Mansion House Car park,376617,389052,way
+parking,Market Place Car Park,371675,409538,node
+parking,Market Place Car Park,393839,408923,way
+parking,Marple Golf Club,395438,387408,way
+parking,Marple Station Car Park,396330,389301,way
+parking,Massie Street (East),385803,388598,way
+parking,Massie Street (West),385728,388531,way
+parking,Mcvities Overflow Car Park,387957,392815,way
+parking,Meadway East Car Park,389228,384380,way
+parking,Meadway West Car Park,389190,384360,way
+parking,Medica Centrel Staff,376422,399534,way
+parking,Mellor Road Car Park,387526,386332,way
+parking,Members Car Park,389935,384514,way
+parking,Merseyway Shopping Centre,389479,390484,way
+parking,Mesnes Terrace Multi-Storey Car Park,358299,406012,way
+parking,Mill Gate,380704,410828,way
+parking,Millgate,358442,405601,way
+parking,Mills Hill Station Car Park,388793,406144,way
+parking,Milne Street Car Park,393895,408788,way
+parking,Milnrow Metrolink P&R,392733,412406,way
+parking,Minerva Car Park,371886,406176,way
+parking,Monton Car Park,376812,399478,way
+parking,Moorhey Street (2) Car Park,393821,404891,way
+parking,Morrisons Parking,371650,408781,way
+parking,Muti-Story Car Park,384875,396262,way
+parking,N2 - Old Trafford North,380692,396511,way
+parking,N2 - Old Trafford North,380788,396486,way
+parking,N3 - Old Trafford,380234,396491,way
+parking,N4 - Old Trafford,380246,396720,way
+parking,N5 - Old Trafford,380263,396582,way
+parking,NCP Manchester Circle Square,384402,397308,way
+parking,NCP Manchester Flightpath,384131,385973,way
+parking,NCP Manchester Palace,384211,397673,way
+parking,NCP Manchester Spinningfields,383191,398169,way
+parking,NCP Oxford Street,383988,397690,way
+parking,NCP Salford New Bailey,383097,398383,relation
+parking,NCP Salford Stanley Street,383019,398267,way
+parking,NCP Stockport Exchange Station,389357,389806,way
+parking,NCP Stockport Merseyway Redrock,389280,390530,way
+parking,NHS Car Park,384915,396271,way
+parking,Navigation Road Park & Ride,377234,388820,way
+parking,New Islington Tram Parking,385524,398255,way
+parking,New Street (Long Stay) Car Park,399817,405793,way
+parking,New Street Parking,395235,404646,way
+parking,Newbridge Lane Car Park,389881,390548,way
+parking,Nicholson Car Park,371403,406287,way
+parking,Norbury Church,392395,386635,way
+parking,North Gate Car Park,387466,398407,way
+parking,Nye Bevan House Patients Parking,389780,412737,way
+parking,Nye Bevan House Staff  Parking,389817,412584,way
+parking,OMC Motorgroup Car Park,391573,404434,way
+parking,Oaklands Drive Car Park,378293,392050,way
+parking,Octagon Car Park,371612,408996,way
+parking,Old School Court,376985,399607,way
+parking,Oldham Mumps Metrolink P&R,393175,405130,way
+parking,Oldham Mumps Metrolink P&R,393228,405172,way
+parking,Orange Car Park,386967,398571,way
+parking,Ordsall Lane East Car Park,382940,398385,way
+parking,Orient 10 & 11,376914,396384,way
+parking,Orient 12,376805,396449,way
+parking,Outpatients Car Park,380543,388207,way
+parking,Overflow Parking,381497,390027,way
+parking,Oxford Court,383917,397757,way
+parking,Pall Mall Court Private Parking,383964,398331,node
+parking,Park Avenue,383618,397609,way
+parking,Park Cakes Bakery North Car Park,392775,403087,way
+parking,Park Parade,394293,410228,way
+parking,Park Street Car Park,383958,399267,way
+parking,Parked Order Bays,379510,394092,way
+parking,Parking Area,395228,407971,way
+parking,Parking for the Relish customers,389413,389732,way
+parking,Patient and Visitor Car Park 1,392093,406278,relation
+parking,Patient and Visitor Car Park 2,392092,406134,way
+parking,Patient and Visitor Car Park 3,391751,406374,way
+parking,Patient and Visitor Car Park 4,391871,406201,way
+parking,Patient and Visitor Car Park 6,392067,406397,way
+parking,Pavilion Square,365419,405815,way
+parking,Peary Street Car Park,384857,399339,way
+parking,Peel 4 & 5,377199,396620,way
+parking,Peel 5A,377291,396462,way
+parking,Peel 6A & 6B,377280,396227,way
+parking,Peel 8,377122,396258,way
+parking,Peel 9,377035,396392,way
+parking,Peel Centre,390004,390783,way
+parking,Peel Street Car Park,390979,405227,way
+parking,Pembrooke Court,392363,386865,way
+parking,Pendleton Police Station,381194,399339,way
+parking,Pennington Flash,364338,398452,way
+parking,Pepper Lane Chippy,355487,411253,way
+parking,Piccadilly Gardens Car Park,384547,398174,way
+parking,Piccadilly Station Car Park,384918,397955,way
+parking,Piper Hill Specialist Support School Car Park,381578,387648,way
+parking,Precinct Car Park,391888,407772,relation
+parking,Premier Inn parking,380923,396589,way
+parking,Public Parking,380643,392440,way
+parking,Purple Car Park,386635,398554,way
+parking,Q-Park Deansgate North,383759,398859,way
+parking,Q-Park First Street,383772,397416,node
+parking,Q-Park Piccadilly Place,384630,397855,node
+parking,Quarry Car Park,396027,392825,way
+parking,Quay Street Car Park,383316,398550,way
+parking,Queen Street Car Park,392811,404995,way
+parking,Queens Road Car Park,392904,404362,way
+parking,RCP Parking Baird Street,385000,397940,way
+parking,RRG Altrincham,376937,389938,way
+parking,Radcliffe Metrolink P&R,378767,407382,way
+parking,Radclyffe Park Car Park,381483,397461,way
+parking,Ramsbottom Cricket and Football Club Parking,379366,416630,way
+parking,Ramsbottom train station,379281,416725,way
+parking,Reach Printing Services Main Staff Car Park,390215,402516,way
+parking,Rear Quadrangle,384494,396531,relation
+parking,Red Lion Car Park,386280,388763,way
+parking,Reed Hill Car Park,389674,413633,way
+parking,Regent 1 & 2,376902,396827,way
+parking,Regent 3,376844,396951,way
+parking,Rexel Parking,382186,397310,way
+parking,Ridge Quarry View Point,396464,386706,way
+parking,Ridgeway Car Park,371867,406354,way
+parking,River Street Car Park,389851,413307,way
+parking,Robin Hood Car Park,379186,394327,way
+parking,Rochdale Leisure Centre Car Park,390284,413456,way
+parking,Rochdale Road Car Park,392243,405128,relation
+parking,Rochdale Road Car Park,393763,409096,way
+parking,Rochdale Station Park & Ride,390095,412606,way
+parking,Rodney Street Car Park,358409,405420,way
+parking,Roman Street,384301,398561,way
+parking,Roscoe Street Car Park,393168,404980,way
+parking,Rose Hill Railway Station,394982,388803,way
+parking,Rowlands Car Park,371855,406416,way
+parking,Royal Mail,379054,392160,way
+parking,Rusholme Dickenson Road,385376,395021,way
+parking,S.A.M.E.S Club Car Park,378187,390870,way
+parking,SIP Swan Street,384557,398788,way
+parking,Sackville Street,384273,397862,way
+parking,Sainsbury's,392739,404751,way
+parking,Sainsbury's Car Park,376805,387439,way
+parking,Sainsbury's Car Park,382420,397821,relation
+parking,Sainsbury's Car Park,382420,397821,way
+parking,Sainsbury's Lower,392771,404733,relation
+parking,Sale Station,378931,391984,way
+parking,Sale Water Park Car Park,380715,392480,way
+parking,Salford Museum,382046,398721,node
+parking,Salford Van Hire Parking,383920,399576,way
+parking,Sandhills,396844,398642,way
+parking,Science & Industry Museum,383027,397893,way
+parking,Securapark,382638,386934,way
+parking,Seven Acres Car Park,373470,410466,way
+parking,Shudehill Car Park,384354,398876,relation
+parking,Shudehill Interchange NCP,384272,398785,way
+parking,Silk Close,390015,390235,way
+parking,Smithy Lane Car Park,399825,405728,way
+parking,Southgate Street Car Park,392922,404869,relation
+parking,Spaw Street Arches,383260,398548,way
+parking,Spinning Gate,365974,399962,way
+parking,Sports Direct,378372,392127,way
+parking,Sports Direct,378422,392087,way
+parking,Square One,385213,397785,way
+parking,St Edmund Street Car Park,371365,409334,way
+parking,St Margaret's Car Park,382491,404666,way
+parking,St Martins Church,377223,393027,way
+parking,St. John Street Car Park,395359,404646,way
+parking,Staff,355657,404823,way
+parking,Staff & Visitor Car Park 1,392084,405263,way
+parking,Staff & Visitor Car Park 2,392021,405191,way
+parking,Staff Car Park,385203,397067,way
+parking,Staff Cark Park,392111,389370,way
+parking,Staff East,383652,385021,way
+parking,Staff South,380884,384354,way
+parking,Staff West,381083,386074,way
+parking,Stagecoach Bus Parking,389153,390186,way
+parking,Stamford Quarter Car Park,376796,387973,way
+parking,Stamford Quarter Car Park,376893,387987,relation
+parking,Standish Leisure Centre,356866,410287,way
+parking,Standish Medical Practice,356243,410013,way
+parking,Station Approach,384730,398017,way
+parking,Station Car Park,358201,405421,way
+parking,Station Drop-Off/Pick-Up,362449,410607,node
+parking,Station car park,377057,387943,way
+parking,Stockport Masonic Guildhall Public Car Park,389734,389540,way
+parking,Stone Street Car Park,383260,397731,way
+parking,Store Street,384822,398040,way
+parking,Street Station,380227,410713,way
+parking,Strinesdale Reservoir Car Park,395552,406275,way
+parking,Swan Lane Car Park,370809,407925,way
+parking,Swimming Baths Car Park,393784,408815,way
+parking,T.S. Hawkins Parking Lot,391158,390966,way
+parking,T1 Meet & Greet,382004,385247,way
+parking,T1 Multi-Storey,381906,385115,way
+parking,T1 Short Stay,381886,385265,way
+parking,T1/T3 Mid Stay,382469,385161,way
+parking,T2 Drop Off,381515,385700,way
+parking,T2 Meet & Greet,381565,385697,node
+parking,T2 Multi-Storey East / T2 M&G,381549,385725,way
+parking,T2 Multi-Storey West,381258,385885,way
+parking,T2 Pick Up,381304,385833,node
+parking,T3 Arrivals,382130,384988,node
+parking,T3 Meet & Greet,382204,385061,node
+parking,T3 Multi-Storey,382183,385039,way
+parking,T3 Pick Up,382162,385123,node
+parking,Taylor Street Car Park,395288,404717,way
+parking,Tesco Car Park,396502,398398,way
+parking,Tesco Extra Car Park,380853,399233,way
+parking,Tesco Extra Car Park,390035,391088,way
+parking,Tesco Metro carpark,387392,393923,way
+parking,Tesco Staff Parking,371942,393474,way
+parking,Tesco overflow car park,379249,416771,way
+parking,The Barton Arms car park,375101,400176,way
+parking,The Bluebell car park,376686,399593,way
+parking,The Boundary Pub and Restraunt Car Park,392436,397670,way
+parking,The Brewhouse Car Park,371365,413038,way
+parking,The Buck Car Park,377296,392649,way
+parking,The Crown,363454,411851,way
+parking,The Garage,380141,397468,way
+parking,The Moorings car park,372677,400382,way
+parking,The Pitch Car Park,380283,397458,way
+parking,The Plough Car Park,377371,392668,way
+parking,The Quad Visitor Parking,386087,394679,way
+parking,The Range Parking,371600,411656,way
+parking,The Rock Car Park,380912,410918,way
+parking,The Spindles Car Park,392495,404880,way
+parking,The Station Drop Off,381880,385415,way
+parking,Thurloe Street Car Park,385236,395323,way
+parking,Topp Way,371494,409618,way
+parking,Toughsheet Community Stadium Car Parking,364433,409661,way
+parking,Town Hall Car Park,391028,405368,way
+parking,Town Square,392647,404992,node
+parking,Townley Terrace,396047,388610,way
+parking,Trafford Palazzo,377559,396897,way
+parking,Travis St Car Park,384882,397719,way
+parking,Tyro Street Shoppers Car Park,392718,403414,way
+parking,Vallance Centre Car Park,385224,397070,way
+parking,Vetenary Car Park,388424,410306,way
+parking,Victoria Road Car Park,376994,386906,node
+parking,Victoria Street Car Park,390975,405379,way
+parking,Village Overflow Car Park,394028,396543,way
+parking,Visitors Car Park,385087,399022,way
+parking,W1 - Stretford End,380588,396240,way
+parking,W2 - Old Trafford,380506,396363,way
+parking,WCC Car Park,375004,399738,way
+parking,Warburtons Bakery Parking,371786,410635,way
+parking,Warrener Street Car Park,379777,391501,way
+parking,Warrington Street Car Park,395230,404573,way
+parking,Water Street,358479,405916,way
+parking,Water Street Parking,393626,399122,node
+parking,Waterloo Street Car Park,392999,404865,way
+parking,Waterside,379006,392103,way
+parking,Welch Hill Street,365207,399950,way
+parking,Wellington Street (Long Stay) Car Park,390708,405488,way
+parking,Werneth Primary Care Centre Patient Car Park,391449,404484,way
+parking,Werneth Primary Care Centre Staff Parking Only,391408,404552,way
+parking,Werneth Suite Private Car Park,391291,403461,way
+parking,West Gate Car Park,387289,398168,way
+parking,Westhoughton High School,365894,406017,way
+parking,Westhulme Street Oldham Car Park,391807,405982,way
+parking,Westway Car Park,393877,409003,way
+parking,Westwood Park Car Park,391755,406156,relation
+parking,Whitefield Park,380685,406178,way
+parking,Wigan Adult Learning Centre,358216,406125,way
+parking,Wigan RLFC Central Park Ground (old location),358645,406153,way
+parking,Wilderswood,365125,412441,way
+parking,Wilds Car Park,358057,405480,way
+parking,Willows Lane Car Park,370563,407832,way
+parking,Worthington Lakes,358004,410456,node
+parking,Wythenshawe Hospital Staff Car Park,380604,387649,way
+parking,Wythenshawe Interhchange Car Park,382480,387145,way
+parking,Wythenshawe Town Centre,382575,386880,way
+parking,Yellow Car Park A,386591,398433,way
+parking,Yellow Car Park B,386678,398414,way
+parking,York Street Manchester,384242,397555,way
+retail,Afflecks,384418,398449,relation
+retail,Alexandra Retail Park,392818,404547,way
+retail,Altrincham Retail Park,376461,389303,relation
+retail,Anchor Plaza,391625,405286,node
+retail,Ancoats Car Sales,385139,398988,way
+retail,Arcades Shopping Centre,393745,399201,way
+retail,Asda,365302,400877,way
+retail,Asda,383693,396302,way
+retail,Asda,395912,388730,way
+retail,Ashton Retail and Leisure Park,393601,399390,way
+retail,Atlantic Street Retail Park,376526,389094,way
+retail,BP,383170,389520,way
+retail,Beech Hall Farm Garden Centre,367236,406048,way
+retail,Biza Tax & Duty Free,381463,385604,node
+retail,Black Bull,356236,410209,way
+retail,Bolton Gate Retail Park,371934,410022,way
+retail,Bolton Shopping Park,371509,408578,way
+retail,Bradford Inn,386173,398971,way
+retail,Bredbury Shops,391979,391109,way
+retail,Bridgewater Retail Park,376761,389172,way
+retail,Broadway Green Retail Units,389552,405028,way
+retail,Brookside Garden Centre,392584,385271,way
+retail,Brookway Retail Park,380190,389512,way
+retail,Burnden Park,372504,408122,way
+retail,Bury Road Service Station,387897,412934,way
+retail,Bury The Rock,380780,410916,way
+retail,Castlemore Retail Park,381085,396216,way
+retail,Central Park,358643,406191,way
+retail,Central Retail Park,372033,408597,way
+retail,Cheadle Hulme Shopping Centre,387519,386801,relation
+retail,Cheetham Hill Retail Park,384290,400266,way
+retail,Chorlton Precinct,381602,394080,way
+retail,Clarendon Shopping Centre,394941,394919,way
+retail,Crow Orchard Service Station,353974,410712,way
+retail,Crown Point North,392263,395770,way
+retail,Cumberland Place Service Station,377741,398905,way
+retail,Curry Mile,385181,395366,way
+retail,DACE German Car Centre,388695,392123,way
+retail,Daniel Maxwell Car Sales,385954,388822,way
+retail,Darby's Garden Centre,365408,406788,way
+retail,Dobbies,378676,387480,way
+retail,Edgeley Shopping Centre,389021,389476,way
+retail,Elk Mill Shopping Park,390954,406853,way
+retail,Ellesmere Centre,373539,403263,way
+retail,Esso,381217,404887,way
+retail,Evans Halshaw,376845,389577,way
+retail,Fallowfield Retail Park,386504,394063,way
+retail,Firwood Service Station,373035,411031,way
+retail,Freight Island,385016,397634,way
+retail,Gerard Retail Park,357886,399018,way
+retail,Gordon Riggs Garden Centre,391069,412399,relation
+retail,Gorton Service Station,388237,396207,way
+retail,Greensway,357775,399085,node
+retail,Greyhound Service Station,366954,398271,way
+retail,Gulf,383534,399892,way
+retail,Harpurhey Shopping Centre,386085,401738,way
+retail,Heywood Shopping Centre,385706,410727,way
+retail,Hindley Service Station,362355,403841,way
+retail,Hollinwood Service Station,390786,402951,way
+retail,Horwich Service Station,364435,410703,way
+retail,Hulme Community Garden Centre,383557,396484,way
+retail,Hulme High Street,383736,396117,way
+retail,Irlam Gateway Service Station,373441,395598,way
+retail,Junction Trade Park,390714,402796,way
+retail,Kingsway Retail Park,391568,413215,way
+retail,Ladysmith Shopping Centre,393770,399094,way
+retail,Lancashire & Williams,389615,394066,way
+retail,Lime Square,389149,397482,way
+retail,Lockside Medical Centre,396967,398710,way
+retail,Longside Service Station,392096,406557,way
+retail,Lowry Outlet Shopping,380623,397164,way
+retail,MG Chapelhouse,358266,405213,way
+retail,Makinson Arcade,358239,405794,way
+retail,Manchester Arndale,384094,398563,way
+retail,Manchester Autoz,386337,396141,way
+retail,Manchester Fort Shopping Park,384546,400207,way
+retail,Manchester Piccadilly,384744,397861,way
+retail,Marus Bridge Retail Park,356707,402853,way
+retail,Mauldeth Road Service Station,383423,393697,way
+retail,Merseyway Shopping Centre,389336,390409,way
+retail,Middlebrook,364558,409833,way
+retail,Middleton Shopping Centre,386757,405804,way
+retail,Middleton Town Centre & Arndale,386804,405799,way
+retail,Middleton Trade Park,386958,405605,way
+retail,Mill Gate Shopping Centre,380585,410713,way
+retail,Morston Point,372344,408317,way
+retail,Nissan West Way Manchester,385693,397492,node
+retail,North Manchester Joinery,381322,404274,way
+retail,Oaklands Nursery,366476,406004,way
+retail,Oldham Central Trading Park,393450,405729,way
+retail,Oldham Volkswagen,391011,406403,way
+retail,Park 66,381908,408848,way
+retail,Parrs Wood Entertainment Centre,385569,390293,way
+retail,Parsonage Retail Park,365109,400380,way
+retail,Pentagon,391210,406419,way
+retail,Point Park,390217,413357,way
+retail,Pointing Dog,387093,384618,way
+retail,Poolstock Shopping Precinct,357736,404397,way
+retail,Puss in Boots,390862,388920,way
+retail,Radclyffe Park,381454,397464,way
+retail,Ramsbottom Service Station,379223,417312,way
+retail,Red Rose Centre,381925,397950,way
+retail,Redbank Service Station,384117,399386,way
+retail,Reddish Service Station,389148,393230,way
+retail,Redrock,389327,390571,relation
+retail,Regent Retail Park,382444,397867,way
+retail,Ring o'Bells,396028,388295,way
+retail,Riverside Retail Park,378360,406810,way
+retail,Riverside Retail Park,382519,397650,way
+retail,Robin Park,356734,405778,way
+retail,Robin Retail Park,356797,405495,way
+retail,Rochdale Exchange Shopping Centre,389562,413508,way
+retail,Rochdale Retail Park,390028,412840,way
+retail,Royal Arcade,358287,405894,way
+retail,Sale Circle,381682,390500,way
+retail,Salford Shopping Centre,381011,399165,way
+retail,Sandbrook Park,389164,411737,way
+retail,Shell,383942,385270,way
+retail,Showground Service Station,398855,395510,way
+retail,Smithy Green Precinct,359943,405352,way
+retail,Snipe Retail Park,391821,397929,way
+retail,Spindles Town Square Shopping Centre,392563,404982,way
+retail,Spinning Gate - Leigh Market Hall,365831,399982,way
+retail,Stanley Green Retail Park,386577,384575,way
+retail,TESCO,387027,405836,way
+retail,Tesco Extra,376980,387665,way
+retail,Tesco Extra,380818,399253,node
+retail,Tesla Centre Manchester Central,386513,398463,way
+retail,The Crown Inn,395974,387369,way
+retail,The Droylsden Centre,390380,398232,way
+retail,The Grand Arcade,358416,405738,node
+retail,The Griffin,385652,386177,way
+retail,The Lancashire Fold,387307,405233,way
+retail,The Peel Centre,390093,390783,way
+retail,The Square Shopping Centre,378682,391977,way
+retail,The Tatton Arms,383846,385364,way
+retail,The Trafford Centre,376965,396559,way
+retail,The Valley,372047,411231,way
+retail,The White Hart,397380,404391,way
+retail,Times Retail Park,385362,410946,way
+retail,Trafford Palazzo,377436,396751,way
+retail,Trafford Retail Park,376222,396372,way
+retail,Trinity Retail Park,372384,408623,way
+retail,TrustFord,388634,391376,way
+retail,Urban Exchange,384950,398348,way
+retail,Victoria Warehouse,381110,396452,way
+retail,Village Square,389018,384611,way
+retail,West One Retail Park,378264,398476,way
+retail,West Way,376875,389657,way
+retail,Westwood Park,391541,406166,way
+retail,Wharf Mill Retail Park,358192,405136,way
+retail,Wheatlea Park,356762,402375,way
+retail,White City Retail Park,381226,396107,way
+retail,Woodfields Retail Park,380545,411141,way
+roundabout,Adamson Circle,376339,397017,way
+roundabout,Anjou Boulevard,356444,405745,way
+roundabout,Arena Approach,364382,409203,way
+roundabout,Armoury Roundabout,389275,389553,way
+roundabout,Armoury Roundabout,389280,389569,way
+roundabout,Armoury Roundabout,389286,389543,way
+roundabout,Armoury Roundabout,389292,389575,way
+roundabout,Armoury Roundabout,389298,389549,way
+roundabout,Armoury Roundabout,389299,389567,way
+roundabout,Armoury Roundabout,389303,389557,way
+roundabout,Athlone Avenue,370525,412160,way
+roundabout,Audenshaw Road,391825,397262,way
+roundabout,Audenshaw Road,391829,397252,way
+roundabout,Audenshaw Road,391835,397265,way
+roundabout,Audenshaw Road,391839,397257,way
+roundabout,Beehive Roundabout,365482,409852,way
+roundabout,Boars Head Roundabout,357668,408655,way
+roundabout,Boars Head Roundabout,357669,408649,way
+roundabout,Boars Head Roundabout,357672,408645,way
+roundabout,Boars Head Roundabout,357674,408656,way
+roundabout,Boars Head Roundabout,357677,408649,way
+roundabout,Boars Head Roundabout,357679,408654,way
+roundabout,Bolton Road,361322,408120,way
+roundabout,Bolton Road,361328,408063,way
+roundabout,Bolton Road,361345,408099,way
+roundabout,Boundary Road,373053,395485,way
+roundabout,Bramhall Moor Lane,391162,386930,way
+roundabout,Bramhall Moor Lane,391169,386937,way
+roundabout,Bredbury Interchange,391815,391898,way
+roundabout,Bredbury Interchange,391833,391966,way
+roundabout,Bredbury Interchange,391843,391871,way
+roundabout,Bredbury Interchange,391898,392010,way
+roundabout,Bredbury Interchange,391911,391930,way
+roundabout,Bredbury Interchange,391997,392169,way
+roundabout,Bridgewater Avenue,370023,405094,way
+roundabout,Bridgewater Avenue,370032,405082,way
+roundabout,Bridgewater Avenue,370033,405106,way
+roundabout,Bridgewater Avenue,370043,405073,way
+roundabout,Bridgewater Avenue,370043,405116,way
+roundabout,Bridgewater Avenue,370055,405107,way
+roundabout,Bridgewater Avenue,370056,405080,way
+roundabout,Bridgewater Avenue,370066,405094,way
+roundabout,Bright Circle,377175,396772,way
+roundabout,Bright Circle,377182,396755,way
+roundabout,Bright Circle,377182,396786,way
+roundabout,Bright Circle,377196,396779,way
+roundabout,Bright Circle,377199,396761,way
+roundabout,Broadgate,389267,403540,way
+roundabout,Broadoak Road,394683,400801,way
+roundabout,Broadoak Road,394687,400808,way
+roundabout,Broadoak Road,394688,400799,way
+roundabout,Broadoak Road,394692,400803,way
+roundabout,Burnage Lane,386611,392045,way
+roundabout,Burnage Lane,386616,392034,way
+roundabout,Burnage Lane,386617,392054,way
+roundabout,Burnage Lane,386626,392026,way
+roundabout,Burnage Lane,386627,392060,way
+roundabout,Burnage Lane,386634,392034,way
+roundabout,Burnage Lane,386635,392056,way
+roundabout,Burnage Lane,386639,392047,way
+roundabout,Cadishead Way Circle,370389,391325,way
+roundabout,Cambridge Street Junction,383988,397143,way
+roundabout,Cambridge Street Junction,384002,397110,way
+roundabout,Cambridge Street Junction,384009,397157,way
+roundabout,Cambridge Street Junction,384025,397077,way
+roundabout,Cambridge Street Junction,384042,397160,way
+roundabout,Cambridge Street Junction,384052,397083,way
+roundabout,Cambridge Street Junction,384071,397135,way
+roundabout,Cambridge Street Junction,384079,397105,way
+roundabout,Canal Circle,378179,398275,way
+roundabout,Canal Circle,378190,398258,way
+roundabout,Canal Circle,378191,398297,way
+roundabout,Canal Circle,378214,398307,way
+roundabout,Canal Circle,378218,398262,way
+roundabout,Canal Circle,378230,398289,way
+roundabout,Carnation Road,372413,406289,way
+roundabout,Carrington Spur Roundabout,377784,393864,way
+roundabout,Carrington Spur Roundabout,377844,393877,way
+roundabout,Cavendish Road,383692,392697,way
+roundabout,Centenary Circle,378481,398370,way
+roundabout,Centenary Circle,378482,398355,way
+roundabout,Centenary Circle,378492,398339,way
+roundabout,Centenary Circle,378500,398381,way
+roundabout,Centenary Circle,378512,398337,way
+roundabout,Centenary Circle,378521,398385,way
+roundabout,Centenary Circle,378530,398349,way
+roundabout,Centenary Circle,378530,398371,way
+roundabout,Central Drive,394303,391168,way
+roundabout,Chequerbent Roundabout,367122,406184,way
+roundabout,Cheriton Drive,374143,409057,way
+roundabout,Chicago Avenue,381850,385441,way
+roundabout,Chicago Avenue,381850,385458,way
+roundabout,Chicago Avenue,381865,385460,way
+roundabout,Chicago Avenue,381866,385437,way
+roundabout,Chicago Avenue,381872,385449,way
+roundabout,Chicago Avenue,381918,385493,way
+roundabout,Chicago Avenue,381922,385483,way
+roundabout,Chicago Avenue,381928,385498,way
+roundabout,Chicago Avenue,381930,385484,way
+roundabout,Chicago Avenue,381934,385491,way
+roundabout,Chorley Old Road,368401,410567,way
+roundabout,Chorley Old Road,368411,410550,way
+roundabout,Chorley Old Road,368419,410567,way
+roundabout,Chorley Old Road,368429,410550,way
+roundabout,Davyhulme Circle,376345,395723,way
+roundabout,Davyhulme Circle,376351,395699,way
+roundabout,Davyhulme Circle,376364,395682,way
+roundabout,Davyhulme Circle,376364,395736,way
+roundabout,Davyhulme Circle,376381,395686,way
+roundabout,Davyhulme Circle,376383,395740,way
+roundabout,Davyhulme Circle,376395,395727,way
+roundabout,Davyhulme Circle,376400,395704,way
+roundabout,Derwent Road,371702,405410,way
+roundabout,Duncombe Road,371405,406893,way
+roundabout,Edgeley Road,387605,389227,way
+roundabout,Edgeley Road,387606,389219,way
+roundabout,Edgeley Road,387613,389216,way
+roundabout,Edgeley Road,387616,389231,way
+roundabout,Edgeley Road,387619,389216,way
+roundabout,Edgeley Road,387622,389221,way
+roundabout,Ellesmere Circle,376873,397108,way
+roundabout,Ellesmere Circle,376881,397092,way
+roundabout,Ellesmere Circle,376888,397121,way
+roundabout,Ellesmere Circle,376894,397078,way
+roundabout,Ellesmere Circle,376904,397131,way
+roundabout,Ellesmere Circle,376912,397089,way
+roundabout,Ellesmere Circle,376916,397120,way
+roundabout,Ellesmere Circle,376927,397105,way
+roundabout,Enterprise Way,381977,385957,way
+roundabout,Enterprise Way,381993,385952,way
+roundabout,Europa Circle,379730,396244,way
+roundabout,Europa Circle,379733,396226,way
+roundabout,Europa Circle,379736,396262,way
+roundabout,Europa Circle,379747,396220,way
+roundabout,Europa Circle,379755,396263,way
+roundabout,Europa Circle,379761,396218,way
+roundabout,Europa Circle,379770,396234,way
+roundabout,Europa Circle,379775,396254,way
+roundabout,Featherstall Road North Roundabout,391707,405703,way
+roundabout,Featherstall Road North Roundabout,391723,405730,way
+roundabout,Featherstall Road North Roundabout,391725,405670,way
+roundabout,Featherstall Road North Roundabout,391748,405742,way
+roundabout,Featherstall Road North Roundabout,391764,405659,way
+roundabout,Featherstall Road North Roundabout,391772,405730,way
+roundabout,Featherstall Road North Roundabout,391787,405686,way
+roundabout,Featherstall Road North Roundabout,391787,405712,way
+roundabout,Fourways,387984,402889,way
+roundabout,Fourways,387987,402900,way
+roundabout,Fourways,387996,402893,way
+roundabout,Garton Drive,362134,397680,way
+roundabout,George Richards Roundabout,375808,389124,way
+roundabout,Gilda Brook Roundabout,378124,398918,way
+roundabout,Gilda Brook Roundabout,378126,398846,way
+roundabout,Gilda Brook Roundabout,378136,398938,way
+roundabout,Gilda Brook Roundabout,378138,398823,way
+roundabout,Gilda Brook Roundabout,378162,398818,way
+roundabout,Gilda Brook Roundabout,378168,398947,way
+roundabout,Gilda Brook Roundabout,378193,398823,way
+roundabout,Gilda Brook Roundabout,378207,398922,way
+roundabout,Gilda Brook Roundabout,378209,398845,way
+roundabout,Gladville Drive,387132,388796,way
+roundabout,Glenthorn Grove,378609,391317,way
+roundabout,Golborne Island,360305,397094,way
+roundabout,Grange Road,356815,400336,way
+roundabout,Greengate Roundabout,388394,403230,way
+roundabout,Greengate Roundabout,388396,403243,way
+roundabout,Greengate Roundabout,388399,403216,way
+roundabout,Greengate Roundabout,388409,403206,way
+roundabout,Greengate Roundabout,388411,403241,way
+roundabout,Greengate Roundabout,388427,403233,way
+roundabout,Greengate Roundabout,388431,403189,way
+roundabout,Greengate Roundabout,388439,403221,way
+roundabout,Greengate Roundabout,388448,403184,way
+roundabout,Greengate Roundabout,388451,403209,way
+roundabout,Greengate Roundabout,388455,403196,way
+roundabout,Greyhound Island,366893,398297,way
+roundabout,Guinness Circle,378418,397726,way
+roundabout,Guinness Circle,378425,397746,way
+roundabout,Guinness Circle,378435,397716,way
+roundabout,Guinness Circle,378438,397765,way
+roundabout,Guinness Circle,378455,397708,way
+roundabout,Guinness Circle,378457,397758,way
+roundabout,Guinness Circle,378467,397727,way
+roundabout,Guinness Circle,378474,397747,way
+roundabout,Hall Drive,386651,404896,way
+roundabout,Hayeswater Circle,376162,395409,way
+roundabout,Hayeswater Circle,376175,395406,way
+roundabout,Heap Bridge Interchange,382023,410541,way
+roundabout,Heap Bridge Interchange,382025,410587,way
+roundabout,Heap Bridge Interchange,382043,410519,way
+roundabout,Heap Bridge Interchange,382092,410507,way
+roundabout,Heap Bridge Interchange,382098,410604,way
+roundabout,Heap Bridge Interchange,382134,410510,way
+roundabout,Heap Bridge Interchange,382149,410547,way
+roundabout,Heaton Park Road West,384199,404493,way
+roundabout,Hillcrest Road,391452,388989,way
+roundabout,Hillcrest Road,391464,389002,way
+roundabout,Hillcrest Road,391467,388983,way
+roundabout,Hillcrest Road,391480,388996,way
+roundabout,Hindley Road,365478,404458,way
+roundabout,Holly Lane,391482,402722,way
+roundabout,Hope East Bridge,378217,398877,way
+roundabout,Hope East Bridge,378219,398895,way
+roundabout,Hotel Road,382185,385204,way
+roundabout,Hulme Road,376196,405026,way
+roundabout,Hunger Hill Interchange,367630,406675,way
+roundabout,Irlam Locks Circle,372694,394072,way
+roundabout,Irlam Wharf Road,372259,392861,way
+roundabout,Irlam Wharf Road,372308,392980,way
+roundabout,Jacksons Lane,390805,386051,way
+roundabout,Jardine Way,389865,403937,way
+roundabout,Jardine Way,389865,403944,way
+roundabout,Kearsley Interchange,374442,405294,way
+roundabout,Kearsley Interchange,374453,405254,way
+roundabout,Kearsley Interchange,374476,405316,way
+roundabout,Kearsley Interchange,374485,405227,way
+roundabout,Kearsley Interchange,374512,405306,way
+roundabout,Kearsley Interchange,374520,405220,way
+roundabout,Kearsley Interchange,374540,405281,way
+roundabout,Kearsley Interchange,374550,405243,way
+roundabout,King Street,392255,404988,way
+roundabout,King Street,392267,405032,way
+roundabout,King Street,392269,405005,way
+roundabout,Kingsley Avenue,381575,401186,way
+roundabout,Kingsway,387122,404908,way
+roundabout,Kingsway,387724,404904,way
+roundabout,Kingsway,387739,404888,way
+roundabout,Kingsway,387739,404924,way
+roundabout,Kingsway,387753,404894,way
+roundabout,Kingsway,387759,404908,way
+roundabout,Leicester Avenue,363313,411431,way
+roundabout,Leigh Road,365838,404593,way
+roundabout,Lenham Gardens,374263,408766,way
+roundabout,Lisburne Lane,391805,388709,way
+roundabout,Lisburne Lane,391808,388723,way
+roundabout,Lisburne Lane,391810,388700,way
+roundabout,Lisburne Lane,391817,388698,way
+roundabout,Lisburne Lane,391820,388729,way
+roundabout,Lisburne Lane,391825,388700,way
+roundabout,Lisburne Lane,391830,388723,way
+roundabout,Lisburne Lane,391832,388710,way
+roundabout,Malpas Drive,377132,389989,way
+roundabout,Milnrow Interchange,392425,411626,way
+roundabout,Milnrow Interchange,392631,411710,way
+roundabout,Mode Wheel Circle,379458,397431,way
+roundabout,Mode Wheel Circle,379466,397424,way
+roundabout,Mode Wheel Circle,379467,397440,way
+roundabout,Mode Wheel Circle,379474,397429,way
+roundabout,Moor Road Roundabout,353028,404428,way
+roundabout,Mottram Roundabout,398422,395298,way
+roundabout,Mottram Roundabout,398450,395367,way
+roundabout,Mottram Roundabout,398476,395285,way
+roundabout,Mottram Roundabout,398511,395344,way
+roundabout,Northampton Road,386840,400727,way
+roundabout,Northampton Road,386844,400715,way
+roundabout,Northland Road,387323,403267,way
+roundabout,Nowell Road,387290,407278,way
+roundabout,Old Broadway,384947,392086,way
+roundabout,Old Broadway,385028,392052,way
+roundabout,Omega Circle,371877,392681,way
+roundabout,Outwood Road,382039,385341,way
+roundabout,Outwood Road,382042,385356,way
+roundabout,Outwood Road,382047,385328,way
+roundabout,Outwood Road,382054,385360,way
+roundabout,Outwood Road,382060,385328,way
+roundabout,Outwood Road,382067,385351,way
+roundabout,Outwood Road,382070,385337,way
+roundabout,Outwood Road,382092,385147,way
+roundabout,Outwood Road,382102,385153,way
+roundabout,Palma Avenue,381473,385848,way
+roundabout,Palma Avenue,381475,385835,way
+roundabout,Palma Avenue,381486,385847,way
+roundabout,Palma Avenue,381489,385834,way
+roundabout,Park Crescent,385336,395259,way
+roundabout,Peel Green Interchange,375249,397798,way
+roundabout,Peel Green Interchange,375251,397817,way
+roundabout,Peel Green Interchange,375257,397829,way
+roundabout,Peel Green Interchange,375264,397769,way
+roundabout,Peel Green Interchange,375295,397845,way
+roundabout,Peel Green Interchange,375313,397769,way
+roundabout,Peel Green Interchange,375330,397842,way
+roundabout,Peel Green Interchange,375342,397819,way
+roundabout,Peel Green Interchange,375349,397793,way
+roundabout,Polygon West Bridge,378117,398885,way
+roundabout,Princess Road,355400,407663,way
+roundabout,Redgate Way,371561,406343,way
+roundabout,Rhodes Interchange,384307,404820,way
+roundabout,Rhodes Interchange,384328,404863,way
+roundabout,Rhodes Interchange,384342,404785,way
+roundabout,Rhodes Interchange,384368,404892,way
+roundabout,Rhodes Interchange,384399,404784,way
+roundabout,Rhodes Interchange,384416,404895,way
+roundabout,Rhodes Interchange,384438,404819,way
+roundabout,Rhodes Interchange,384448,404865,way
+roundabout,Saint Modwen Road,377889,396107,way
+roundabout,Seventh Avenue,391556,402443,way
+roundabout,Sevenways,378922,394932,way
+roundabout,Sevenways,378924,394938,way
+roundabout,Sevenways,378928,394941,way
+roundabout,Sevenways,378930,394919,way
+roundabout,Sevenways,378941,394940,way
+roundabout,Sevenways,378946,394917,way
+roundabout,Sevenways,378951,394921,way
+roundabout,Sevenways,378952,394929,way
+roundabout,Shetland Circle,376331,396208,way
+roundabout,Shetland Circle,376331,396221,way
+roundabout,Shetland Circle,376337,396233,way
+roundabout,Shetland Circle,376344,396202,way
+roundabout,Shetland Circle,376349,396232,way
+roundabout,Shetland Circle,376360,396213,way
+roundabout,Shetland Circle,376361,396227,way
+roundabout,Shevington Interchange,354066,410599,way
+roundabout,Shevington Interchange,354077,410565,way
+roundabout,Shevington Interchange,354091,410634,way
+roundabout,Shevington Interchange,354100,410550,way
+roundabout,Shevington Interchange,354131,410630,way
+roundabout,Shevington Interchange,354135,410533,way
+roundabout,Shevington Interchange,354178,410527,way
+roundabout,Shevington Interchange,354178,410600,way
+roundabout,Shevington Interchange,354208,410557,way
+roundabout,Southfield Drive,365461,405207,way
+roundabout,St Domingo Street,392230,405023,way
+roundabout,St Domingo Street,392238,404997,way
+roundabout,St Mark's Church Roundabout,374431,400694,way
+roundabout,St Mark's Church Roundabout,374434,400682,way
+roundabout,St Mark's Church Roundabout,374436,400708,way
+roundabout,St Mark's Church Roundabout,374447,400720,way
+roundabout,St Mark's Church Roundabout,374454,400668,way
+roundabout,St Mark's Church Roundabout,374469,400720,way
+roundabout,St Mark's Church Roundabout,374474,400664,way
+roundabout,St Mark's Church Roundabout,374485,400685,way
+roundabout,St Mark's Church Roundabout,374488,400710,way
+roundabout,Stakehill Roundabout,388490,408368,way
+roundabout,Stakehill Roundabout,388504,408347,way
+roundabout,Stakehill Roundabout,388504,408386,way
+roundabout,Stakehill Roundabout,388546,408346,way
+roundabout,Stakehill Roundabout,388550,408382,way
+roundabout,Station Approach,384054,397511,way
+roundabout,Sunbank Lane,380482,384638,way
+roundabout,Sydney Avenue,381060,386077,way
+roundabout,Sydney Avenue,381132,386009,way
+roundabout,Sydney Avenue,381141,385999,way
+roundabout,Sydney Avenue,381142,386023,way
+roundabout,Sydney Avenue,381150,385997,way
+roundabout,Sydney Avenue,381155,385999,way
+roundabout,Sydney Avenue,381158,386024,way
+roundabout,Sydney Avenue,381161,386010,way
+roundabout,Talbot Roundabout,366365,403078,way
+roundabout,Tenax Circle,378648,397623,way
+roundabout,Tenax Circle,378654,397647,way
+roundabout,Tenax Circle,378666,397607,way
+roundabout,Tenax Circle,378687,397653,way
+roundabout,Tenax Circle,378695,397608,way
+roundabout,Tenax Circle,378710,397629,way
+roundabout,Terminal 2 Roundabout,381709,385700,way
+roundabout,Terminal 2 Roundabout,381715,385681,way
+roundabout,Terminal 2 Roundabout,381715,385737,way
+roundabout,Terminal 2 Roundabout,381732,385770,way
+roundabout,Terminal 2 Roundabout,381735,385681,way
+roundabout,Terminal 2 Roundabout,381755,385689,way
+roundabout,Terminal 2 Roundabout,381756,385780,way
+roundabout,Terminal 2 Roundabout,381764,385713,way
+roundabout,Terminal 2 Roundabout,381773,385737,way
+roundabout,Terminal 2 Roundabout,381774,385759,way
+roundabout,Terminal Road North,381878,385334,way
+roundabout,Terminal Road North,381881,385324,way
+roundabout,Terminal Road North,381887,385344,way
+roundabout,Terminal Road North,381888,385314,way
+roundabout,Terminal Road North,381902,385314,way
+roundabout,Terminal Road North,381904,385349,way
+roundabout,Terminal Road North,381915,385325,way
+roundabout,Terminal Road North,381915,385340,way
+roundabout,The Boulevard,383544,392626,way
+roundabout,The Quadrant,381058,395117,way
+roundabout,The Quays,380501,397228,way
+roundabout,The Quays,380506,397232,way
+roundabout,The Quays,380508,397225,way
+roundabout,Thorns Close,370665,411395,way
+roundabout,Thorpe Road Roundabout,387082,400818,way
+roundabout,Thorpe Road Roundabout,387091,400835,way
+roundabout,Thorpe Road Roundabout,387103,400816,way
+roundabout,Thorpe Road Roundabout,387110,400836,way
+roundabout,Thynne Street,371926,408377,way
+roundabout,Thynne Street,371932,408369,way
+roundabout,Thynne Street,371934,408386,way
+roundabout,Thynne Street,371941,408364,way
+roundabout,Thynne Street,371945,408392,way
+roundabout,Thynne Street,371948,408368,way
+roundabout,Thynne Street,371951,408383,way
+roundabout,Thynne Street,371954,408373,way
+roundabout,Venwood Road,380800,402660,way
+roundabout,Vicarage Road,361401,410797,way
+roundabout,Watergate Lane Interchange,370278,405467,way
+roundabout,Watergate Lane Interchange,370300,405390,way
+roundabout,Watergate Lane Interchange,370338,405523,way
+roundabout,Watergate Lane Interchange,370359,405446,way
+roundabout,West Street,392230,405038,way
+roundabout,West Street,392246,405042,way
+roundabout,Wharf Circle,379182,397277,way
+roundabout,Wigan Road,361303,408099,way
+roundabout,Willowbrook Gardens,382190,387747,way
+roundabout,Woodsend Circle,373993,395131,way
+roundabout,Woodsend Circle,373994,395160,way
+roundabout,Woodsend Circle,374011,395131,way
+roundabout,Woodsend Circle,374011,395185,way
+roundabout,Woodsend Circle,374019,395182,way
+roundabout,Woodsend Circle,374025,395175,way
+roundabout,Woodsend Circle,374026,395143,way
+roundabout,Woodsend Circle,374029,395162,way
+roundabout,World Way,381704,385490,way
+roundabout,World Way,381713,385508,way
+roundabout,World Way,381715,385465,way
+roundabout,World Way,381733,385511,way
+roundabout,World Way,381741,385460,way
+roundabout,World Way,381752,385502,way
+roundabout,World Way,381756,385481,way
+roundabout,Worsley Courthouse Roundabout,374682,400472,way
+roundabout,Worsley Courthouse Roundabout,374695,400489,way
+roundabout,Worsley Courthouse Roundabout,374699,400455,way
+roundabout,Worsley Courthouse Roundabout,374715,400500,way
+roundabout,Worsley Courthouse Roundabout,374717,400443,way
+roundabout,Worsley Courthouse Roundabout,374724,400496,way
+roundabout,Worsley Courthouse Roundabout,374729,400455,way
+roundabout,Worsley Courthouse Roundabout,374733,400481,way
+roundabout,Worsley Courthouse Roundabout,374740,400467,way
+roundabout,Yew Tree Island,361037,397106,way
+roundabout,Yew Tree Road,384716,393083,way
+roundabout,Yew Tree Road,384718,393090,way
+roundabout,Yew Tree Road,384723,393081,way
+roundabout,Yew Tree Road,384725,393088,way
+roundabout,Yew Tree Way,360691,397320,way
+sports_centre,Abbey Hey/High Bank Crown Green Bowls Club,389148,396297,way
+sports_centre,Abraham Moss Leisure Centre,384432,401690,node
+sports_centre,Active Ken Ward,397940,394420,way
+sports_centre,Aldwinians Rugby Union Football Club,390885,397834,way
+sports_centre,Alkrington Tennis & Social Club,387029,404995,way
+sports_centre,Altrincham & District Athletic Club,378713,389170,way
+sports_centre,Altrincham Borough Bowling Club,376790,387179,way
+sports_centre,Altrincham Kersal Rugby Football Club,379331,389378,node
+sports_centre,Altrincham Leisure Centre,377105,387996,way
+sports_centre,Ardwick Sports Hall,386021,396434,way
+sports_centre,Armitage Sports Centre,386195,394068,way
+sports_centre,Ashton Cricket Club,392725,399390,way
+sports_centre,Ashton Hall Equestrian Centre,377365,393037,way
+sports_centre,Ashton Leisure Centre,357265,399878,way
+sports_centre,Ashton on Mersey Cricket Club,377776,393362,way
+sports_centre,Astley Sports Village,395449,396982,node
+sports_centre,Austerlands Cricket Club,396073,405776,way
+sports_centre,Avondale Leisure Centre,387942,389367,way
+sports_centre,BIG Depot Manchester,380395,388907,node
+sports_centre,Barcheston Tennis Club,385516,387592,way
+sports_centre,Baxter Park Bowling Club,383844,388097,node
+sports_centre,Baxter Park and Brookside Tennis Club,383868,388091,way
+sports_centre,Bolton Arena,364390,409339,way
+sports_centre,Bolton Cricket Club,372533,406876,way
+sports_centre,Bolton Indian Sports Club,373401,407663,way
+sports_centre,Bolton Wanderers Eddie Davies Football Academy,365943,409277,way
+sports_centre,Bowdon Bowling & Lawn Tennis Club,376077,386946,way
+sports_centre,"Bowdon Cricket, Hockey and Squash Club",376405,386382,way
+sports_centre,Bowdon Croquet Club,375979,387029,way
+sports_centre,Bowdon Lawn Tennis Club,375757,387081,way
+sports_centre,Bowdon Rugby Football Union Club,379472,387907,way
+sports_centre,Bowdon Vale Cricket Club,376041,385886,way
+sports_centre,Brabyns Tennis Club,396228,389287,way
+sports_centre,Bramhall Lane Lawn Tennis Club,389044,385490,way
+sports_centre,Bramhall Park Lawn Tennis Club,388747,386598,way
+sports_centre,Bramhall Queensgate Sports Club,389398,383948,way
+sports_centre,Brantingham Road Football Ground,382748,394230,way
+sports_centre,Bredbury St Marks Cricket Club,392018,390898,node
+sports_centre,Brookburn Road,381320,393016,way
+sports_centre,Brooklands Sports Club,379040,390888,way
+sports_centre,Broughton Cricket and Rugby Club,382514,400561,way
+sports_centre,Broughton Leisure Centre,382907,400543,way
+sports_centre,Burnage RFC,386185,390174,way
+sports_centre,Bury Athletic Club,380759,410130,way
+sports_centre,Bury Sports Club,380096,409668,way
+sports_centre,Castle Leisure Centre,380161,410778,way
+sports_centre,Castleton Sports Centre,387582,410638,way
+sports_centre,Changing Rooms,381390,388245,way
+sports_centre,Chaos Karts,383242,397912,node
+sports_centre,Chapel Road Synthetic Pitch,390997,403022,way
+sports_centre,Cheadle (Kingsway) Sports Club,385185,388204,way
+sports_centre,Cheadle Heath Sports Club,387320,388853,way
+sports_centre,Cheetham Hill Sports Club,383335,402420,way
+sports_centre,Chorlton Sports & Social Club,381851,392642,way
+sports_centre,City Football Academy,387539,398165,way
+sports_centre,Claremont Tennis & Social Club,379508,399809,way
+sports_centre,Claremont Tennis Club,376936,389762,way
+sports_centre,Clarendon Leisure Centre,381218,398553,way
+sports_centre,Cleavley Track,375388,399080,way
+sports_centre,Clifton Cricket Club,377081,403697,way
+sports_centre,Climb Rochdale,389823,413141,way
+sports_centre,Club Cheadle Hulme,387696,385235,node
+sports_centre,Club Didsbury,383438,392572,node
+sports_centre,Compstall Cricket Club,396605,390544,way
+sports_centre,Copley Leisure Centre,397462,398895,way
+sports_centre,Davenport Lawn Tennis Club,390509,387535,way
+sports_centre,David Lloyd Clubs,370958,409400,way
+sports_centre,David Lloyd Clubs,376189,397085,way
+sports_centre,David Lloyd Clubs,385510,386778,way
+sports_centre,David Lloyd Manchester North,384601,406660,way
+sports_centre,De La Salle Sports & Social Club,378661,399579,way
+sports_centre,Debdale Outdoor Centre,389423,395929,way
+sports_centre,Denmark Road Sports Centre,384503,396036,way
+sports_centre,Denton Cricket Club,392191,396065,way
+sports_centre,Denton West Cricket Club,390318,394938,way
+sports_centre,Didsbury Cricket Club,385168,390347,way
+sports_centre,Didsbury Lawn Tennis Club,384925,389853,way
+sports_centre,Didsbury Sports Ground,384221,390637,node
+sports_centre,Droylsden Community and Sports Centre,389308,398658,way
+sports_centre,Droylsden Cricket Club,390677,399009,way
+sports_centre,Droylsden Park Crown Green Bowls Club,389896,398330,relation
+sports_centre,Dukinfield Cricket Club,393808,397627,way
+sports_centre,East Lancashire Paper Mill Cricket Club,379301,407544,way
+sports_centre,Eccles Archery Club,375667,397548,way
+sports_centre,Eccles Leisure Centre,377603,398406,way
+sports_centre,Elton Cricket Club,378581,411130,way
+sports_centre,Elton Vale Sports Centre,378424,410840,way
+sports_centre,Ericstan Park,380153,389249,way
+sports_centre,Escape Zone,366816,398302,node
+sports_centre,Everlast Gym,378391,392110,way
+sports_centre,Evolve Gymnastics Academy,383290,388318,way
+sports_centre,Failsworth Soccer Centre,390171,401295,way
+sports_centre,Fallowfield Bowling and Lawn Tennis Club,385206,393600,way
+sports_centre,Farmer Johns MTB Park,397140,390623,node
+sports_centre,Farnworth Cricket Club,373132,405161,way
+sports_centre,Fives,376040,396766,way
+sports_centre,Flixton Cricket and Sports Club,374313,395101,way
+sports_centre,Flowery Field Cricket Club,394449,395576,way
+sports_centre,Forum Sports Centre,382476,387082,way
+sports_centre,GMBA,386525,395706,node
+sports_centre,George H Carnall Leisure Centre,377310,395718,way
+sports_centre,Glodwick Cricket Club,393819,403672,way
+sports_centre,Glossop Padel,401053,395757,way
+sports_centre,Goals Manchester,384764,400385,way
+sports_centre,Golborne Sports & Social Club,361273,397569,way
+sports_centre,Goshen Sports Centre,381104,408755,way
+sports_centre,Graham Matthews Cricket Ground,377050,401566,way
+sports_centre,Greenfield Cricket Club,399656,404182,way
+sports_centre,Greenmount Cricket Club,378008,414076,way
+sports_centre,HG Sports Centre,391140,385902,node
+sports_centre,Hale Barns Tennis Club,379149,385511,way
+sports_centre,Hale Lawn Tennis Club,377937,386555,way
+sports_centre,Hale Village Tennis Club,377255,386825,way
+sports_centre,Hawk Green Cricket Club,395801,387336,way
+sports_centre,Hazel Grove Bowling & Tennis Club,392303,387035,relation
+sports_centre,Hazel Grove Cricket Club,391845,386713,relation
+sports_centre,Helly Hansen Watersports Centre,380897,397165,way
+sports_centre,Heyes Grove Tennis Club,378528,389227,way
+sports_centre,Heywood Cricket Club,386060,411410,way
+sports_centre,Heywood Sports Village,385247,411172,way
+sports_centre,High Lane Cricket Club,394959,385140,way
+sports_centre,Holcombe Brook Tennis Club,378559,414105,way
+sports_centre,Hollingworth Lake Rowing Club,393383,415003,way
+sports_centre,"Hollinwood Cricket, Bowls and Football Club",391138,402062,way
+sports_centre,Howe Bridge Sports Centre,366479,402259,way
+sports_centre,Hulme Grammar School Swimming Pool,391764,403634,node
+sports_centre,Hyde Cricket & Squash Club,395980,392693,way
+sports_centre,Irlam and Cadishead College,371495,393383,node
+sports_centre,Irlam and Cadishead Leisure Centre,372078,394101,way
+sports_centre,Kearsley Cricket Club,375027,404782,relation
+sports_centre,Kick Sonic Indoor Football,391529,405696,node
+sports_centre,Kickair Manchester,383674,399147,node
+sports_centre,Ladybridge Connect,387403,387177,way
+sports_centre,Ladysmith Sports Centre,395663,400470,way
+sports_centre,"Leigh Cricket, Tennis and Bowling Club",365519,398857,way
+sports_centre,Leigh Leisure Centre,364910,399244,way
+sports_centre,Leverhulme Centre,373940,408632,way
+sports_centre,Life Leisure Bramhall,389936,385550,node
+sports_centre,Little Hulton Cricket & Bowling Club,371381,404328,way
+sports_centre,Littleborough RUFC,394415,414067,node
+sports_centre,Littleborough Sports Club,394407,414058,way
+sports_centre,Longdendale Recreation Centre,398834,395377,way
+sports_centre,Manchester Aquatics Centre,384467,397003,way
+sports_centre,Manchester Darts Centre,391796,395479,node
+sports_centre,Manchester Maccabi Community and Sports Club,382797,402938,way
+sports_centre,Manchester Rugby Club,387425,384378,way
+sports_centre,Manchester Tennis & Racquet Club,383346,398849,node
+sports_centre,Manchester Tennis And Football Centre,386648,398831,way
+sports_centre,Manor House Barn,397933,406259,way
+sports_centre,Manor Park,392746,401803,way
+sports_centre,Marple Sports Club,395455,389063,way
+sports_centre,Medlock Leisure Centre,390766,398897,way
+sports_centre,Mellor Sports Club,397554,388585,way
+sports_centre,Middleton Arena,387178,405922,way
+sports_centre,Middleton Cricket Club,387030,406834,way
+sports_centre,Monton Bowling and Social Club,377049,399511,way
+sports_centre,Monton Sports Club,377316,399744,way
+sports_centre,Moorside High School Sport Centre,377062,401313,node
+sports_centre,Moss Side Boxing,383839,395389,node
+sports_centre,Moss Side Leisure Centre,383674,396003,node
+sports_centre,Mottram Cricket Club,399128,395128,way
+sports_centre,National Basketball Performance Centre,387388,395937,way
+sports_centre,National Cycling Centre,387418,398761,relation
+sports_centre,National Squash Centre,386653,398669,way
+sports_centre,Newton Cricket Club,396238,395436,way
+sports_centre,Nicholls Community Football Centre,385672,397122,way
+sports_centre,Norbury Cricket and Lacrosse Club,391523,386559,relation
+sports_centre,Offerton Cricket Club,391841,389819,node
+sports_centre,Old Bedians,384273,389538,way
+sports_centre,Old Trafford Bowling Club,381453,396015,way
+sports_centre,Old Trafford Sports Barn,381945,395984,way
+sports_centre,Old Trafford Youth Centre,381968,396000,node
+sports_centre,Ordsall Leisure Centre,381406,397210,way
+sports_centre,Oulder Hill Leisure Complex,387730,413496,node
+sports_centre,Our Lady’s Community Sports Centre,385577,404525,node
+sports_centre,Oxford Park Sports Centre,392893,397882,way
+sports_centre,Park Road Stadium,386573,388350,way
+sports_centre,Partington Sports Village,371631,390841,node
+sports_centre,Platt Lane Sports Complex,384919,394624,way
+sports_centre,Powerleague,380536,410089,way
+sports_centre,Powerleague,385534,397369,way
+sports_centre,Powerleague,387752,390275,way
+sports_centre,"Prestwich Cricket, Tennis & Bowling Club",381616,404070,way
+sports_centre,Priestnall Recreation Centre,386706,391234,node
+sports_centre,Progressive Sports,392790,395497,node
+sports_centre,RRUFC,387243,413390,way
+sports_centre,Radclyffe Athletics Centre,389929,405277,way
+sports_centre,Ramsbottom Fitness Centre,379277,417262,way
+sports_centre,Richard Cragg Cricket Ground,388409,383191,way
+sports_centre,Richmond Rovers Junior Football Club,391125,385715,way
+sports_centre,Robin Park Sports & Tennis Centre,356661,405662,way
+sports_centre,Rochdale Leisure Centre,390302,413494,way
+sports_centre,Rock Over Climbing,383825,399440,node
+sports_centre,Rock Over Climbing Bolton,365183,409265,way
+sports_centre,Roe Green Cricket Club,374892,401561,way
+sports_centre,Romiley Cricket Club,395010,391016,way
+sports_centre,Roy Oldham Sports Village,392511,399701,way
+sports_centre,Royton Leisure Centre,392042,407826,node
+sports_centre,Rushford Park,387072,394718,way
+sports_centre,Ryecroft Park Sports Club,386729,386307,way
+sports_centre,Saddleworth Cricket Bowling & Tennis Club,398297,403772,way
+sports_centre,Saddleworth Pool and Leisure Centre,399890,405378,way
+sports_centre,Sale Harriers - Crossford Bridge,379347,392950,way
+sports_centre,Sale Leisure Centre,379101,392030,way
+sports_centre,Sale Sharks Training Ground,375658,392684,way
+sports_centre,Sale Sports Club,379775,392357,way
+sports_centre,Salford Sports Village,381103,401333,way
+sports_centre,South Manchester Sports Club,385116,386990,way
+sports_centre,South West Manchester Cricket Club,382214,394274,way
+sports_centre,Sporting Edge Community Sports Centre,389399,397543,way
+sports_centre,St Ambrose Barlow High School,376324,402695,node
+sports_centre,St. Margaret's Bowling Club,382151,404594,way
+sports_centre,St. Patricks ARLFC,359166,405343,way
+sports_centre,Stables Country Club,378370,411865,way
+sports_centre,Stalybridge Cricket Club,395484,397421,way
+sports_centre,Stand Cricket Club,380360,405804,way
+sports_centre,Stayley Cricket Club,397929,399805,node
+sports_centre,Steven Charles Snooker Centre,384036,399247,node
+sports_centre,Stockport Cricket Club,389581,388555,way
+sports_centre,Stockport Georgians Athletic Club,390167,387209,way
+sports_centre,Stockport Sports Village,393116,392734,way
+sports_centre,Street Ninja Youth Collective,380325,395147,node
+sports_centre,Sugden Sports Centre,384438,397187,way
+sports_centre,Summit Up,392853,405262,node
+sports_centre,Swinton and Pendlebury Leisure Centre,377471,402228,way
+sports_centre,Tame Valley Tennis and Squash Club,399442,404334,way
+sports_centre,Team Karting,388783,411075,node
+sports_centre,TeamSport Karting,383982,399131,node
+sports_centre,TeamSport Karting Manchester Trafford,380105,396620,way
+sports_centre,Ten Acres Lane Sports Complex,387361,400053,way
+sports_centre,The Abbey Stadium,389030,395351,relation
+sports_centre,The Albert Club,384167,391973,way
+sports_centre,The Depot Climbing Centre,378791,396425,way
+sports_centre,The Etherow Centre,399148,393801,node
+sports_centre,The Grammar,376786,386562,node
+sports_centre,The Heatons Sports Club,387863,391228,way
+sports_centre,The Northern,384354,391891,way
+sports_centre,The Pelican Centre,368736,402158,way
+sports_centre,The Victoria Bowling Club,390431,389852,way
+sports_centre,The Yoga Lounge,383454,397706,node
+sports_centre,Thorn Grove Bowling Club,387577,385237,way
+sports_centre,Three Sisters Circuit,358108,401288,way
+sports_centre,Timperley Sports Club,378052,388258,way
+sports_centre,Tom Husband Leisure Centre,381952,399234,way
+sports_centre,Tonge Cricket Club,373008,411240,way
+sports_centre,Tottington St John's Cricket Club,377928,413511,way
+sports_centre,Trafford Training Centre,375161,391293,way
+sports_centre,Trinity Cricket Club,389906,387120,way
+sports_centre,Trinity Sports Centre,384220,396472,node
+sports_centre,Turton Sports Centre,372850,413187,way
+sports_centre,Tyldesley Tennis Club,370145,402151,way
+sports_centre,Unsworth Cricket Club,382218,406896,way
+sports_centre,Urmston Sports Centre,375448,394892,way
+sports_centre,Urmston Sports Club,376112,395008,node
+sports_centre,Walkden High School,374523,402015,node
+sports_centre,Walton Park Leisure Centre,378185,390918,way
+sports_centre,Water Adventure Centre,390087,397911,way
+sports_centre,West End Boys,390152,394977,way
+sports_centre,"West Heaton Bowling, Tennis & Squash Club",387246,391729,way
+sports_centre,Westhoughton Leisure Centre,365885,405882,way
+sports_centre,Whalley Range AFC,382866,393980,way
+sports_centre,Whalley Range Cricket & Lawn Tennis Club,383173,393804,way
+sports_centre,Whalley Range Sports Centre,383623,393915,node
+sports_centre,Whitefield Bowling Club,380330,406087,way
+sports_centre,Wigan Life Centre,358398,405513,way
+sports_centre,WinFit Centre,353486,403297,way
+sports_centre,Winstanley Park Cricket Club,354029,403560,way
+sports_centre,Winstanley Tennis Club,353529,403713,way
+sports_centre,"Winton Bowling, Tennis and Social Club",375126,399440,way
+sports_centre,Withington Bowling Club,385612,393402,way
+sports_centre,Woodbank Cricket Club,379659,411822,way
+sports_centre,Woodbank Stadium,391422,390172,way
+sports_centre,Woodford Cricket Club,388972,383010,way
+sports_centre,Woodhouses Cricket Club,390586,400356,way
+sports_centre,Woodley Cricket Club,393853,391978,way
+sports_centre,Woodshaw Park,361301,407457,way
+sports_centre,Woodside Tennis Club,395353,384842,way
+sports_centre,Worsley Leisure Centre,373455,402764,way
+sports_centre,Wythenshawe Cricket & Sports Club,382925,389616,way
+sports_centre,YMCA,371465,409241,way
+sports_centre,YMCA,384558,398140,node
+sports_centre,iFLY,376028,396869,way
+sports_centre,swim! Oldham,391611,404464,node
+stadium,AO Arena,383902,399071,way
+stadium,Alder Street Stadium,367959,403097,way
+stadium,Boundary Park,391595,406516,way
+stadium,Bower Fold,397187,397621,way
+stadium,Broadhurst Park,388137,402229,relation
+stadium,Brocstedes Park,356008,400995,relation
+stadium,Co-op Live,386822,398875,way
+stadium,Crilly Park,368016,403926,relation
+stadium,Crown Oil Arena,388197,413820,way
+stadium,Droylsden Football Club,390473,398350,way
+stadium,Edge Green Street Stadium,358681,399658,relation
+stadium,Edgeley Park Stadium,389030,389218,way
+stadium,Emirates Old Trafford,381043,395557,relation
+stadium,Etihad Stadium,386799,398510,way
+stadium,Ewen Fields,395588,394874,way
+stadium,Gigg Lane,380571,409363,way
+stadium,Heywood Road,378741,391081,way
+stadium,Hurst Cross,394810,400515,relation
+stadium,Joie Stadium,387302,398300,way
+stadium,Leigh Sports Village Stadium,364920,399360,way
+stadium,Leverhulme Athletics Stadium,373939,408642,node
+stadium,Manchester Regional Arena,386556,398593,way
+stadium,Manchester Velodrome,387361,398779,way
+stadium,Moor Lane,381736,401923,way
+stadium,Moss Lane,377800,387446,way
+stadium,National Indoor BMX Arena,387488,398760,way
+stadium,National Speedway Stadium,387547,395963,way
+stadium,Neil Rourke Memorial Stadium,393179,392683,relation
+stadium,Neuven Stadium,377532,407929,way
+stadium,New Sirs,365752,404061,relation
+stadium,Old Trafford,380751,396305,way
+stadium,Robin Park Arena,356926,405727,relation
+stadium,Seel Park,397143,402186,relation
+stadium,Shawe View,375377,394479,relation
+stadium,Silver Street,372622,395713,relation
+stadium,Tameside Stadium,392395,399727,relation
+stadium,The Brick Community Stadium,356763,405876,way
+stadium,The Falcon Fire Stadium,390569,405663,way
+stadium,The Harry Williams Riverside Stadium,379380,416527,way
+stadium,Toughsheet Community Stadium,364635,409461,way
+stadium,Valley Road,373645,395377,relation
+stadium,Vestacare Stadium,392013,402458,relation
+supermarket,A.S.M Indian Grocery,393506,399194,node
+supermarket,ALDI,388744,398293,node
+supermarket,ALDI,390179,413477,way
+supermarket,Aaron Grocers,381999,411292,way
+supermarket,Ahmad's Grocers,382558,394593,node
+supermarket,Al Noor Super Store,371186,410717,way
+supermarket,Alamin Groceries & Fish Market,391564,405287,node
+supermarket,Aldi,356084,410202,way
+supermarket,Aldi,356862,405083,way
+supermarket,Aldi,357155,405291,way
+supermarket,Aldi,357378,400284,way
+supermarket,Aldi,363437,403367,way
+supermarket,Aldi,363673,411322,way
+supermarket,Aldi,365282,400707,way
+supermarket,Aldi,365562,399847,way
+supermarket,Aldi,365623,405989,way
+supermarket,Aldi,368970,402234,way
+supermarket,Aldi,370097,405187,way
+supermarket,Aldi,371421,408628,way
+supermarket,Aldi,371583,409951,way
+supermarket,Aldi,372646,407806,way
+supermarket,Aldi,373564,403446,way
+supermarket,Aldi,374825,409425,way
+supermarket,Aldi,375010,397103,way
+supermarket,Aldi,376223,396179,way
+supermarket,Aldi,376505,389076,way
+supermarket,Aldi,376528,394781,node
+supermarket,Aldi,377569,398590,way
+supermarket,Aldi,377910,401867,way
+supermarket,Aldi,378593,392073,way
+supermarket,Aldi,379235,416690,way
+supermarket,Aldi,379369,394334,node
+supermarket,Aldi,379478,411041,way
+supermarket,Aldi,379584,400485,way
+supermarket,Aldi,380134,389421,way
+supermarket,Aldi,380744,405206,way
+supermarket,Aldi,380986,399023,way
+supermarket,Aldi,381127,396095,node
+supermarket,Aldi,381394,403780,way
+supermarket,Aldi,381407,397466,node
+supermarket,Aldi,381667,411299,node
+supermarket,Aldi,382796,389007,way
+supermarket,Aldi,384142,398442,node
+supermarket,Aldi,384230,394563,way
+supermarket,Aldi,384614,391393,way
+supermarket,Aldi,384975,398362,node
+supermarket,Aldi,386154,392267,node
+supermarket,Aldi,386231,410767,way
+supermarket,Aldi,386532,405721,way
+supermarket,Aldi,387279,389412,way
+supermarket,Aldi,388010,393036,way
+supermarket,Aldi,388189,396238,way
+supermarket,Aldi,388192,403361,way
+supermarket,Aldi,389007,413192,way
+supermarket,Aldi,389566,401487,way
+supermarket,Aldi,389571,405012,way
+supermarket,Aldi,389936,390449,way
+supermarket,Aldi,391633,405726,way
+supermarket,Aldi,391845,387368,way
+supermarket,Aldi,391932,388899,node
+supermarket,Aldi,392205,395661,node
+supermarket,Aldi,392518,412559,node
+supermarket,Aldi,393494,399259,way
+supermarket,Aldi,393625,390619,way
+supermarket,Aldi,393898,408743,node
+supermarket,Aldi,394371,395028,way
+supermarket,Aldi,395178,404708,way
+supermarket,Aldi,396179,398370,way
+supermarket,Appna,386694,395595,way
+supermarket,Asda,356780,402668,way
+supermarket,Asda,356957,405373,way
+supermarket,Asda,359944,398425,way
+supermarket,Asda,361853,404710,node
+supermarket,Asda,364718,409910,way
+supermarket,Asda,365268,400914,way
+supermarket,Asda,365632,400350,way
+supermarket,Asda,367924,403378,way
+supermarket,Asda,370022,407401,way
+supermarket,Asda,371382,411600,relation
+supermarket,Asda,372452,408169,way
+supermarket,Asda,373813,405750,way
+supermarket,Asda,375764,398021,way
+supermarket,Asda,375966,389063,way
+supermarket,Asda,377191,396970,way
+supermarket,Asda,377742,401838,way
+supermarket,Asda,378134,402267,way
+supermarket,Asda,378336,406789,way
+supermarket,Asda,379203,385840,way
+supermarket,Asda,380805,410613,way
+supermarket,Asda,381994,409075,way
+supermarket,Asda,382668,386914,way
+supermarket,Asda,383239,400782,way
+supermarket,Asda,383252,387922,way
+supermarket,Asda,383755,396059,way
+supermarket,Asda,386120,401736,way
+supermarket,Asda,386859,395651,way
+supermarket,Asda,387285,398490,way
+supermarket,Asda,387351,394778,way
+supermarket,Asda,387539,386809,node
+supermarket,Asda,388236,400404,node
+supermarket,Asda,389088,391034,node
+supermarket,Asda,389187,413285,way
+supermarket,Asda,389271,391587,node
+supermarket,Asda,389578,395421,way
+supermarket,Asda,389731,390635,way
+supermarket,Asda,390813,405511,node
+supermarket,Asda,391168,402595,way
+supermarket,Asda,391600,413227,node
+supermarket,Asda,391787,387231,way
+supermarket,Asda,393788,398708,way
+supermarket,Asda,394030,408829,node
+supermarket,Asda,394509,405733,node
+supermarket,Asda,394596,394879,way
+supermarket,Asda,394975,400336,node
+supermarket,Asda Express,383376,398683,node
+supermarket,Ashton Groceries Mini Market,394061,399251,node
+supermarket,B&M,379062,392080,node
+supermarket,B&M Home Store,379545,411072,way
+supermarket,BBM Supermarket,390113,402073,node
+supermarket,Barkat,370865,408037,way
+supermarket,Barkat Food Store,370571,407764,way
+supermarket,Blue Corn,387484,391198,way
+supermarket,Blue Whale Supermarket,384202,398096,node
+supermarket,Bolton Superstore,373475,406527,way
+supermarket,Bongobazar Supermarket,390757,405436,node
+supermarket,Budgens,389286,382834,node
+supermarket,Chadderton Superstore,391338,406090,node
+supermarket,Chand Superstore,382241,394586,node
+supermarket,Cheeni Supermarket,382949,396167,node
+supermarket,Cheerful Links,388161,397091,way
+supermarket,Chi Yip Market,376864,387864,node
+supermarket,Chorlton Food Store,381607,394335,node
+supermarket,Co-op Food,352950,404193,way
+supermarket,Co-op Food,355701,403007,way
+supermarket,Co-op Food,360416,402559,way
+supermarket,Co-op Food,361284,408270,way
+supermarket,Co-op Food,361539,397663,node
+supermarket,Co-op Food,363789,411472,way
+supermarket,Co-op Food,364793,410456,way
+supermarket,Co-op Food,369694,401581,way
+supermarket,Co-op Food,372818,410524,way
+supermarket,Co-op Food,374335,409498,way
+supermarket,Co-op Food,376473,400836,node
+supermarket,Co-op Food,377529,413206,way
+supermarket,Co-op Food,377869,410224,way
+supermarket,Co-op Food,377972,415179,way
+supermarket,Co-op Food,378309,414367,node
+supermarket,Co-op Food,378792,392607,node
+supermarket,Co-op Food,381412,406634,way
+supermarket,Co-op Food,381585,393994,node
+supermarket,Co-op Food,383010,395055,way
+supermarket,Co-op Food,383108,390455,way
+supermarket,Co-op Food,384084,398796,node
+supermarket,Co-op Food,384458,396848,node
+supermarket,Co-op Food,384474,398983,node
+supermarket,Co-op Food,384532,388489,way
+supermarket,Co-op Food,384549,385968,way
+supermarket,Co-op Food,384684,391086,node
+supermarket,Co-op Food,384765,393036,way
+supermarket,Co-op Food,385935,393192,way
+supermarket,Co-op Food,386199,414476,way
+supermarket,Co-op Food,387448,385458,way
+supermarket,Co-op Food,387583,413999,way
+supermarket,Co-op Food,388034,390418,node
+supermarket,Co-op Food,388139,414420,way
+supermarket,Co-op Food,388414,410408,way
+supermarket,Co-op Food,388968,389460,node
+supermarket,Co-op Food,389615,385389,node
+supermarket,Co-op Food,392952,388221,node
+supermarket,Co-op Food,395086,407257,way
+supermarket,Co-op Food,396526,396323,way
+supermarket,Co-op Food,396937,402445,way
+supermarket,Co-op Food - 349 Barlow Moor Road,382145,392866,node
+supermarket,Co-op Great Moor,391068,387971,node
+supermarket,Cool Country Polski Sklep,382578,395854,node
+supermarket,Costcutter,372500,405886,way
+supermarket,Costcutter,372610,406535,way
+supermarket,Costcutter,392979,388230,node
+supermarket,DOA,389206,397470,node
+supermarket,DOA,389597,390588,node
+supermarket,Dana Superstore,385947,391594,node
+supermarket,Didsbury Wholefoods,384586,391281,node
+supermarket,East West Continental Foods,385731,391605,node
+supermarket,East West Local,385697,392365,node
+supermarket,Europa Taste,370132,407405,way
+supermarket,Faisal Food Store,370881,408057,way
+supermarket,Farmfoods,365705,401105,node
+supermarket,Farmfoods,383650,396121,node
+supermarket,Firdaus,387672,393600,node
+supermarket,Food Plus,371196,408422,way
+supermarket,Freeze 'N' Spice,370761,407921,way
+supermarket,Gee Tees,365474,405836,way
+supermarket,Global African Ltd,383599,396051,node
+supermarket,Halal Meat & Grocery,370907,408084,way
+supermarket,Hamza Cash and Carry,382187,394627,node
+supermarket,Hang Won Hong,384126,398039,node
+supermarket,Heron Foods,355681,402995,way
+supermarket,Heron Foods,357864,399046,node
+supermarket,Heron Foods,364165,401844,way
+supermarket,Heron Foods,365734,400112,node
+supermarket,Heron Foods,365800,400070,node
+supermarket,Heron Foods,369097,402066,way
+supermarket,Heron Foods,369362,408006,way
+supermarket,Heron Foods,371807,391378,node
+supermarket,Heron Foods,372827,410247,way
+supermarket,Heron Foods,373879,405753,way
+supermarket,Heron Foods,380478,410607,node
+supermarket,Heron Foods,380962,399112,node
+supermarket,Heron Foods,382596,386953,way
+supermarket,Heron Foods,391942,402947,node
+supermarket,Heron Foods,392611,405035,node
+supermarket,Indian Grocery,378662,390084,node
+supermarket,Istanbul Supermarket,383854,401756,node
+supermarket,Kanchi Foods,378637,392337,node
+supermarket,Kashmir Superstore,365744,400726,way
+supermarket,Kayes,382425,402562,node
+supermarket,Kosher Savers,382689,401174,node
+supermarket,Kubus Market,382092,402449,node
+supermarket,Lidl,355297,404420,way
+supermarket,Lidl,355948,410453,way
+supermarket,Lidl,356515,406649,way
+supermarket,Lidl,357920,399098,way
+supermarket,Lidl,358661,405359,way
+supermarket,Lidl,360416,397456,way
+supermarket,Lidl,365113,405748,way
+supermarket,Lidl,366107,399904,way
+supermarket,Lidl,371010,408328,way
+supermarket,Lidl,371421,401718,way
+supermarket,Lidl,371557,411748,way
+supermarket,Lidl,371875,393710,way
+supermarket,Lidl,372320,408085,way
+supermarket,Lidl,373681,405547,way
+supermarket,Lidl,375531,399220,way
+supermarket,Lidl,376512,389334,way
+supermarket,Lidl,378300,398508,node
+supermarket,Lidl,378470,406873,way
+supermarket,Lidl,379465,410850,way
+supermarket,Lidl,380432,389316,way
+supermarket,Lidl,380596,395863,way
+supermarket,Lidl,380782,398942,way
+supermarket,Lidl,381746,400141,way
+supermarket,Lidl,382160,402374,way
+supermarket,Lidl,382814,399493,node
+supermarket,Lidl,384264,398235,node
+supermarket,Lidl,384299,400273,node
+supermarket,Lidl,385035,395772,node
+supermarket,Lidl,386200,401724,way
+supermarket,Lidl,386873,395537,way
+supermarket,Lidl,387807,387812,node
+supermarket,Lidl,388052,400587,way
+supermarket,Lidl,389129,397335,way
+supermarket,Lidl,389474,413649,node
+supermarket,Lidl,389828,403978,node
+supermarket,Lidl,390228,389483,way
+supermarket,Lidl,390719,402366,way
+supermarket,Lidl,391917,407679,node
+supermarket,Lidl,392382,395539,way
+supermarket,Lidl,393315,416303,way
+supermarket,Lidl,393591,398854,way
+supermarket,Londis,371903,401151,way
+supermarket,Londis,387902,412932,way
+supermarket,M&S Food,376726,396736,node
+supermarket,M&S Food,383892,398564,node
+supermarket,M&S Foodhall,356694,405532,node
+supermarket,M&S Foodhall,373555,403549,way
+supermarket,M&S Foodhall,377099,386667,node
+supermarket,M&S Foodhall,381122,396122,node
+supermarket,M&S Foodhall,381166,404186,way
+supermarket,M&S Foodhall,383317,398068,node
+supermarket,M&S Foodhall,384378,400074,node
+supermarket,M&S Foodhall,390051,390775,way
+supermarket,M&S Simply Food,378436,392011,way
+supermarket,M&S Simply Food,381901,393277,node
+supermarket,Madina Stores,387363,394367,way
+supermarket,Maihan Bakery,387341,394737,node
+supermarket,Manchester Super Store,382120,395719,node
+supermarket,Manchester Super Store,386755,395619,node
+supermarket,Manchester Superstore,382256,394586,node
+supermarket,Manchester Superstore,384098,401308,node
+supermarket,Manchester Superstores,385261,395119,way
+supermarket,Manchester Superstores,392164,403962,node
+supermarket,Martco,382174,394584,node
+supermarket,Morrisons,364764,399343,way
+supermarket,Morrisons,370113,410055,way
+supermarket,Morrisons,371683,408786,way
+supermarket,Morrisons,373812,412044,way
+supermarket,Morrisons,374641,409451,way
+supermarket,Morrisons,377875,401947,way
+supermarket,Morrisons,377893,398494,way
+supermarket,Morrisons,379167,416802,way
+supermarket,Morrisons,380530,406212,way
+supermarket,Morrisons,381876,394066,way
+supermarket,Morrisons,384394,398338,node
+supermarket,Morrisons,384869,396308,node
+supermarket,Morrisons,385285,410966,way
+supermarket,Morrisons,387537,389416,way
+supermarket,Morrisons,388851,400853,way
+supermarket,Morrisons,389100,397473,way
+supermarket,Morrisons,389637,393419,way
+supermarket,Morrisons,389908,402756,way
+supermarket,Morrisons,391125,412850,way
+supermarket,Morrisons,392175,391809,way
+supermarket,Morrisons,392770,395371,way
+supermarket,Morrisons,394732,397887,node
+supermarket,Morrisons,395141,395052,way
+supermarket,Mughal General Stores,382246,394586,node
+supermarket,Nas Superstore,383599,396040,node
+supermarket,Nasza BiedronkaPearl Gardens,370802,407967,way
+supermarket,Nisa Local,382082,387713,way
+supermarket,Oasis International Foods,382985,390224,node
+supermarket,Openshaw Superstore,389317,397335,way
+supermarket,Oxford Mini Cash & Carry,391163,404193,node
+supermarket,PK Foods,371590,410771,way
+supermarket,Pound Buster £ Plus,389264,397346,node
+supermarket,Poundland,380476,410723,node
+supermarket,Premier,353483,405012,way
+supermarket,Sainsbury's,356663,402835,way
+supermarket,Sainsbury's,365161,400565,way
+supermarket,Sainsbury's,365323,405642,way
+supermarket,Sainsbury's,371654,408536,way
+supermarket,Sainsbury's,376580,394846,way
+supermarket,Sainsbury's,376758,387504,way
+supermarket,Sainsbury's,378615,392195,way
+supermarket,Sainsbury's,379927,397166,node
+supermarket,Sainsbury's,382311,397840,way
+supermarket,Sainsbury's,384402,404616,way
+supermarket,Sainsbury's,385613,393801,way
+supermarket,Sainsbury's,385733,386630,way
+supermarket,Sainsbury's,391305,395343,way
+supermarket,Sainsbury's,391739,387599,way
+supermarket,Sainsbury's,392697,404816,node
+supermarket,Sainsbury's,393075,399420,way
+supermarket,Salford Off Licence,380246,398619,way
+supermarket,Sanya Foods,378082,391574,node
+supermarket,Savers,385810,388662,way
+supermarket,Seoul & Tokyo,383830,397173,node
+supermarket,Sonali Supermarket,391676,405296,node
+supermarket,Spar,361226,411081,way
+supermarket,Spar,362680,404278,node
+supermarket,Spar,370578,408565,way
+supermarket,Spar,371497,401407,way
+supermarket,Spar,371529,412667,way
+supermarket,Spar,373439,395619,node
+supermarket,Spar,373945,410677,way
+supermarket,Spar,374260,402967,node
+supermarket,Spar,374679,405133,way
+supermarket,Spar,381808,406128,node
+supermarket,Spar,381851,410662,way
+supermarket,Spar,383964,396906,node
+supermarket,Spar,385904,403798,way
+supermarket,Spar,392116,415681,node
+supermarket,Stevenson Mini Market,384575,398484,node
+supermarket,Stockport Store,389524,390450,node
+supermarket,Tesco,367640,402997,way
+supermarket,Tesco,373772,405256,way
+supermarket,Tesco,375400,407602,way
+supermarket,Tesco,378528,391992,way
+supermarket,Tesco,379213,416781,way
+supermarket,Tesco,380548,411240,way
+supermarket,Tesco,380875,404326,way
+supermarket,Tesco,383928,401882,way
+supermarket,Tesco,385502,390612,way
+supermarket,Tesco,386122,391484,way
+supermarket,Tesco,386382,404000,way
+supermarket,Tesco,387422,393970,way
+supermarket,Tesco,388595,411786,way
+supermarket,Tesco,390248,398237,way
+supermarket,Tesco,391754,405445,way
+supermarket,Tesco,396578,398419,way
+supermarket,Tesco,399394,404704,way
+supermarket,Tesco Extra,358671,406273,way
+supermarket,Tesco Extra,361710,404564,way
+supermarket,Tesco Extra,364879,409549,way
+supermarket,Tesco Extra,365088,409577,way
+supermarket,Tesco Extra,365864,399832,way
+supermarket,Tesco Extra,372019,393530,way
+supermarket,Tesco Extra,373534,403349,way
+supermarket,Tesco Extra,380371,389309,way
+supermarket,Tesco Extra,380806,395863,way
+supermarket,Tesco Extra,380849,399259,way
+supermarket,Tesco Extra,387076,405870,way
+supermarket,Tesco Extra,388543,396144,way
+supermarket,Tesco Extra,389572,401328,way
+supermarket,Tesco Extra,389897,391082,way
+supermarket,Tesco Extra,394064,405531,node
+supermarket,Tesco Extra,398533,395179,way
+supermarket,Thai Food Market,357105,400794,way
+supermarket,The Co-operative Food,369272,407893,way
+supermarket,The Co-operative Food,371697,405657,way
+supermarket,The Co-operative Food,386989,413981,way
+supermarket,The Co-operative Food,391997,407659,node
+supermarket,The Co-operative Food,392777,412597,way
+supermarket,The Co-operative Food,393196,390995,node
+supermarket,The Co-operative Food,393739,416221,way
+supermarket,The Food Warehouse,356713,402940,node
+supermarket,The Food Warehouse,357904,399024,node
+supermarket,The Food Warehouse,365186,400837,way
+supermarket,The Food Warehouse,373391,403573,way
+supermarket,The Food Warehouse,374713,409462,way
+supermarket,The Food Warehouse,376200,396347,node
+supermarket,The Food Warehouse,378285,398456,node
+supermarket,The Food Warehouse,381185,396060,node
+supermarket,The Food Warehouse,381810,408867,node
+supermarket,The Food Warehouse,389860,414004,way
+supermarket,The Food Warehouse,391599,413167,node
+supermarket,The Food Warehouse,392893,404561,node
+supermarket,The Food Warehouse,394612,395038,way
+supermarket,The Vietnamese Store,384889,398848,node
+supermarket,Top Nosh,359016,405767,way
+supermarket,U Mart,382686,395483,way
+supermarket,Unicorn Grocery,381699,394469,way
+supermarket,Urmston Convenience Store,376510,394674,node
+supermarket,Venus Supermarket,386036,395293,node
+supermarket,Village Greens,381227,404129,node
+supermarket,Wahib Grocers,394244,395689,node
+supermarket,Waitrose,375900,389926,node
+supermarket,Waitrose,387475,386609,way
+supermarket,Warka Polish Delikatessen,382302,395775,node
+supermarket,Watan Superstore,393302,404517,node
+supermarket,Welcome,365539,405943,way
+supermarket,Wimmy Foods,385567,393969,node
+supermarket,Wing Fat,384203,398003,node
+supermarket,Wing Yip Superstore,384908,398929,node
+supermarket,Worldwide,383952,401734,node
+supermarket,Worldwide,385027,395647,way
+supermarket,Worldwide Foods,381696,396013,way
+supermarket,Worldwide Foods,393756,404386,way
+supermarket,Zamzam Supermarket,384740,393524,node
+supermarket,Zloto Polskie,382884,390052,way
+theatre,53two,383560,397682,node
+theatre,Altrincham Garrick Playhouse,376812,388605,way
+theatre,Altrincham Little Theatre,376734,387453,node
+theatre,Amphitheatre,383588,397935,way
+theatre,Bolton Little Theatre,371178,409056,way
+theatre,Bridgewater Hall,383768,397655,way
+theatre,Brookdale Club and Theatre,389617,386367,way
+theatre,Campfire Circle,352161,402355,way
+theatre,Carver Theatre,395895,388436,way
+theatre,Castlefield Bowl,383087,397732,way
+theatre,Chads Theatre,387558,386266,way
+theatre,Commerce House Community Theatre,372208,408844,node
+theatre,Contact,384693,396278,way
+theatre,Farnworth Little Theatre,373792,405932,way
+theatre,Flixton Academy of Perfoming Arts,375801,395049,way
+theatre,Frog & Bucket,384655,398666,node
+theatre,HOME Theatre,383725,397473,node
+theatre,Hope Mill Theatre,385745,398515,node
+theatre,Hulme Hippodrome,383511,396445,way
+theatre,John Thaw Studio Theatre,384453,396625,node
+theatre,Lyceum Theatre,392740,404894,node
+theatre,Manchester Opera House,383416,398049,way
+theatre,New Century Hall,384226,398954,way
+theatre,Northenden Players Theatre Club,382962,390037,way
+theatre,Octagon Theatre,371595,409054,way
+theatre,Palace Theatre,384106,397621,way
+theatre,Peace Community Theatre,371745,407341,way
+theatre,Players Theatre,386934,387030,way
+theatre,Playhouse 2,393914,408875,node
+theatre,Prestwich Amateur Dramatic & Operatic Society,381648,403703,way
+theatre,Ramsbottom Co-Operative Hall,379047,416793,way
+theatre,Royal Exchange Theatre,383830,398475,node
+theatre,Royal Exchange Theatre (Swan Street),384474,398819,node
+theatre,Sale Nomads Theatre Club,378493,391773,way
+theatre,Stockport Garrick Theatre,389358,390158,node
+theatre,Tameside Hippodrome,393639,399014,way
+theatre,The Albert Halls,371582,409173,node
+theatre,The Bear Pit,389286,390325,node
+theatre,The Dancehouse,384180,397379,node
+theatre,The Edge,357522,405070,way
+theatre,The Edge Theatre & Arts Centre,381314,393935,way
+theatre,The Forum,394352,390789,way
+theatre,The Lowry,380443,397162,way
+theatre,The Plaza,389373,390273,way
+theatre,The Stoller Hall,383962,398972,node
+theatre,The Victoria Hall,371554,409416,way
+theatre,Theatre Royal,379069,416857,way
+theatre,Tyldesley Little Theatre,368919,401908,way
+theatre,Waterside Arts Centre,378870,392089,way
+theatre,Whitefield Garrick Theatre,380419,406211,way
+theatre,Wigan Little Theatre,358550,405805,way
+theatre,Winstanely College Theatre,353612,403277,way
+theatre,Z-arts,383343,396685,node
