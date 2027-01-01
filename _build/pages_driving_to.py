@@ -24,7 +24,8 @@ slugify = LM.slugify
 _ord = lambda n: f"{n}{'th' if 10 <= n % 100 <= 20 else {1: 'st', 2: 'nd', 3: 'rd'}.get(n % 10, 'th')}"
 
 
-def _load():
+def _measurer():
+    """(rows of OS names, measure(name, kind, label, group, e, n, council, district, radius in metres))."""
     rows = list(csv.DictReader(open(os.path.join(HERE, "gm_names.csv"), encoding="utf-8-sig")))
     roads = [(F(r["x"]), F(r["y"]), r["name"]) for r in rows if r["local_type"] == "Named Road"]
     cols = [c for c in csv.DictReader(open(os.path.join(HERE, "gm_collisions.csv"), encoding="utf-8-sig")) if c["location_easting_osgr"] not in ("", "NULL")]
@@ -46,6 +47,11 @@ def _load():
                     dist=(secs.most_common(1)[0][0].split()[0] if secs else dist), cols=near, sector=secs.most_common(1)[0][0] if secs else None, wards=wards,
                     streets=sorted({nm for x, y, nm in roads if abs(x - e) <= 400 and abs(y - n) <= 400 and math.hypot(x - e, y - n) <= 400}),
                     pts=sorted((p for p in pts if math.hypot(F(p["easting"]) - e, F(p["northing"]) - n) <= 1000), key=lambda p: -F(p["all_motor_vehicles"]))[:6])
+    return rows, measure
+
+
+def _load():
+    rows, measure = _measurer()
     out = []
     for r in rows:
         k = KINDS.get(r["local_type"])
