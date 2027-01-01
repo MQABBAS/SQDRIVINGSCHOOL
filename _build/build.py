@@ -164,6 +164,11 @@ assert not (set(_wp) & set(pages)), set(_wp) & set(pages)
 pages.update(_wp)
 _WARDS_BLOCK = '<section class="section--tight" id="wards-link"><div class="container"><div class="rx-method" data-reveal="up"><h3>Know your council ward?</h3><p class="mb-0">Road guides to ' + str(len(WARD_INDEX)) + ' wards across the ten boroughs, each compared with its borough average. <a href="wards.html">Find your ward →</a></p></div></div></section>'
 pages["areas.html"] = pages["areas.html"].replace("</main>", _WARDS_BLOCK + "</main>", 1)
+import pages_driving_to as DTO
+_dt, DTO_INDEX = DTO.all_pages(SECTOR_INDEX, {c[0] for c in CODES}, ROAD_INDEX, WARD_INDEX)
+assert not (set(_dt) & set(pages)), set(_dt) & set(pages)
+pages.update(_dt)
+pages["areas.html"] = pages["areas.html"].replace("</main>", '<section class="section--tight" id="driving-to-link"><div class="container"><div class="rx-method" data-reveal="up"><h3>Driving to a hospital, college, airport or test centre?</h3><p class="mb-0">' + str(len(DTO_INDEX)) + ' measured guides to the roads around them. <a href="driving-to.html">See the driving-to guides →</a></p></div></div></section></main>', 1)
 import pages_road_boroughs as ROADBORO
 _rb, ROADBORO_INDEX = ROADBORO.all_pages(ROAD_INDEX, SECTION_INDEX, WARD_INDEX)
 assert not (set(_rb) & set(pages)), set(_rb) & set(pages)
