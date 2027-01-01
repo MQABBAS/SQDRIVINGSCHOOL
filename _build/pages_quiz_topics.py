@@ -3,7 +3,7 @@
 Source: _build/data/videos.json (the questions, answers and cited rules shown in the videos). A topic only gets a page
 when it has MIN quiz questions, so every page has enough to be worth doing.
 """
-import re, collections
+import os, re, collections
 from hub_shell import *
 import pages_videos as VID
 import pages_road_data as RD

@@ -4940,5 +4940,161 @@
   "rule_src": "Highway Code · Rule 139",
   "duration": 30,
   "page_title": "A crawler lane on a hill: who is it for?"
+ },
+ {
+  "slug": "test-day-eyesight-check",
+  "kind": "quiz",
+  "title": "Test day. Before you even get in the car. The examiner points at a number plate.",
+  "tag": "Test day",
+  "caption": "",
+  "lines": [
+   "Test day. Before you even get in the car. The examiner points at a number plate!",
+   "How far away is it?",
+   "20 metres!",
+   "20 metres.",
+   "About five car lengths.",
+   "Need glasses? Wear them every time you drive.",
+   "Cannot read it? The test ends there."
+  ],
+  "options": [
+   "10 metres",
+   "20 metres",
+   "50 metres"
+  ],
+  "answer": 1,
+  "rule": "Read a plate at 20 metres",
+  "rule_src": "GOV.UK · Driving test",
+  "duration": 30,
+  "page_title": "Test day: how far away is the number plate?"
+ },
+ {
+  "slug": "test-day-wrong-turn",
+  "kind": "quiz",
+  "title": "Test day. Take the next left, please. You drive straight past it.",
+  "tag": "Test day",
+  "caption": "",
+  "lines": [
+   "Test day. Take the next left, please. You drive straight past it!",
+   "Is that a fail?",
+   "No!",
+   "No.",
+   "The test is about safe driving, not directions.",
+   "The examiner will guide you back.",
+   "Never swerve to make a turn."
+  ],
+  "options": [
+   "Yes",
+   "No",
+   "Only if it happens twice"
+  ],
+  "answer": 1,
+  "rule": "A wrong turn is not a fault",
+  "rule_src": "GOV.UK · Driving test",
+  "duration": 30,
+  "page_title": "Test day: you went the wrong way. Is that a fail?"
+ },
+ {
+  "slug": "test-day-stall",
+  "kind": "quiz",
+  "title": "Test day. The lights go green. You stall.",
+  "tag": "Test day",
+  "caption": "",
+  "lines": [
+   "Test day. The lights go green. You stall!",
+   "Is that a fail?",
+   "Not if you stay safe!",
+   "Not by itself.",
+   "Handbrake. Neutral. Restart.",
+   "Mirrors, then move off.",
+   "Rushing is what causes the fault."
+  ],
+  "options": [
+   "Yes, always",
+   "Not if you stay safe",
+   "Only on a hill"
+  ],
+  "answer": 1,
+  "rule": "A stall is not an automatic fail",
+  "rule_src": "GOV.UK · Driving test",
+  "duration": 30,
+  "page_title": "Test day: you stalled at the lights. What now?"
+ },
+ {
+  "slug": "test-day-sat-nav",
+  "kind": "quiz",
+  "title": "Test day. The sat nav shows forty. The sign says thirty.",
+  "tag": "Test day",
+  "caption": "",
+  "lines": [
+   "Test day. The sat nav shows forty. The sign says thirty!",
+   "Which one wins?",
+   "The sign!",
+   "The sign. Always.",
+   "Sat nav maps can be out of date.",
+   "It is there for directions only.",
+   "Signs and markings are what count."
+  ],
+  "options": [
+   "The sat nav",
+   "The sign",
+   "Whichever is higher"
+  ],
+  "answer": 1,
+  "rule": "The sign beats the sat nav",
+  "rule_src": "GOV.UK · Driving test",
+  "duration": 30,
+  "page_title": "Test day: the sat nav and the sign disagree. Which wins?"
+ },
+ {
+  "slug": "test-day-examiner-quiet",
+  "kind": "quiz",
+  "title": "Test day. The examiner has gone quiet. They just wrote something down.",
+  "tag": "Test day",
+  "caption": "",
+  "lines": [
+   "Test day. The examiner has gone quiet. They just wrote something down!",
+   "Have you failed?",
+   "No!",
+   "No.",
+   "They stay quiet so you can concentrate.",
+   "Writing is not always a fault.",
+   "Eyes on the road, not the clipboard."
+  ],
+  "options": [
+   "Yes",
+   "No",
+   "Probably"
+  ],
+  "answer": 1,
+  "rule": "Silence is normal",
+  "rule_src": "GOV.UK · Driving test",
+  "duration": 30,
+  "page_title": "Test day: the examiner has gone quiet. Have you failed?"
+ },
+ {
+  "slug": "test-day-serious-fault",
+  "kind": "quiz",
+  "title": "Test day. You brake late for a crossing. That's it. I've failed.",
+  "tag": "Test day",
+  "caption": "",
+  "lines": [
+   "Test day. You brake late for a crossing. That's it. I've failed!",
+   "Do you give up?",
+   "No, keep driving!",
+   "No. Keep driving.",
+   "You may be wrong about the fault.",
+   "Dwelling on one mistake causes the next.",
+   "The result comes at the end."
+  ],
+  "options": [
+   "Yes, it is over",
+   "No, keep driving",
+   "Ask the examiner"
+  ],
+  "answer": 1,
+  "rule": "Drive to the end of the test",
+  "rule_src": "GOV.UK · Driving test",
+  "duration": 30,
+  "page_title": "Test day: you think you made a serious fault. Do you give up?"
  }
 ]

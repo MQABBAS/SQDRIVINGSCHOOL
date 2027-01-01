@@ -132,6 +132,11 @@ import pages_videos as VID
 _vp = VID.all_pages()
 assert not (set(_vp) & set(pages)), set(_vp) & set(pages)
 pages.update(_vp)
+import pages_quiz_topics as QUIZ
+_qp = QUIZ.all_pages()
+assert not (set(_qp) & set(pages)), set(_qp) & set(pages)
+pages.update(_qp)
+pages["videos.html"] = pages["videos.html"].replace("</main>", '<section class="section--tight" id="quiz-link"><div class="container"><div class="rx-method" data-reveal="up"><h3>Test yourself by topic</h3><p>Every question from these videos, grouped by topic, with the answer and the rule behind it.</p><p><a class="btn btn--primary" href="driving-quiz.html">Driving quizzes by topic</a></p></div></div></section></main>', 1)
 pages["knowledge.html"] = pages["knowledge.html"].replace("</main>", '<section class="section--tight" id="videos-link"><div class="container"><div class="rx-method" data-reveal="up"><h3>Prefer to watch?</h3><p class="mb-0">111 short driving videos, each with a question, the answer, the Highway Code rule and a full transcript. <a href="videos.html">Watch the driving videos →</a></p></div></div></section>' + "</main>", 1)
 import pages_sectors as SECT
 _sp, SECTOR_INDEX = SECT.all_pages({c[0] for c in CODES}, ROAD_INDEX)
